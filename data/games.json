@@ -1,11 +1,38 @@
 {
- "updated": "2026-11-30 11:35",
+ "updated": "2026-12-01 19:16",
  "window": [
-  "2026-10-31",
-  "2026-11-30"
+  "2026-11-01",
+  "2026-12-01"
  ],
- "total": 26,
+ "total": 30,
  "released": [
+  {
+   "slug": "the-legend-of-zelda-ocarina-of-time-2026",
+   "title": "The Legend of Zelda: Ocarina of Time",
+   "date": "2026-11-05",
+   "url": "https://www.metacritic.com/game/the-legend-of-zelda-ocarina-of-time-2026/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1788926816.jpg",
+   "plats": [
+    {
+     "n": "NS2",
+     "s": 96,
+     "c": 87,
+     "d": "2026-11-05"
+    }
+   ],
+   "dev": "Nintendo",
+   "pub": "Nintendo",
+   "meta": 95,
+   "meta_count": 144,
+   "user": 9,
+   "user_count": 10000,
+   "scores": {
+    "Eurogamer": 100,
+    "GameSpot": 90,
+    "Nintendo Life": 90,
+    "IGN": 90
+   }
+  },
   {
    "slug": "stellar-blade-complete-edition",
    "title": "Stellar Blade: Complete Edition",
@@ -71,38 +98,11 @@
    "dev": "Pipeworks Software, Inc.",
    "pub": "Atari",
    "meta": 74,
-   "meta_count": 16,
-   "user": 8.6,
+   "meta_count": 17,
+   "user": 8.5,
    "user_count": 13,
    "scores": {
     "Push Square": 70
-   }
-  },
-  {
-   "slug": "the-legend-of-zelda-ocarina-of-time-2026",
-   "title": "The Legend of Zelda: Ocarina of Time",
-   "date": "2026-11-05",
-   "url": "https://www.metacritic.com/game/the-legend-of-zelda-ocarina-of-time-2026/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1788926816.jpg",
-   "plats": [
-    {
-     "n": "NS2",
-     "s": 96,
-     "c": 87,
-     "d": "2026-11-05"
-    }
-   ],
-   "dev": "Nintendo",
-   "pub": "Nintendo",
-   "meta": 95,
-   "meta_count": 140,
-   "user": 8.3,
-   "user_count": 10000,
-   "scores": {
-    "Eurogamer": 100,
-    "GameSpot": 90,
-    "Nintendo Life": 90,
-    "IGN": 90
    }
   },
   {
@@ -156,7 +156,7 @@
    "dev": "Nintendo",
    "pub": "Nintendo",
    "meta": 83,
-   "meta_count": 35,
+   "meta_count": 39,
    "user": 6.5,
    "user_count": 54,
    "scores": {
@@ -186,7 +186,7 @@
    "dev": "Rockstar Games",
    "pub": "Rockstar Games",
    "meta": 99,
-   "meta_count": 161,
+   "meta_count": 163,
    "user": 5.7,
    "user_count": 10000,
    "scores": {
@@ -195,6 +195,28 @@
     "IGN": 100,
     "Eurogamer": 100
    }
+  },
+  {
+   "slug": "football-manager-27",
+   "title": "Football Manager 27",
+   "date": "2026-11-10",
+   "url": "https://www.metacritic.com/game/football-manager-27/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1793819120.jpg",
+   "plats": [
+    {
+     "n": "PC",
+     "s": 81,
+     "c": 13,
+     "d": "2026-11-10"
+    }
+   ],
+   "dev": "Sports Interactive",
+   "pub": "Sega",
+   "meta": 80,
+   "meta_count": 31,
+   "user": 5.5,
+   "user_count": 12,
+   "scores": {}
   }
  ],
  "watch": [
@@ -243,49 +265,61 @@
    "scores": {}
   },
   {
-   "slug": "shrek-2-remastered",
-   "title": "Shrek 2 Remastered",
-   "date": "2026-11-10",
-   "url": "https://www.metacritic.com/game/shrek-2-remastered/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/6/12/6-1-1301283-52.jpg",
+   "slug": "barbie-rewind",
+   "title": "Barbie Rewind",
+   "date": "2026-11-12",
+   "url": "https://www.metacritic.com/game/barbie-rewind/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/6/12/6-1-1245417-17.jpg",
    "plats": [
-    {
-     "n": "XSX",
-     "s": null,
-     "c": 1,
-     "d": "2026-11-10"
-    },
     {
      "n": "PC",
      "s": null,
      "c": 2,
-     "d": "2026-11-10"
+     "d": "2026-11-12"
+    },
+    {
+     "n": "PS5",
+     "s": 69,
+     "c": 7,
+     "d": "2026-11-12"
+    },
+    {
+     "n": "PS4",
+     "s": null,
+     "c": 1,
+     "d": "2026-11-12"
+    },
+    {
+     "n": "XSX",
+     "s": null,
+     "c": 2,
+     "d": "2026-11-12"
+    },
+    {
+     "n": "XB1",
+     "s": null,
+     "c": 0,
+     "d": "2026-11-12"
     },
     {
      "n": "NS",
      "s": null,
      "c": 0,
-     "d": "2026-11-10"
+     "d": "2026-11-12"
     },
     {
      "n": "NS2",
      "s": null,
-     "c": 3,
-     "d": "2026-11-10"
-    },
-    {
-     "n": "PS5",
-     "s": 54,
-     "c": 7,
-     "d": "2026-11-10"
+     "c": 0,
+     "d": "2026-11-12"
     }
    ],
-   "dev": "Aspyr",
-   "pub": "Aspyr",
-   "meta": 54,
+   "dev": "Digital Eclipse",
+   "pub": "Atari",
+   "meta": 69,
    "meta_count": 7,
-   "user": 7.8,
-   "user_count": 5,
+   "user": 7.9,
+   "user_count": 29,
    "scores": {}
   },
   {
@@ -341,6 +375,74 @@
    "scores": {}
   },
   {
+   "slug": "shrek-2-remastered",
+   "title": "Shrek 2 Remastered",
+   "date": "2026-11-10",
+   "url": "https://www.metacritic.com/game/shrek-2-remastered/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/6/12/6-1-1301283-52.jpg",
+   "plats": [
+    {
+     "n": "XSX",
+     "s": null,
+     "c": 1,
+     "d": "2026-11-10"
+    },
+    {
+     "n": "PC",
+     "s": null,
+     "c": 2,
+     "d": "2026-11-10"
+    },
+    {
+     "n": "NS",
+     "s": null,
+     "c": 0,
+     "d": "2026-11-10"
+    },
+    {
+     "n": "NS2",
+     "s": null,
+     "c": 3,
+     "d": "2026-11-10"
+    },
+    {
+     "n": "PS5",
+     "s": 54,
+     "c": 7,
+     "d": "2026-11-10"
+    }
+   ],
+   "dev": "Aspyr",
+   "pub": "Aspyr",
+   "meta": 54,
+   "meta_count": 9,
+   "user": 7.3,
+   "user_count": 5,
+   "scores": {}
+  },
+  {
+   "slug": "world-of-warcraft-forever",
+   "title": "World of Warcraft: Forever",
+   "date": "2026-11-04",
+   "url": "https://www.metacritic.com/game/world-of-warcraft-forever/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1794591329.jpg",
+   "plats": [
+    {
+     "n": "PC",
+     "s": 84,
+     "c": 7,
+     "d": "2026-11-04"
+    }
+   ],
+   "dev": "Blizzard Entertainment",
+   "pub": "Blizzard Entertainment",
+   "meta": 83,
+   "meta_count": 12,
+   "user": 6.9,
+   "user_count": 80,
+   "scores": {}
+  },
+  {
    "slug": "warhammer-survivors",
    "title": "Warhammer Survivors",
    "date": "2026-11-10",
@@ -382,30 +484,8 @@
    "pub": "Auroch Digital",
    "meta": 79,
    "meta_count": 19,
-   "user": 7,
+   "user": 6.8,
    "user_count": 8,
-   "scores": {}
-  },
-  {
-   "slug": "world-of-warcraft-forever",
-   "title": "World of Warcraft: Forever",
-   "date": "2026-11-04",
-   "url": "https://www.metacritic.com/game/world-of-warcraft-forever/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1794591329.jpg",
-   "plats": [
-    {
-     "n": "PC",
-     "s": 84,
-     "c": 7,
-     "d": "2026-11-04"
-    }
-   ],
-   "dev": "Blizzard Entertainment",
-   "pub": "Blizzard Entertainment",
-   "meta": 83,
-   "meta_count": 12,
-   "user": 6.9,
-   "user_count": 71,
    "scores": {}
   },
   {
@@ -424,9 +504,9 @@
    ],
    "dev": "Rami Ismail",
    "pub": "Mystic Forge",
-   "meta": 72,
-   "meta_count": 11,
-   "user": 6.9,
+   "meta": 71,
+   "meta_count": 13,
+   "user": 6.7,
    "user_count": 0,
    "scores": {}
   },
@@ -475,28 +555,6 @@
    "scores": {}
   },
   {
-   "slug": "football-manager-27",
-   "title": "Football Manager 27",
-   "date": "2026-11-10",
-   "url": "https://www.metacritic.com/game/football-manager-27/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1793819120.jpg",
-   "plats": [
-    {
-     "n": "PC",
-     "s": 81,
-     "c": 13,
-     "d": "2026-11-10"
-    }
-   ],
-   "dev": "Sports Interactive",
-   "pub": "Sega",
-   "meta": 80,
-   "meta_count": 29,
-   "user": 5.5,
-   "user_count": 12,
-   "scores": {}
-  },
-  {
    "slug": "lightyear-frontier",
    "title": "Lightyear Frontier",
    "date": "2026-11-04",
@@ -525,6 +583,46 @@
    "scores": {}
   },
   {
+   "slug": "hela-of-mice-and-magic",
+   "title": "Hela: of Mice & Magic",
+   "date": "2026-12-01",
+   "url": "https://www.metacritic.com/game/hela-of-mice-and-magic/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796067775.jpg",
+   "plats": [
+    {
+     "n": "PS5",
+     "s": 75,
+     "c": 12,
+     "d": "2026-12-01"
+    },
+    {
+     "n": "XSX",
+     "s": null,
+     "c": 1,
+     "d": "2026-12-01"
+    },
+    {
+     "n": "PC",
+     "s": 83,
+     "c": 8,
+     "d": "2026-12-01"
+    },
+    {
+     "n": "NS2",
+     "s": null,
+     "c": 2,
+     "d": "2026-12-01"
+    }
+   ],
+   "dev": "Windup Games",
+   "pub": "Knights Peak",
+   "meta": 75,
+   "meta_count": 12,
+   "user": null,
+   "user_count": 0,
+   "scores": {}
+  },
+  {
    "slug": "theos-cities-of-myth",
    "title": "Theos: Cities of Myth",
    "date": "2026-11-04",
@@ -547,7 +645,68 @@
    "scores": {}
   }
  ],
- "upcoming": [],
+ "upcoming": [
+  {
+   "slug": "warhammer-40000-dawn-of-war-iv",
+   "title": "Warhammer 40,000: Dawn of War IV",
+   "date": "2026-12-03",
+   "url": "https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/",
+   "meta": 83,
+   "plats": [
+    {
+     "n": "PC",
+     "s": 83,
+     "c": 36,
+     "d": "2026-12-03"
+    }
+   ],
+   "dev": "KING Art",
+   "pub": "Deep Silver",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1791008154.jpg"
+  },
+  {
+   "slug": "dragon-quest-monsters-the-withered-world",
+   "title": "Dragon Quest Monsters: The Withered World",
+   "date": "2026-12-03",
+   "url": "https://www.metacritic.com/game/dragon-quest-monsters-the-withered-world/",
+   "meta": 77,
+   "plats": [
+    {
+     "n": "NS2",
+     "s": 77,
+     "c": 27,
+     "d": "2026-12-03"
+    },
+    {
+     "n": "XSX",
+     "s": null,
+     "c": 3,
+     "d": "2026-12-03"
+    },
+    {
+     "n": "PS5",
+     "s": 73,
+     "c": 16,
+     "d": "2026-12-03"
+    },
+    {
+     "n": "PC",
+     "s": 84,
+     "c": 4,
+     "d": "2026-12-03"
+    },
+    {
+     "n": "NS",
+     "s": null,
+     "c": 1,
+     "d": "2026-12-03"
+    }
+   ],
+   "dev": "TOSE",
+   "pub": "Square Enix",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1790868788.jpg"
+  }
+ ],
  "annual": [
   {
    "year": 2026,
@@ -575,7 +734,7 @@
      "dev": "Rockstar Games",
      "pub": "Rockstar Games",
      "meta": 99,
-     "meta_count": 161,
+     "meta_count": 163,
      "user": 5.7,
      "user_count": 10000,
      "scores": {}
@@ -597,8 +756,8 @@
      "dev": "Nintendo",
      "pub": "Nintendo",
      "meta": 95,
-     "meta_count": 140,
-     "user": 8.3,
+     "meta_count": 144,
+     "user": 9,
      "user_count": 10000,
      "scores": {}
     },
@@ -621,7 +780,7 @@
      "meta": 90,
      "meta_count": 57,
      "user": 8.6,
-     "user_count": 50,
+     "user_count": 48,
      "scores": {}
     },
     {
@@ -655,7 +814,7 @@
      "meta": 90,
      "meta_count": 83,
      "user": 8.2,
-     "user_count": 267,
+     "user_count": 270,
      "scores": {}
     },
     {
@@ -707,7 +866,7 @@
      "meta": 90,
      "meta_count": 74,
      "user": 8.2,
-     "user_count": 102,
+     "user_count": 101,
      "scores": {}
     },
     {
@@ -747,7 +906,7 @@
      "meta": 89,
      "meta_count": 141,
      "user": 9.2,
-     "user_count": 4698,
+     "user_count": 4655,
      "scores": {}
     },
     {
@@ -769,7 +928,7 @@
      "meta": 89,
      "meta_count": 121,
      "user": 8.6,
-     "user_count": 654,
+     "user_count": 652,
      "scores": {}
     },
     {
@@ -831,7 +990,7 @@
      "meta": 89,
      "meta_count": 58,
      "user": 8.3,
-     "user_count": 84,
+     "user_count": 85,
      "scores": {}
     },
     {
@@ -899,7 +1058,7 @@
      "meta": 88,
      "meta_count": 58,
      "user": 8.2,
-     "user_count": 96,
+     "user_count": 98,
      "scores": {}
     },
     {
@@ -1011,8 +1170,8 @@
      "dev": "Lancarse",
      "pub": "Square Enix",
      "meta": 85,
-     "meta_count": 63,
-     "user": 8.9,
+     "meta_count": 64,
+     "user": 8.8,
      "user_count": 130,
      "scores": {}
     },
@@ -1053,7 +1212,7 @@
      "meta": 85,
      "meta_count": 110,
      "user": 8.7,
-     "user_count": 551,
+     "user_count": 552,
      "scores": {}
     },
     {
@@ -1093,7 +1252,7 @@
      "meta": 85,
      "meta_count": 108,
      "user": 8.5,
-     "user_count": 273,
+     "user_count": 275,
      "scores": {}
     },
     {
@@ -1149,7 +1308,7 @@
      "meta": 82,
      "meta_count": 124,
      "user": 9.1,
-     "user_count": 834,
+     "user_count": 827,
      "scores": {}
     }
    ]
@@ -1158,28 +1317,38 @@
  "sig": {
   "grand-theft-auto-vi": [
    99,
-   161,
+   163,
    5.7
   ],
   "the-legend-of-zelda-ocarina-of-time-2026": [
    95,
-   140,
-   8.3
+   144,
+   9
   ],
   "the-binding-of-isaac-repentance-plus-online": [
    90,
    11,
    8.2
   ],
+  "appulse": [
+   84,
+   7,
+   5.5
+  ],
   "pikmin-4-nintendo-switch-2-edition-plus-dandori": [
    83,
-   35,
+   39,
    6.5
   ],
   "world-of-warcraft-forever": [
    83,
    12,
    6.9
+  ],
+  "marvel-cosmic-invasion-the-siege-of-castle-doom": [
+   81,
+   7,
+   7.8
   ],
   "marvels-guardians-of-the-galaxy-encore-edition": [
    81,
@@ -1198,7 +1367,7 @@
   ],
   "football-manager-27": [
    80,
-   29,
+   31,
    5.5
   ],
   "chivalware": [
@@ -1209,16 +1378,16 @@
   "warhammer-survivors": [
    79,
    19,
-   7
+   6.8
+  ],
+  "9-kings": [
+   78,
+   8,
+   8
   ],
   "sonic-pico-park": [
    78,
    11,
-   7.7
-  ],
-  "9-kings": [
-   78,
-   7,
    7.7
   ],
   "tanuki-pons-summer": [
@@ -1241,40 +1410,50 @@
    7,
    null
   ],
-  "cozy-game-restoration": [
-   75,
-   8,
-   null
-  ],
   "lightyear-frontier": [
    75,
    12,
    null
   ],
-  "hillthorn": [
+  "hela-of-mice-and-magic": [
    75,
-   7,
+   12,
+   null
+  ],
+  "hillthorn": [
+   74,
+   8,
+   null
+  ],
+  "cozy-game-restoration": [
+   74,
+   9,
    null
   ],
   "godzilla-destroy-all-monsters-melee-remastered": [
    74,
-   16,
-   8.6
-  ],
-  "australia-did-it-end-of-the-world-railway-defense": [
-   72,
-   11,
-   6.9
+   17,
+   8.5
   ],
   "theos-cities-of-myth": [
    71,
    10,
    null
   ],
+  "australia-did-it-end-of-the-world-railway-defense": [
+   71,
+   13,
+   6.7
+  ],
   "moomin-midsummer-madness": [
    69,
    9,
    7.8
+  ],
+  "barbie-rewind": [
+   69,
+   7,
+   7.9
   ],
   "ashes-of-the-singularity-ii": [
    65,
@@ -1283,8 +1462,8 @@
   ],
   "shrek-2-remastered": [
    54,
-   7,
-   7.8
+   9,
+   7.3
   ]
  }
 }
