@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-01 19:16",
+ "updated": "2026-12-03 00:28",
  "window": [
-  "2026-11-01",
-  "2026-12-01"
+  "2026-11-03",
+  "2026-12-03"
  ],
- "total": 30,
+ "total": 36,
  "released": [
   {
    "slug": "the-legend-of-zelda-ocarina-of-time-2026",
@@ -23,7 +23,7 @@
    "dev": "Nintendo",
    "pub": "Nintendo",
    "meta": 95,
-   "meta_count": 144,
+   "meta_count": 145,
    "user": 9,
    "user_count": 10000,
    "scores": {
@@ -52,7 +52,7 @@
    "meta": 81,
    "meta_count": 24,
    "user": 8.6,
-   "user_count": 17,
+   "user_count": 15,
    "scores": {
     "Nintendo Life": 70
    }
@@ -100,7 +100,7 @@
    "meta": 74,
    "meta_count": 17,
    "user": 8.5,
-   "user_count": 13,
+   "user_count": 14,
    "scores": {
     "Push Square": 70
    }
@@ -136,7 +136,7 @@
    "meta": 90,
    "meta_count": 11,
    "user": 8.2,
-   "user_count": 21,
+   "user_count": 16,
    "scores": {}
   },
   {
@@ -156,9 +156,9 @@
    "dev": "Nintendo",
    "pub": "Nintendo",
    "meta": 83,
-   "meta_count": 39,
+   "meta_count": 40,
    "user": 6.5,
-   "user_count": 54,
+   "user_count": 49,
    "scores": {
     "Nintendo Life": 70
    }
@@ -213,10 +213,125 @@
    "dev": "Sports Interactive",
    "pub": "Sega",
    "meta": 80,
-   "meta_count": 31,
+   "meta_count": 32,
    "user": 5.5,
-   "user_count": 12,
+   "user_count": 16,
    "scores": {}
+  },
+  {
+   "slug": "warhammer-40000-dawn-of-war-iv",
+   "title": "Warhammer 40,000: Dawn of War IV",
+   "date": "2026-12-03",
+   "url": "https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1791008154.jpg",
+   "plats": [
+    {
+     "n": "PC",
+     "s": 83,
+     "c": 36,
+     "d": "2026-12-03"
+    }
+   ],
+   "dev": "KING Art",
+   "pub": "Deep Silver",
+   "meta": 84,
+   "meta_count": 43,
+   "user": null,
+   "user_count": 0,
+   "scores": {}
+  },
+  {
+   "slug": "rayman-legends-retold",
+   "title": "Rayman Legends Retold",
+   "date": "2026-12-03",
+   "url": "https://www.metacritic.com/game/rayman-legends-retold/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796188829.jpg",
+   "plats": [
+    {
+     "n": "PS5",
+     "s": 83,
+     "c": 54,
+     "d": "2026-12-03"
+    },
+    {
+     "n": "NS2",
+     "s": 84,
+     "c": 25,
+     "d": "2026-12-03"
+    },
+    {
+     "n": "PC",
+     "s": 84,
+     "c": 10,
+     "d": "2026-12-03"
+    },
+    {
+     "n": "XSX",
+     "s": 86,
+     "c": 13,
+     "d": "2026-12-03"
+    }
+   ],
+   "dev": "Ubisoft Montpellier",
+   "pub": "Ubisoft",
+   "meta": 83,
+   "meta_count": 54,
+   "user": null,
+   "user_count": 0,
+   "scores": {
+    "IGN": 90,
+    "Push Square": 80,
+    "Eurogamer": 60
+   }
+  },
+  {
+   "slug": "dragon-quest-monsters-the-withered-world",
+   "title": "Dragon Quest Monsters: The Withered World",
+   "date": "2026-12-03",
+   "url": "https://www.metacritic.com/game/dragon-quest-monsters-the-withered-world/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1790868788.jpg",
+   "plats": [
+    {
+     "n": "NS2",
+     "s": 77,
+     "c": 27,
+     "d": "2026-12-03"
+    },
+    {
+     "n": "XSX",
+     "s": null,
+     "c": 3,
+     "d": "2026-12-03"
+    },
+    {
+     "n": "PS5",
+     "s": 73,
+     "c": 16,
+     "d": "2026-12-03"
+    },
+    {
+     "n": "PC",
+     "s": 84,
+     "c": 4,
+     "d": "2026-12-03"
+    },
+    {
+     "n": "NS",
+     "s": null,
+     "c": 1,
+     "d": "2026-12-03"
+    }
+   ],
+   "dev": "TOSE",
+   "pub": "Square Enix",
+   "meta": 76,
+   "meta_count": 30,
+   "user": null,
+   "user_count": 0,
+   "scores": {
+    "Nintendo Life": 70,
+    "IGN": 70
+   }
   }
  ],
  "watch": [
@@ -239,7 +354,7 @@
    "meta": 81,
    "meta_count": 14,
    "user": 8.2,
-   "user_count": 6,
+   "user_count": 3,
    "scores": {}
   },
   {
@@ -269,7 +384,7 @@
    "title": "Barbie Rewind",
    "date": "2026-11-12",
    "url": "https://www.metacritic.com/game/barbie-rewind/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/6/12/6-1-1245417-17.jpg",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796190896.jpg",
    "plats": [
     {
      "n": "PC",
@@ -370,54 +485,8 @@
    "pub": "PICO PARK Inc.",
    "meta": 78,
    "meta_count": 11,
-   "user": 7.7,
+   "user": 7.6,
    "user_count": 10,
-   "scores": {}
-  },
-  {
-   "slug": "shrek-2-remastered",
-   "title": "Shrek 2 Remastered",
-   "date": "2026-11-10",
-   "url": "https://www.metacritic.com/game/shrek-2-remastered/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/6/12/6-1-1301283-52.jpg",
-   "plats": [
-    {
-     "n": "XSX",
-     "s": null,
-     "c": 1,
-     "d": "2026-11-10"
-    },
-    {
-     "n": "PC",
-     "s": null,
-     "c": 2,
-     "d": "2026-11-10"
-    },
-    {
-     "n": "NS",
-     "s": null,
-     "c": 0,
-     "d": "2026-11-10"
-    },
-    {
-     "n": "NS2",
-     "s": null,
-     "c": 3,
-     "d": "2026-11-10"
-    },
-    {
-     "n": "PS5",
-     "s": 54,
-     "c": 7,
-     "d": "2026-11-10"
-    }
-   ],
-   "dev": "Aspyr",
-   "pub": "Aspyr",
-   "meta": 54,
-   "meta_count": 9,
-   "user": 7.3,
-   "user_count": 5,
    "scores": {}
   },
   {
@@ -484,8 +553,8 @@
    "pub": "Auroch Digital",
    "meta": 79,
    "meta_count": 19,
-   "user": 6.8,
-   "user_count": 8,
+   "user": 6.9,
+   "user_count": 7,
    "scores": {}
   },
   {
@@ -555,31 +624,55 @@
    "scores": {}
   },
   {
-   "slug": "lightyear-frontier",
-   "title": "Lightyear Frontier",
-   "date": "2026-11-04",
-   "url": "https://www.metacritic.com/game/lightyear-frontier/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/6/12/6-1-890837-52.jpg",
+   "slug": "thief-the-dark-project-remastered",
+   "title": "Thief: The Dark Project Remastered",
+   "date": "2026-12-03",
+   "url": "https://www.metacritic.com/game/thief-the-dark-project-remastered/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796189573.jpg",
    "plats": [
     {
-     "n": "PC",
-     "s": 78,
-     "c": 10,
-     "d": "2026-11-04"
+     "n": "PS5",
+     "s": null,
+     "c": 2,
+     "d": "2026-12-03"
     },
     {
      "n": "XSX",
      "s": null,
-     "c": 2,
-     "d": "2026-11-04"
+     "c": 0,
+     "d": "2026-12-03"
+    },
+    {
+     "n": "PS4",
+     "s": null,
+     "c": 0,
+     "d": "2026-12-03"
+    },
+    {
+     "n": "PC",
+     "s": 89,
+     "c": 10,
+     "d": "2026-12-03"
+    },
+    {
+     "n": "NS2",
+     "s": 73,
+     "c": 5,
+     "d": "2026-12-03"
+    },
+    {
+     "n": "NS",
+     "s": null,
+     "c": 0,
+     "d": "2026-12-03"
     }
    ],
-   "dev": "Frame Break",
-   "pub": "Frame Break",
-   "meta": 75,
-   "meta_count": 12,
+   "dev": "Nightdive Studios",
+   "pub": "Atari",
+   "meta": 89,
+   "meta_count": 10,
    "user": null,
-   "user_count": 1,
+   "user_count": 0,
    "scores": {}
   },
   {
@@ -616,10 +709,38 @@
    ],
    "dev": "Windup Games",
    "pub": "Knights Peak",
+   "meta": 76,
+   "meta_count": 13,
+   "user": null,
+   "user_count": 0,
+   "scores": {}
+  },
+  {
+   "slug": "lightyear-frontier",
+   "title": "Lightyear Frontier",
+   "date": "2026-11-04",
+   "url": "https://www.metacritic.com/game/lightyear-frontier/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/6/12/6-1-890837-52.jpg",
+   "plats": [
+    {
+     "n": "PC",
+     "s": 78,
+     "c": 10,
+     "d": "2026-11-04"
+    },
+    {
+     "n": "XSX",
+     "s": null,
+     "c": 2,
+     "d": "2026-11-04"
+    }
+   ],
+   "dev": "Frame Break",
+   "pub": "Frame Break",
    "meta": 75,
    "meta_count": 12,
    "user": null,
-   "user_count": 0,
+   "user_count": 1,
    "scores": {}
   },
   {
@@ -645,68 +766,7 @@
    "scores": {}
   }
  ],
- "upcoming": [
-  {
-   "slug": "warhammer-40000-dawn-of-war-iv",
-   "title": "Warhammer 40,000: Dawn of War IV",
-   "date": "2026-12-03",
-   "url": "https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/",
-   "meta": 83,
-   "plats": [
-    {
-     "n": "PC",
-     "s": 83,
-     "c": 36,
-     "d": "2026-12-03"
-    }
-   ],
-   "dev": "KING Art",
-   "pub": "Deep Silver",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1791008154.jpg"
-  },
-  {
-   "slug": "dragon-quest-monsters-the-withered-world",
-   "title": "Dragon Quest Monsters: The Withered World",
-   "date": "2026-12-03",
-   "url": "https://www.metacritic.com/game/dragon-quest-monsters-the-withered-world/",
-   "meta": 77,
-   "plats": [
-    {
-     "n": "NS2",
-     "s": 77,
-     "c": 27,
-     "d": "2026-12-03"
-    },
-    {
-     "n": "XSX",
-     "s": null,
-     "c": 3,
-     "d": "2026-12-03"
-    },
-    {
-     "n": "PS5",
-     "s": 73,
-     "c": 16,
-     "d": "2026-12-03"
-    },
-    {
-     "n": "PC",
-     "s": 84,
-     "c": 4,
-     "d": "2026-12-03"
-    },
-    {
-     "n": "NS",
-     "s": null,
-     "c": 1,
-     "d": "2026-12-03"
-    }
-   ],
-   "dev": "TOSE",
-   "pub": "Square Enix",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1790868788.jpg"
-  }
- ],
+ "upcoming": [],
  "annual": [
   {
    "year": 2026,
@@ -756,7 +816,7 @@
      "dev": "Nintendo",
      "pub": "Nintendo",
      "meta": 95,
-     "meta_count": 144,
+     "meta_count": 145,
      "user": 9,
      "user_count": 10000,
      "scores": {}
@@ -948,9 +1008,9 @@
      "dev": "Nintendo",
      "pub": "Nintendo",
      "meta": 89,
-     "meta_count": 115,
+     "meta_count": 116,
      "user": 8.5,
-     "user_count": 423,
+     "user_count": 418,
      "scores": {}
     },
     {
@@ -1018,7 +1078,7 @@
      "meta": 88,
      "meta_count": 60,
      "user": 8.7,
-     "user_count": 645,
+     "user_count": 669,
      "scores": {}
     },
     {
@@ -1172,7 +1232,7 @@
      "meta": 85,
      "meta_count": 64,
      "user": 8.8,
-     "user_count": 130,
+     "user_count": 123,
      "scores": {}
     },
     {
@@ -1284,8 +1344,8 @@
      "dev": "Remedy Entertainment",
      "pub": "Remedy Entertainment",
      "meta": 83,
-     "meta_count": 90,
-     "user": 8.7,
+     "meta_count": 91,
+     "user": 8.6,
      "user_count": 307,
      "scores": {}
     },
@@ -1307,7 +1367,7 @@
      "pub": "Nintendo",
      "meta": 82,
      "meta_count": 124,
-     "user": 9.1,
+     "user": 9.2,
      "user_count": 827,
      "scores": {}
     }
@@ -1322,7 +1382,7 @@
   ],
   "the-legend-of-zelda-ocarina-of-time-2026": [
    95,
-   144,
+   145,
    9
   ],
   "the-binding-of-isaac-repentance-plus-online": [
@@ -1330,15 +1390,30 @@
    11,
    8.2
   ],
+  "thief-the-dark-project-remastered": [
+   89,
+   10,
+   null
+  ],
+  "warhammer-40000-dawn-of-war-iv": [
+   84,
+   43,
+   null
+  ],
   "appulse": [
    84,
-   7,
-   5.5
+   8,
+   null
   ],
   "pikmin-4-nintendo-switch-2-edition-plus-dandori": [
    83,
-   39,
+   40,
    6.5
+  ],
+  "rayman-legends-retold": [
+   83,
+   54,
+   null
   ],
   "world-of-warcraft-forever": [
    83,
@@ -1348,7 +1423,7 @@
   "marvel-cosmic-invasion-the-siege-of-castle-doom": [
    81,
    7,
-   7.8
+   7.7
   ],
   "marvels-guardians-of-the-galaxy-encore-edition": [
    81,
@@ -1360,15 +1435,20 @@
    24,
    8.6
   ],
+  "football-manager-27": [
+   80,
+   32,
+   5.5
+  ],
   "milki-delivery": [
    80,
    10,
    6.1
   ],
-  "football-manager-27": [
+  "aeterna-lucis": [
    80,
-   31,
-   5.5
+   8,
+   null
   ],
   "chivalware": [
    79,
@@ -1378,7 +1458,7 @@
   "warhammer-survivors": [
    79,
    19,
-   6.8
+   6.9
   ],
   "9-kings": [
    78,
@@ -1388,7 +1468,12 @@
   "sonic-pico-park": [
    78,
    11,
-   7.7
+   7.6
+  ],
+  "springs-eternal": [
+   77,
+   7,
+   null
   ],
   "tanuki-pons-summer": [
    77,
@@ -1400,10 +1485,20 @@
    8,
    7.7
   ],
+  "dragon-quest-monsters-the-withered-world": [
+   76,
+   30,
+   null
+  ],
   "annihilated": [
    76,
    10,
    8.2
+  ],
+  "hela-of-mice-and-magic": [
+   76,
+   13,
+   null
   ],
   "faraway": [
    76,
@@ -1411,11 +1506,6 @@
    null
   ],
   "lightyear-frontier": [
-   75,
-   12,
-   null
-  ],
-  "hela-of-mice-and-magic": [
    75,
    12,
    null
