@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-03 00:28",
+ "updated": "2026-12-04 03:11",
  "window": [
-  "2026-11-03",
-  "2026-12-03"
+  "2026-11-04",
+  "2026-12-04"
  ],
  "total": 36,
  "released": [
@@ -23,8 +23,8 @@
    "dev": "Nintendo",
    "pub": "Nintendo",
    "meta": 95,
-   "meta_count": 145,
-   "user": 9,
+   "meta_count": 147,
+   "user": 9.1,
    "user_count": 10000,
    "scores": {
     "Eurogamer": 100,
@@ -55,54 +55,6 @@
    "user_count": 15,
    "scores": {
     "Nintendo Life": 70
-   }
-  },
-  {
-   "slug": "godzilla-destroy-all-monsters-melee-remastered",
-   "title": "Godzilla: Destroy All Monsters Melee Remastered",
-   "date": "2026-11-03",
-   "url": "https://www.metacritic.com/game/godzilla-destroy-all-monsters-melee-remastered/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1790868499.jpg",
-   "plats": [
-    {
-     "n": "PS5",
-     "s": 76,
-     "c": 11,
-     "d": "2026-11-03"
-    },
-    {
-     "n": "XSX",
-     "s": null,
-     "c": 1,
-     "d": "2026-11-03"
-    },
-    {
-     "n": "PC",
-     "s": 70,
-     "c": 8,
-     "d": "2026-11-03"
-    },
-    {
-     "n": "NS2",
-     "s": 69,
-     "c": 9,
-     "d": "2026-11-03"
-    },
-    {
-     "n": "NS",
-     "s": null,
-     "c": 0,
-     "d": "2026-11-03"
-    }
-   ],
-   "dev": "Pipeworks Software, Inc.",
-   "pub": "Atari",
-   "meta": 74,
-   "meta_count": 17,
-   "user": 8.5,
-   "user_count": 14,
-   "scores": {
-    "Push Square": 70
    }
   },
   {
@@ -213,8 +165,8 @@
    "dev": "Sports Interactive",
    "pub": "Sega",
    "meta": 80,
-   "meta_count": 32,
-   "user": 5.5,
+   "meta_count": 34,
+   "user": 5.6,
    "user_count": 16,
    "scores": {}
   },
@@ -235,7 +187,7 @@
    "dev": "KING Art",
    "pub": "Deep Silver",
    "meta": 84,
-   "meta_count": 43,
+   "meta_count": 44,
    "user": null,
    "user_count": 0,
    "scores": {}
@@ -275,7 +227,7 @@
    "dev": "Ubisoft Montpellier",
    "pub": "Ubisoft",
    "meta": 83,
-   "meta_count": 54,
+   "meta_count": 56,
    "user": null,
    "user_count": 0,
    "scores": {
@@ -325,7 +277,7 @@
    "dev": "TOSE",
    "pub": "Square Enix",
    "meta": 76,
-   "meta_count": 30,
+   "meta_count": 31,
    "user": null,
    "user_count": 0,
    "scores": {
@@ -335,6 +287,46 @@
   }
  ],
  "watch": [
+  {
+   "slug": "hela-of-mice-and-magic",
+   "title": "Hela: of Mice & Magic",
+   "date": "2026-12-01",
+   "url": "https://www.metacritic.com/game/hela-of-mice-and-magic/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796067775.jpg",
+   "plats": [
+    {
+     "n": "PS5",
+     "s": 75,
+     "c": 12,
+     "d": "2026-12-01"
+    },
+    {
+     "n": "XSX",
+     "s": null,
+     "c": 1,
+     "d": "2026-12-01"
+    },
+    {
+     "n": "PC",
+     "s": 83,
+     "c": 8,
+     "d": "2026-12-01"
+    },
+    {
+     "n": "NS2",
+     "s": null,
+     "c": 2,
+     "d": "2026-12-01"
+    }
+   ],
+   "dev": "Windup Games",
+   "pub": "Knights Peak",
+   "meta": 76,
+   "meta_count": 13,
+   "user": 8.8,
+   "user_count": 0,
+   "scores": {}
+  },
   {
    "slug": "marvels-guardians-of-the-galaxy-encore-edition",
    "title": "Marvel's Guardians of the Galaxy: Encore Edition",
@@ -676,46 +668,6 @@
    "scores": {}
   },
   {
-   "slug": "hela-of-mice-and-magic",
-   "title": "Hela: of Mice & Magic",
-   "date": "2026-12-01",
-   "url": "https://www.metacritic.com/game/hela-of-mice-and-magic/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796067775.jpg",
-   "plats": [
-    {
-     "n": "PS5",
-     "s": 75,
-     "c": 12,
-     "d": "2026-12-01"
-    },
-    {
-     "n": "XSX",
-     "s": null,
-     "c": 1,
-     "d": "2026-12-01"
-    },
-    {
-     "n": "PC",
-     "s": 83,
-     "c": 8,
-     "d": "2026-12-01"
-    },
-    {
-     "n": "NS2",
-     "s": null,
-     "c": 2,
-     "d": "2026-12-01"
-    }
-   ],
-   "dev": "Windup Games",
-   "pub": "Knights Peak",
-   "meta": 76,
-   "meta_count": 13,
-   "user": null,
-   "user_count": 0,
-   "scores": {}
-  },
-  {
    "slug": "lightyear-frontier",
    "title": "Lightyear Frontier",
    "date": "2026-11-04",
@@ -760,7 +712,7 @@
    "dev": "Triskell Interactive",
    "pub": "DotEmu",
    "meta": 71,
-   "meta_count": 10,
+   "meta_count": 11,
    "user": null,
    "user_count": 0,
    "scores": {}
@@ -816,8 +768,8 @@
      "dev": "Nintendo",
      "pub": "Nintendo",
      "meta": 95,
-     "meta_count": 145,
-     "user": 9,
+     "meta_count": 147,
+     "user": 9.1,
      "user_count": 10000,
      "scores": {}
     },
@@ -1382,8 +1334,8 @@
   ],
   "the-legend-of-zelda-ocarina-of-time-2026": [
    95,
-   145,
-   9
+   147,
+   9.1
   ],
   "the-binding-of-isaac-repentance-plus-online": [
    90,
@@ -1397,7 +1349,7 @@
   ],
   "warhammer-40000-dawn-of-war-iv": [
    84,
-   43,
+   44,
    null
   ],
   "appulse": [
@@ -1412,7 +1364,7 @@
   ],
   "rayman-legends-retold": [
    83,
-   54,
+   56,
    null
   ],
   "world-of-warcraft-forever": [
@@ -1430,25 +1382,30 @@
    14,
    8.2
   ],
+  "aeterna-lucis": [
+   81,
+   9,
+   null
+  ],
   "stellar-blade-complete-edition": [
    81,
    24,
    8.6
   ],
+  "petit-planet": [
+   80,
+   8,
+   null
+  ],
   "football-manager-27": [
    80,
-   32,
-   5.5
+   34,
+   5.6
   ],
   "milki-delivery": [
    80,
    10,
    6.1
-  ],
-  "aeterna-lucis": [
-   80,
-   8,
-   null
   ],
   "chivalware": [
    79,
@@ -1485,11 +1442,6 @@
    8,
    7.7
   ],
-  "dragon-quest-monsters-the-withered-world": [
-   76,
-   30,
-   null
-  ],
   "annihilated": [
    76,
    10,
@@ -1498,6 +1450,11 @@
   "hela-of-mice-and-magic": [
    76,
    13,
+   8.8
+  ],
+  "dragon-quest-monsters-the-withered-world": [
+   76,
+   31,
    null
   ],
   "faraway": [
@@ -1520,14 +1477,9 @@
    9,
    null
   ],
-  "godzilla-destroy-all-monsters-melee-remastered": [
-   74,
-   17,
-   8.5
-  ],
   "theos-cities-of-myth": [
    71,
-   10,
+   11,
    null
   ],
   "australia-did-it-end-of-the-world-railway-defense": [
