@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-04 03:11",
+ "updated": "2026-12-05 10:42",
  "window": [
-  "2026-11-04",
-  "2026-12-04"
+  "2026-11-05",
+  "2026-12-05"
  ],
- "total": 36,
+ "total": 34,
  "released": [
   {
    "slug": "the-legend-of-zelda-ocarina-of-time-2026",
@@ -34,6 +34,28 @@
    }
   },
   {
+   "slug": "warhammer-40000-dawn-of-war-iv",
+   "title": "Warhammer 40,000: Dawn of War IV",
+   "date": "2026-12-03",
+   "url": "https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1791008154.jpg",
+   "plats": [
+    {
+     "n": "PC",
+     "s": 83,
+     "c": 36,
+     "d": "2026-12-03"
+    }
+   ],
+   "dev": "KING Art",
+   "pub": "Deep Silver",
+   "meta": 84,
+   "meta_count": 50,
+   "user": 8.8,
+   "user_count": 0,
+   "scores": {}
+  },
+  {
    "slug": "stellar-blade-complete-edition",
    "title": "Stellar Blade: Complete Edition",
    "date": "2026-11-05",
@@ -51,189 +73,10 @@
    "pub": "SHIFT UP Corporation",
    "meta": 81,
    "meta_count": 24,
-   "user": 8.6,
+   "user": 8.7,
    "user_count": 15,
    "scores": {
     "Nintendo Life": 70
-   }
-  },
-  {
-   "slug": "the-binding-of-isaac-repentance-plus-online",
-   "title": "The Binding of Isaac: Repentance + Online",
-   "date": "2026-11-19",
-   "url": "https://www.metacritic.com/game/the-binding-of-isaac-repentance-plus-online/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/6/12/6-1-1174557-17.jpg",
-   "plats": [
-    {
-     "n": "PS5",
-     "s": 88,
-     "c": 4,
-     "d": "2026-11-19"
-    },
-    {
-     "n": "XSX",
-     "s": null,
-     "c": 0,
-     "d": "2026-11-19"
-    },
-    {
-     "n": "NS2",
-     "s": 89,
-     "c": 9,
-     "d": "2026-11-19"
-    }
-   ],
-   "dev": "Nicalis",
-   "pub": "Nicalis",
-   "meta": 90,
-   "meta_count": 11,
-   "user": 8.2,
-   "user_count": 16,
-   "scores": {}
-  },
-  {
-   "slug": "pikmin-4-nintendo-switch-2-edition-plus-dandori",
-   "title": "Pikmin 4: Nintendo Switch 2 Edition + Dandori Academy",
-   "date": "2026-11-12",
-   "url": "https://www.metacritic.com/game/pikmin-4-nintendo-switch-2-edition-plus-dandori/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/6/12/6-1-1282297-52.jpg",
-   "plats": [
-    {
-     "n": "NS2",
-     "s": 84,
-     "c": 22,
-     "d": "2026-11-12"
-    }
-   ],
-   "dev": "Nintendo",
-   "pub": "Nintendo",
-   "meta": 83,
-   "meta_count": 40,
-   "user": 6.5,
-   "user_count": 49,
-   "scores": {
-    "Nintendo Life": 70
-   }
-  },
-  {
-   "slug": "grand-theft-auto-vi",
-   "title": "Grand Theft Auto VI",
-   "date": "2026-11-19",
-   "url": "https://www.metacritic.com/game/grand-theft-auto-vi/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1781823122.jpg",
-   "plats": [
-    {
-     "n": "PS5",
-     "s": 99,
-     "c": 156,
-     "d": "2026-11-19"
-    },
-    {
-     "n": "XSX",
-     "s": 99,
-     "c": 14,
-     "d": "2026-11-19"
-    }
-   ],
-   "dev": "Rockstar Games",
-   "pub": "Rockstar Games",
-   "meta": 99,
-   "meta_count": 163,
-   "user": 5.7,
-   "user_count": 10000,
-   "scores": {
-    "GameSpot": 100,
-    "Push Square": 100,
-    "IGN": 100,
-    "Eurogamer": 100
-   }
-  },
-  {
-   "slug": "football-manager-27",
-   "title": "Football Manager 27",
-   "date": "2026-11-10",
-   "url": "https://www.metacritic.com/game/football-manager-27/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1793819120.jpg",
-   "plats": [
-    {
-     "n": "PC",
-     "s": 81,
-     "c": 13,
-     "d": "2026-11-10"
-    }
-   ],
-   "dev": "Sports Interactive",
-   "pub": "Sega",
-   "meta": 80,
-   "meta_count": 34,
-   "user": 5.6,
-   "user_count": 16,
-   "scores": {}
-  },
-  {
-   "slug": "warhammer-40000-dawn-of-war-iv",
-   "title": "Warhammer 40,000: Dawn of War IV",
-   "date": "2026-12-03",
-   "url": "https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1791008154.jpg",
-   "plats": [
-    {
-     "n": "PC",
-     "s": 83,
-     "c": 36,
-     "d": "2026-12-03"
-    }
-   ],
-   "dev": "KING Art",
-   "pub": "Deep Silver",
-   "meta": 84,
-   "meta_count": 44,
-   "user": null,
-   "user_count": 0,
-   "scores": {}
-  },
-  {
-   "slug": "rayman-legends-retold",
-   "title": "Rayman Legends Retold",
-   "date": "2026-12-03",
-   "url": "https://www.metacritic.com/game/rayman-legends-retold/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796188829.jpg",
-   "plats": [
-    {
-     "n": "PS5",
-     "s": 83,
-     "c": 54,
-     "d": "2026-12-03"
-    },
-    {
-     "n": "NS2",
-     "s": 84,
-     "c": 25,
-     "d": "2026-12-03"
-    },
-    {
-     "n": "PC",
-     "s": 84,
-     "c": 10,
-     "d": "2026-12-03"
-    },
-    {
-     "n": "XSX",
-     "s": 86,
-     "c": 13,
-     "d": "2026-12-03"
-    }
-   ],
-   "dev": "Ubisoft Montpellier",
-   "pub": "Ubisoft",
-   "meta": 83,
-   "meta_count": 56,
-   "user": null,
-   "user_count": 0,
-   "scores": {
-    "IGN": 90,
-    "Push Square": 80,
-    "Eurogamer": 60
    }
   },
   {
@@ -277,13 +120,170 @@
    "dev": "TOSE",
    "pub": "Square Enix",
    "meta": 76,
-   "meta_count": 31,
-   "user": null,
+   "meta_count": 34,
+   "user": 8.5,
    "user_count": 0,
    "scores": {
     "Nintendo Life": 70,
     "IGN": 70
    }
+  },
+  {
+   "slug": "the-binding-of-isaac-repentance-plus-online",
+   "title": "The Binding of Isaac: Repentance + Online",
+   "date": "2026-11-19",
+   "url": "https://www.metacritic.com/game/the-binding-of-isaac-repentance-plus-online/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/6/12/6-1-1174557-17.jpg",
+   "plats": [
+    {
+     "n": "PS5",
+     "s": 88,
+     "c": 4,
+     "d": "2026-11-19"
+    },
+    {
+     "n": "XSX",
+     "s": null,
+     "c": 0,
+     "d": "2026-11-19"
+    },
+    {
+     "n": "NS2",
+     "s": 89,
+     "c": 9,
+     "d": "2026-11-19"
+    }
+   ],
+   "dev": "Nicalis",
+   "pub": "Nicalis",
+   "meta": 90,
+   "meta_count": 11,
+   "user": 8.2,
+   "user_count": 16,
+   "scores": {}
+  },
+  {
+   "slug": "rayman-legends-retold",
+   "title": "Rayman Legends Retold",
+   "date": "2026-12-03",
+   "url": "https://www.metacritic.com/game/rayman-legends-retold/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796188829.jpg",
+   "plats": [
+    {
+     "n": "PS5",
+     "s": 83,
+     "c": 54,
+     "d": "2026-12-03"
+    },
+    {
+     "n": "NS2",
+     "s": 84,
+     "c": 25,
+     "d": "2026-12-03"
+    },
+    {
+     "n": "PC",
+     "s": 84,
+     "c": 10,
+     "d": "2026-12-03"
+    },
+    {
+     "n": "XSX",
+     "s": 86,
+     "c": 13,
+     "d": "2026-12-03"
+    }
+   ],
+   "dev": "Ubisoft Montpellier",
+   "pub": "Ubisoft",
+   "meta": 83,
+   "meta_count": 58,
+   "user": 7.1,
+   "user_count": 0,
+   "scores": {
+    "IGN": 90,
+    "Push Square": 80,
+    "Eurogamer": 60
+   }
+  },
+  {
+   "slug": "pikmin-4-nintendo-switch-2-edition-plus-dandori",
+   "title": "Pikmin 4: Nintendo Switch 2 Edition + Dandori Academy",
+   "date": "2026-11-12",
+   "url": "https://www.metacritic.com/game/pikmin-4-nintendo-switch-2-edition-plus-dandori/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/6/12/6-1-1282297-52.jpg",
+   "plats": [
+    {
+     "n": "NS2",
+     "s": 84,
+     "c": 22,
+     "d": "2026-11-12"
+    }
+   ],
+   "dev": "Nintendo",
+   "pub": "Nintendo",
+   "meta": 83,
+   "meta_count": 41,
+   "user": 6.5,
+   "user_count": 49,
+   "scores": {
+    "Nintendo Life": 70
+   }
+  },
+  {
+   "slug": "grand-theft-auto-vi",
+   "title": "Grand Theft Auto VI",
+   "date": "2026-11-19",
+   "url": "https://www.metacritic.com/game/grand-theft-auto-vi/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1781823122.jpg",
+   "plats": [
+    {
+     "n": "PS5",
+     "s": 99,
+     "c": 156,
+     "d": "2026-11-19"
+    },
+    {
+     "n": "XSX",
+     "s": 99,
+     "c": 14,
+     "d": "2026-11-19"
+    }
+   ],
+   "dev": "Rockstar Games",
+   "pub": "Rockstar Games",
+   "meta": 99,
+   "meta_count": 164,
+   "user": 6.1,
+   "user_count": 10000,
+   "scores": {
+    "GameSpot": 100,
+    "Push Square": 100,
+    "IGN": 100,
+    "Eurogamer": 100
+   }
+  },
+  {
+   "slug": "football-manager-27",
+   "title": "Football Manager 27",
+   "date": "2026-11-10",
+   "url": "https://www.metacritic.com/game/football-manager-27/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1793819120.jpg",
+   "plats": [
+    {
+     "n": "PC",
+     "s": 81,
+     "c": 13,
+     "d": "2026-11-10"
+    }
+   ],
+   "dev": "Sports Interactive",
+   "pub": "Sega",
+   "meta": 80,
+   "meta_count": 34,
+   "user": 5.6,
+   "user_count": 16,
+   "scores": {}
   }
  ],
  "watch": [
@@ -323,7 +323,7 @@
    "pub": "Knights Peak",
    "meta": 76,
    "meta_count": 13,
-   "user": 8.8,
+   "user": 9.2,
    "user_count": 0,
    "scores": {}
   },
@@ -482,25 +482,49 @@
    "scores": {}
   },
   {
-   "slug": "world-of-warcraft-forever",
-   "title": "World of Warcraft: Forever",
-   "date": "2026-11-04",
-   "url": "https://www.metacritic.com/game/world-of-warcraft-forever/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1794591329.jpg",
+   "slug": "shrek-2-remastered",
+   "title": "Shrek 2 Remastered",
+   "date": "2026-11-10",
+   "url": "https://www.metacritic.com/game/shrek-2-remastered/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/6/12/6-1-1301283-52.jpg",
    "plats": [
     {
+     "n": "XSX",
+     "s": null,
+     "c": 2,
+     "d": "2026-11-10"
+    },
+    {
      "n": "PC",
-     "s": 84,
-     "c": 7,
-     "d": "2026-11-04"
+     "s": 44,
+     "c": 4,
+     "d": "2026-11-10"
+    },
+    {
+     "n": "NS",
+     "s": null,
+     "c": 1,
+     "d": "2026-11-10"
+    },
+    {
+     "n": "NS2",
+     "s": 48,
+     "c": 4,
+     "d": "2026-11-10"
+    },
+    {
+     "n": "PS5",
+     "s": 53,
+     "c": 10,
+     "d": "2026-11-10"
     }
    ],
-   "dev": "Blizzard Entertainment",
-   "pub": "Blizzard Entertainment",
-   "meta": 83,
-   "meta_count": 12,
-   "user": 6.9,
-   "user_count": 80,
+   "dev": "Aspyr",
+   "pub": "Aspyr",
+   "meta": 53,
+   "meta_count": 10,
+   "user": 7.2,
+   "user_count": 4,
    "scores": {}
   },
   {
@@ -661,64 +685,173 @@
    ],
    "dev": "Nightdive Studios",
    "pub": "Atari",
-   "meta": 89,
-   "meta_count": 10,
+   "meta": 86,
+   "meta_count": 14,
    "user": null,
    "user_count": 0,
    "scores": {}
   },
   {
-   "slug": "lightyear-frontier",
-   "title": "Lightyear Frontier",
-   "date": "2026-11-04",
-   "url": "https://www.metacritic.com/game/lightyear-frontier/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/6/12/6-1-890837-52.jpg",
+   "slug": "aeterna-lucis",
+   "title": "Aeterna Lucis",
+   "date": "2026-12-03",
+   "url": "https://www.metacritic.com/game/aeterna-lucis/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1793814217.jpg",
    "plats": [
     {
      "n": "PC",
-     "s": 78,
-     "c": 10,
-     "d": "2026-11-04"
+     "s": 80,
+     "c": 8,
+     "d": "2026-12-03"
+    },
+    {
+     "n": "PS5",
+     "s": 80,
+     "c": 11,
+     "d": "2026-12-03"
     },
     {
      "n": "XSX",
      "s": null,
-     "c": 2,
-     "d": "2026-11-04"
+     "c": 1,
+     "d": "2026-12-03"
+    },
+    {
+     "n": "NS",
+     "s": null,
+     "c": 0,
+     "d": "2026-12-03"
+    },
+    {
+     "n": "PS4",
+     "s": null,
+     "c": 0,
+     "d": null
+    },
+    {
+     "n": "XB1",
+     "s": null,
+     "c": 0,
+     "d": "2026-12-03"
+    },
+    {
+     "n": "NS2",
+     "s": null,
+     "c": 0,
+     "d": "2026-12-03"
     }
    ],
-   "dev": "Frame Break",
-   "pub": "Frame Break",
-   "meta": 75,
-   "meta_count": 12,
+   "dev": "Aeternum Game Studios",
+   "pub": "Aeternum Game Studios",
+   "meta": 80,
+   "meta_count": 11,
    "user": null,
-   "user_count": 1,
+   "user_count": 0,
    "scores": {}
   },
   {
-   "slug": "theos-cities-of-myth",
-   "title": "Theos: Cities of Myth",
-   "date": "2026-11-04",
-   "url": "https://www.metacritic.com/game/theos-cities-of-myth/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/6/12/6-1-1242534-52.jpg",
+   "slug": "petit-planet",
+   "title": "Petit Planet",
+   "date": "2026-12-04",
+   "url": "https://www.metacritic.com/game/petit-planet/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796349938.jpg",
    "plats": [
     {
      "n": "PC",
-     "s": 71,
-     "c": 10,
-     "d": "2026-11-04"
+     "s": 80,
+     "c": 13,
+     "d": "2026-12-04"
+    },
+    {
+     "n": "iOS",
+     "s": null,
+     "c": 2,
+     "d": "2026-12-04"
+    },
+    {
+     "n": "NS2",
+     "s": null,
+     "c": 0,
+     "d": null
     }
    ],
-   "dev": "Triskell Interactive",
-   "pub": "DotEmu",
-   "meta": 71,
-   "meta_count": 11,
+   "dev": "miHoYo",
+   "pub": "miHoYo",
+   "meta": 80,
+   "meta_count": 13,
    "user": null,
    "user_count": 0,
    "scores": {}
   }
  ],
- "upcoming": [],
+ "upcoming": [
+  {
+   "slug": "guns-of-eschaton",
+   "title": "Guns of Eschaton",
+   "date": "2026-12-08",
+   "url": "https://www.metacritic.com/game/guns-of-eschaton/",
+   "meta": 76,
+   "plats": [
+    {
+     "n": "XSX",
+     "s": null,
+     "c": 3,
+     "d": "2026-12-08"
+    },
+    {
+     "n": "PS5",
+     "s": null,
+     "c": 1,
+     "d": "2026-12-08"
+    },
+    {
+     "n": "PC",
+     "s": 76,
+     "c": 9,
+     "d": "2026-12-08"
+    }
+   ],
+   "dev": "Eschatology Entertainment",
+   "pub": "4Divinity",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796403488.jpg"
+  },
+  {
+   "slug": "attack-on-titan-3",
+   "title": "Attack on Titan 3",
+   "date": "2026-12-10",
+   "url": "https://www.metacritic.com/game/attack-on-titan-3/",
+   "meta": 73,
+   "plats": [
+    {
+     "n": "PC",
+     "s": 80,
+     "c": 9,
+     "d": "2026-12-10"
+    },
+    {
+     "n": "PS5",
+     "s": 73,
+     "c": 14,
+     "d": "2026-12-10"
+    },
+    {
+     "n": "XSX",
+     "s": null,
+     "c": 2,
+     "d": "2026-12-10"
+    },
+    {
+     "n": "NS2",
+     "s": null,
+     "c": 0,
+     "d": "2026-12-10"
+    }
+   ],
+   "dev": "Omega Force",
+   "pub": "Koei Tecmo Games",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1791008275.jpg"
+  }
+ ],
  "annual": [
   {
    "year": 2026,
@@ -746,8 +879,8 @@
      "dev": "Rockstar Games",
      "pub": "Rockstar Games",
      "meta": 99,
-     "meta_count": 163,
-     "user": 5.7,
+     "meta_count": 164,
+     "user": 6.1,
      "user_count": 10000,
      "scores": {}
     },
@@ -1104,7 +1237,7 @@
      "meta": 88,
      "meta_count": 83,
      "user": 8.1,
-     "user_count": 60,
+     "user_count": 63,
      "scores": {}
     },
     {
@@ -1138,7 +1271,7 @@
      "meta": 87,
      "meta_count": 76,
      "user": 8.9,
-     "user_count": 85,
+     "user_count": 87,
      "scores": {}
     },
     {
@@ -1298,7 +1431,7 @@
      "meta": 83,
      "meta_count": 91,
      "user": 8.6,
-     "user_count": 307,
+     "user_count": 304,
      "scores": {}
     },
     {
@@ -1329,8 +1462,8 @@
  "sig": {
   "grand-theft-auto-vi": [
    99,
-   163,
-   5.7
+   164,
+   6.1
   ],
   "the-legend-of-zelda-ocarina-of-time-2026": [
    95,
@@ -1343,34 +1476,34 @@
    8.2
   ],
   "thief-the-dark-project-remastered": [
-   89,
-   10,
+   86,
+   14,
    null
   ],
   "warhammer-40000-dawn-of-war-iv": [
    84,
-   44,
-   null
+   50,
+   8.8
   ],
   "appulse": [
    84,
    8,
    null
   ],
-  "pikmin-4-nintendo-switch-2-edition-plus-dandori": [
-   83,
-   40,
-   6.5
-  ],
   "rayman-legends-retold": [
    83,
-   56,
-   null
+   58,
+   7.1
   ],
-  "world-of-warcraft-forever": [
+  "pikmin-4-nintendo-switch-2-edition-plus-dandori": [
    83,
-   12,
-   6.9
+   41,
+   6.5
+  ],
+  "waltz-and-jam": [
+   83,
+   7,
+   null
   ],
   "marvel-cosmic-invasion-the-siege-of-castle-doom": [
    81,
@@ -1382,20 +1515,10 @@
    14,
    8.2
   ],
-  "aeterna-lucis": [
-   81,
-   9,
-   null
-  ],
   "stellar-blade-complete-edition": [
    81,
    24,
-   8.6
-  ],
-  "petit-planet": [
-   80,
-   8,
-   null
+   8.7
   ],
   "football-manager-27": [
    80,
@@ -1406,6 +1529,16 @@
    80,
    10,
    6.1
+  ],
+  "aeterna-lucis": [
+   80,
+   11,
+   null
+  ],
+  "petit-planet": [
+   80,
+   13,
+   null
   ],
   "chivalware": [
    79,
@@ -1426,6 +1559,11 @@
    78,
    11,
    7.6
+  ],
+  "psycho-sleuth": [
+   78,
+   7,
+   null
   ],
   "springs-eternal": [
    77,
@@ -1450,36 +1588,21 @@
   "hela-of-mice-and-magic": [
    76,
    13,
-   8.8
+   9.2
   ],
   "dragon-quest-monsters-the-withered-world": [
    76,
-   31,
-   null
+   34,
+   8.5
   ],
   "faraway": [
    76,
    7,
    null
   ],
-  "lightyear-frontier": [
-   75,
-   12,
-   null
-  ],
   "hillthorn": [
    74,
    8,
-   null
-  ],
-  "cozy-game-restoration": [
-   74,
-   9,
-   null
-  ],
-  "theos-cities-of-myth": [
-   71,
-   11,
    null
   ],
   "australia-did-it-end-of-the-world-railway-defense": [
@@ -1503,9 +1626,9 @@
    6
   ],
   "shrek-2-remastered": [
-   54,
-   9,
-   7.3
+   53,
+   10,
+   7.2
   ]
  }
 }
