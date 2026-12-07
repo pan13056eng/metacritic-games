@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-06 10:23",
+ "updated": "2026-12-07 11:33",
  "window": [
-  "2026-11-06",
-  "2026-12-06"
+  "2026-11-07",
+  "2026-12-07"
  ],
  "total": 28,
  "released": [
@@ -63,7 +63,7 @@
    "dev": "Ubisoft Montpellier",
    "pub": "Ubisoft",
    "meta": 83,
-   "meta_count": 58,
+   "meta_count": 59,
    "user": 8.6,
    "user_count": 0,
    "scores": {
@@ -147,8 +147,8 @@
    "dev": "TOSE",
    "pub": "Square Enix",
    "meta": 76,
-   "meta_count": 34,
-   "user": 7.3,
+   "meta_count": 35,
+   "user": 8,
    "user_count": 0,
    "scores": {
     "Nintendo Life": 70,
@@ -271,8 +271,8 @@
    "dev": "Windup Games",
    "pub": "Knights Peak",
    "meta": 76,
-   "meta_count": 13,
-   "user": 8.9,
+   "meta_count": 14,
+   "user": 8.6,
    "user_count": 0,
    "scores": {}
   },
@@ -295,6 +295,58 @@
    "meta": 76,
    "meta_count": 10,
    "user": 8.1,
+   "user_count": 0,
+   "scores": {}
+  },
+  {
+   "slug": "thief-the-dark-project-remastered",
+   "title": "Thief: The Dark Project Remastered",
+   "date": "2026-12-03",
+   "url": "https://www.metacritic.com/game/thief-the-dark-project-remastered/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796189573.jpg",
+   "plats": [
+    {
+     "n": "PS5",
+     "s": null,
+     "c": 2,
+     "d": "2026-12-03"
+    },
+    {
+     "n": "XSX",
+     "s": null,
+     "c": 0,
+     "d": "2026-12-03"
+    },
+    {
+     "n": "PS4",
+     "s": null,
+     "c": 0,
+     "d": "2026-12-03"
+    },
+    {
+     "n": "PC",
+     "s": 89,
+     "c": 10,
+     "d": "2026-12-03"
+    },
+    {
+     "n": "NS2",
+     "s": 73,
+     "c": 5,
+     "d": "2026-12-03"
+    },
+    {
+     "n": "NS",
+     "s": null,
+     "c": 0,
+     "d": "2026-12-03"
+    }
+   ],
+   "dev": "Nightdive Studios",
+   "pub": "Atari",
+   "meta": 86,
+   "meta_count": 15,
+   "user": 8,
    "user_count": 0,
    "scores": {}
   },
@@ -354,58 +406,6 @@
    "meta_count": 7,
    "user": 7.9,
    "user_count": 29,
-   "scores": {}
-  },
-  {
-   "slug": "thief-the-dark-project-remastered",
-   "title": "Thief: The Dark Project Remastered",
-   "date": "2026-12-03",
-   "url": "https://www.metacritic.com/game/thief-the-dark-project-remastered/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796189573.jpg",
-   "plats": [
-    {
-     "n": "PS5",
-     "s": null,
-     "c": 2,
-     "d": "2026-12-03"
-    },
-    {
-     "n": "XSX",
-     "s": null,
-     "c": 0,
-     "d": "2026-12-03"
-    },
-    {
-     "n": "PS4",
-     "s": null,
-     "c": 0,
-     "d": "2026-12-03"
-    },
-    {
-     "n": "PC",
-     "s": 89,
-     "c": 10,
-     "d": "2026-12-03"
-    },
-    {
-     "n": "NS2",
-     "s": 73,
-     "c": 5,
-     "d": "2026-12-03"
-    },
-    {
-     "n": "NS",
-     "s": null,
-     "c": 0,
-     "d": "2026-12-03"
-    }
-   ],
-   "dev": "Nightdive Studios",
-   "pub": "Atari",
-   "meta": 86,
-   "meta_count": 14,
-   "user": 7.8,
-   "user_count": 0,
    "scores": {}
   },
   {
@@ -560,7 +560,7 @@
    "pub": "Aspyr",
    "meta": 53,
    "meta_count": 10,
-   "user": 7.2,
+   "user": 7,
    "user_count": 4,
    "scores": {}
   },
@@ -705,8 +705,8 @@
    "dev": "miHoYo",
    "pub": "miHoYo",
    "meta": 80,
-   "meta_count": 13,
-   "user": null,
+   "meta_count": 14,
+   "user": 4.9,
    "user_count": 0,
    "scores": {}
   }
@@ -828,7 +828,7 @@
      "dev": "Nintendo",
      "pub": "Nintendo",
      "meta": 95,
-     "meta_count": 147,
+     "meta_count": 148,
      "user": 9.1,
      "user_count": 10000,
      "scores": {}
@@ -1242,7 +1242,7 @@
      "dev": "Lancarse",
      "pub": "Square Enix",
      "meta": 85,
-     "meta_count": 64,
+     "meta_count": 65,
      "user": 8.8,
      "user_count": 123,
      "scores": {}
@@ -1359,8 +1359,8 @@
   ],
   "thief-the-dark-project-remastered": [
    86,
-   14,
-   7.8
+   15,
+   8
   ],
   "warhammer-40000-dawn-of-war-iv": [
    84,
@@ -1374,7 +1374,7 @@
   ],
   "rayman-legends-retold": [
    83,
-   58,
+   59,
    8.6
   ],
   "pikmin-4-nintendo-switch-2-edition-plus-dandori": [
@@ -1385,12 +1385,17 @@
   "waltz-and-jam": [
    83,
    7,
-   9
+   9.2
   ],
   "marvel-cosmic-invasion-the-siege-of-castle-doom": [
    81,
    7,
-   7.7
+   7
+  ],
+  "petit-planet": [
+   80,
+   14,
+   4.9
   ],
   "football-manager-27": [
    80,
@@ -1406,11 +1411,6 @@
    80,
    11,
    7.6
-  ],
-  "petit-planet": [
-   80,
-   13,
-   null
   ],
   "warhammer-survivors": [
    79,
@@ -1447,15 +1447,15 @@
    10,
    8.1
   ],
-  "hela-of-mice-and-magic": [
-   76,
-   13,
-   8.9
-  ],
   "dragon-quest-monsters-the-withered-world": [
    76,
-   34,
-   7.3
+   35,
+   8
+  ],
+  "hela-of-mice-and-magic": [
+   76,
+   14,
+   8.6
   ],
   "hillthorn": [
    74,
@@ -1485,7 +1485,7 @@
   "shrek-2-remastered": [
    53,
    10,
-   7.2
+   7
   ]
  }
 }
