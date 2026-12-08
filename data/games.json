@@ -1,31 +1,49 @@
 {
- "updated": "2026-12-07 11:33",
+ "updated": "2026-12-08 13:13",
  "window": [
-  "2026-11-07",
-  "2026-12-07"
+  "2026-11-08",
+  "2026-12-08"
  ],
- "total": 28,
+ "total": 30,
  "released": [
   {
-   "slug": "warhammer-40000-dawn-of-war-iv",
-   "title": "Warhammer 40,000: Dawn of War IV",
-   "date": "2026-12-03",
-   "url": "https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1791008154.jpg",
+   "slug": "hela-of-mice-and-magic",
+   "title": "Hela: of Mice & Magic",
+   "date": "2026-12-01",
+   "url": "https://www.metacritic.com/game/hela-of-mice-and-magic/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796067775.jpg",
    "plats": [
+    {
+     "n": "PS5",
+     "s": 75,
+     "c": 12,
+     "d": "2026-12-01"
+    },
+    {
+     "n": "XSX",
+     "s": null,
+     "c": 1,
+     "d": "2026-12-01"
+    },
     {
      "n": "PC",
      "s": 83,
-     "c": 36,
-     "d": "2026-12-03"
+     "c": 8,
+     "d": "2026-12-01"
+    },
+    {
+     "n": "NS2",
+     "s": null,
+     "c": 2,
+     "d": "2026-12-01"
     }
    ],
-   "dev": "KING Art",
-   "pub": "Deep Silver",
-   "meta": 84,
-   "meta_count": 50,
-   "user": 9,
-   "user_count": 0,
+   "dev": "Windup Games",
+   "pub": "Knights Peak",
+   "meta": 75,
+   "meta_count": 15,
+   "user": 8.8,
+   "user_count": 12,
    "scores": {}
   },
   {
@@ -104,6 +122,28 @@
    "meta_count": 11,
    "user": 8.3,
    "user_count": 16,
+   "scores": {}
+  },
+  {
+   "slug": "warhammer-40000-dawn-of-war-iv",
+   "title": "Warhammer 40,000: Dawn of War IV",
+   "date": "2026-12-03",
+   "url": "https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1791008154.jpg",
+   "plats": [
+    {
+     "n": "PC",
+     "s": 83,
+     "c": 36,
+     "d": "2026-12-03"
+    }
+   ],
+   "dev": "KING Art",
+   "pub": "Deep Silver",
+   "meta": 84,
+   "meta_count": 51,
+   "user": 8.2,
+   "user_count": 0,
    "scores": {}
   },
   {
@@ -237,68 +277,6 @@
  ],
  "watch": [
   {
-   "slug": "hela-of-mice-and-magic",
-   "title": "Hela: of Mice & Magic",
-   "date": "2026-12-01",
-   "url": "https://www.metacritic.com/game/hela-of-mice-and-magic/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796067775.jpg",
-   "plats": [
-    {
-     "n": "PS5",
-     "s": 75,
-     "c": 12,
-     "d": "2026-12-01"
-    },
-    {
-     "n": "XSX",
-     "s": null,
-     "c": 1,
-     "d": "2026-12-01"
-    },
-    {
-     "n": "PC",
-     "s": 83,
-     "c": 8,
-     "d": "2026-12-01"
-    },
-    {
-     "n": "NS2",
-     "s": null,
-     "c": 2,
-     "d": "2026-12-01"
-    }
-   ],
-   "dev": "Windup Games",
-   "pub": "Knights Peak",
-   "meta": 76,
-   "meta_count": 14,
-   "user": 8.6,
-   "user_count": 0,
-   "scores": {}
-  },
-  {
-   "slug": "annihilated",
-   "title": "Annihilated",
-   "date": "2026-11-10",
-   "url": "https://www.metacritic.com/game/annihilated/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1794340417.jpg",
-   "plats": [
-    {
-     "n": "PC",
-     "s": 76,
-     "c": 10,
-     "d": "2026-11-10"
-    }
-   ],
-   "dev": "Death Union",
-   "pub": "Death Union",
-   "meta": 76,
-   "meta_count": 10,
-   "user": 8.1,
-   "user_count": 0,
-   "scores": {}
-  },
-  {
    "slug": "thief-the-dark-project-remastered",
    "title": "Thief: The Dark Project Remastered",
    "date": "2026-12-03",
@@ -345,8 +323,30 @@
    "dev": "Nightdive Studios",
    "pub": "Atari",
    "meta": 86,
-   "meta_count": 15,
-   "user": 8,
+   "meta_count": 16,
+   "user": 8.2,
+   "user_count": 0,
+   "scores": {}
+  },
+  {
+   "slug": "annihilated",
+   "title": "Annihilated",
+   "date": "2026-11-10",
+   "url": "https://www.metacritic.com/game/annihilated/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1794340417.jpg",
+   "plats": [
+    {
+     "n": "PC",
+     "s": 76,
+     "c": 10,
+     "d": "2026-11-10"
+    }
+   ],
+   "dev": "Death Union",
+   "pub": "Death Union",
+   "meta": 76,
+   "meta_count": 10,
+   "user": 8.1,
    "user_count": 0,
    "scores": {}
   },
@@ -709,15 +709,13 @@
    "user": 4.9,
    "user_count": 0,
    "scores": {}
-  }
- ],
- "upcoming": [
+  },
   {
    "slug": "guns-of-eschaton",
    "title": "Guns of Eschaton",
    "date": "2026-12-08",
    "url": "https://www.metacritic.com/game/guns-of-eschaton/",
-   "meta": 76,
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796403488.jpg",
    "plats": [
     {
      "n": "XSX",
@@ -740,8 +738,14 @@
    ],
    "dev": "Eschatology Entertainment",
    "pub": "4Divinity",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796403488.jpg"
-  },
+   "meta": 77,
+   "meta_count": 12,
+   "user": null,
+   "user_count": 0,
+   "scores": {}
+  }
+ ],
+ "upcoming": [
   {
    "slug": "attack-on-titan-3",
    "title": "Attack on Titan 3",
@@ -828,7 +832,7 @@
      "dev": "Nintendo",
      "pub": "Nintendo",
      "meta": 95,
-     "meta_count": 148,
+     "meta_count": 149,
      "user": 9.1,
      "user_count": 10000,
      "scores": {}
@@ -852,7 +856,7 @@
      "meta": 90,
      "meta_count": 57,
      "user": 8.6,
-     "user_count": 48,
+     "user_count": 52,
      "scores": {}
     },
     {
@@ -886,7 +890,7 @@
      "meta": 90,
      "meta_count": 83,
      "user": 8.2,
-     "user_count": 270,
+     "user_count": 275,
      "scores": {}
     },
     {
@@ -938,7 +942,7 @@
      "meta": 90,
      "meta_count": 74,
      "user": 8.1,
-     "user_count": 101,
+     "user_count": 103,
      "scores": {}
     },
     {
@@ -978,7 +982,7 @@
      "meta": 89,
      "meta_count": 141,
      "user": 9.3,
-     "user_count": 4655,
+     "user_count": 4692,
      "scores": {}
     },
     {
@@ -1000,7 +1004,7 @@
      "meta": 89,
      "meta_count": 121,
      "user": 8.6,
-     "user_count": 652,
+     "user_count": 657,
      "scores": {}
     },
     {
@@ -1062,7 +1066,7 @@
      "meta": 89,
      "meta_count": 58,
      "user": 8.3,
-     "user_count": 85,
+     "user_count": 88,
      "scores": {}
     },
     {
@@ -1284,7 +1288,7 @@
      "meta": 85,
      "meta_count": 110,
      "user": 8.7,
-     "user_count": 552,
+     "user_count": 561,
      "scores": {}
     },
     {
@@ -1340,7 +1344,7 @@
      "meta": 82,
      "meta_count": 124,
      "user": 9.2,
-     "user_count": 827,
+     "user_count": 834,
      "scores": {}
     }
    ]
@@ -1359,13 +1363,18 @@
   ],
   "thief-the-dark-project-remastered": [
    86,
-   15,
-   8
+   16,
+   8.2
+  ],
+  "waltz-and-jam": [
+   85,
+   9,
+   9
   ],
   "warhammer-40000-dawn-of-war-iv": [
    84,
-   50,
-   9
+   51,
+   8.2
   ],
   "appulse": [
    84,
@@ -1381,11 +1390,6 @@
    83,
    41,
    6.6
-  ],
-  "waltz-and-jam": [
-   83,
-   7,
-   9.2
   ],
   "marvel-cosmic-invasion-the-siege-of-castle-doom": [
    81,
@@ -1427,20 +1431,25 @@
    11,
    7.6
   ],
-  "springs-eternal": [
-   77,
-   7,
-   null
-  ],
   "tanuki-pons-summer": [
    77,
    7,
    7
   ],
+  "cronos-the-new-dawn-lazarus": [
+   77,
+   8,
+   8
+  ],
   "derelikt": [
    77,
    8,
    7.8
+  ],
+  "guns-of-eschaton": [
+   77,
+   12,
+   null
   ],
   "annihilated": [
    76,
@@ -1453,9 +1462,14 @@
    8
   ],
   "hela-of-mice-and-magic": [
-   76,
-   14,
-   8.6
+   75,
+   15,
+   8.8
+  ],
+  "springs-eternal": [
+   75,
+   8,
+   null
   ],
   "hillthorn": [
    74,
