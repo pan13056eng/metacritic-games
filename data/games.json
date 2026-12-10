@@ -1,51 +1,11 @@
 {
- "updated": "2026-12-09 14:52",
+ "updated": "2026-12-10 16:51",
  "window": [
-  "2026-11-09",
-  "2026-12-09"
+  "2026-11-10",
+  "2026-12-10"
  ],
- "total": 31,
+ "total": 32,
  "released": [
-  {
-   "slug": "hela-of-mice-and-magic",
-   "title": "Hela: of Mice & Magic",
-   "date": "2026-12-01",
-   "url": "https://www.metacritic.com/game/hela-of-mice-and-magic/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796067775.jpg",
-   "plats": [
-    {
-     "n": "PS5",
-     "s": 75,
-     "c": 12,
-     "d": "2026-12-01"
-    },
-    {
-     "n": "XSX",
-     "s": null,
-     "c": 1,
-     "d": "2026-12-01"
-    },
-    {
-     "n": "PC",
-     "s": 83,
-     "c": 8,
-     "d": "2026-12-01"
-    },
-    {
-     "n": "NS2",
-     "s": null,
-     "c": 2,
-     "d": "2026-12-01"
-    }
-   ],
-   "dev": "Windup Games",
-   "pub": "Knights Peak",
-   "meta": 75,
-   "meta_count": 15,
-   "user": 8.8,
-   "user_count": 12,
-   "scores": {}
-  },
   {
    "slug": "rayman-legends-retold",
    "title": "Rayman Legends Retold",
@@ -81,14 +41,54 @@
    "dev": "Ubisoft Montpellier",
    "pub": "Ubisoft",
    "meta": 83,
-   "meta_count": 60,
+   "meta_count": 61,
    "user": 8.6,
-   "user_count": 0,
+   "user_count": 62,
    "scores": {
     "IGN": 90,
     "Push Square": 80,
     "Eurogamer": 60
    }
+  },
+  {
+   "slug": "hela-of-mice-and-magic",
+   "title": "Hela: of Mice & Magic",
+   "date": "2026-12-01",
+   "url": "https://www.metacritic.com/game/hela-of-mice-and-magic/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796067775.jpg",
+   "plats": [
+    {
+     "n": "PS5",
+     "s": 75,
+     "c": 12,
+     "d": "2026-12-01"
+    },
+    {
+     "n": "XSX",
+     "s": null,
+     "c": 1,
+     "d": "2026-12-01"
+    },
+    {
+     "n": "PC",
+     "s": 83,
+     "c": 8,
+     "d": "2026-12-01"
+    },
+    {
+     "n": "NS2",
+     "s": null,
+     "c": 2,
+     "d": "2026-12-01"
+    }
+   ],
+   "dev": "Windup Games",
+   "pub": "Knights Peak",
+   "meta": 75,
+   "meta_count": 16,
+   "user": 8.4,
+   "user_count": 12,
+   "scores": {}
   },
   {
    "slug": "the-binding-of-isaac-repentance-plus-online",
@@ -141,9 +141,9 @@
    "dev": "KING Art",
    "pub": "Deep Silver",
    "meta": 84,
-   "meta_count": 52,
-   "user": 7.9,
-   "user_count": 0,
+   "meta_count": 53,
+   "user": 7.7,
+   "user_count": 29,
    "scores": {}
   },
   {
@@ -189,7 +189,7 @@
    "meta": 76,
    "meta_count": 36,
    "user": 7,
-   "user_count": 0,
+   "user_count": 15,
    "scores": {
     "Nintendo Life": 70,
     "IGN": 70
@@ -242,7 +242,7 @@
    "dev": "Rockstar Games",
    "pub": "Rockstar Games",
    "meta": 99,
-   "meta_count": 164,
+   "meta_count": 165,
    "user": 6.2,
    "user_count": 10000,
    "scores": {
@@ -271,7 +271,7 @@
    "meta": 80,
    "meta_count": 34,
    "user": 5.7,
-   "user_count": 16,
+   "user_count": 17,
    "scores": {}
   }
  ],
@@ -347,7 +347,47 @@
    "meta": 85,
    "meta_count": 17,
    "user": 8,
-   "user_count": 0,
+   "user_count": 5,
+   "scores": {}
+  },
+  {
+   "slug": "cronos-the-new-dawn-lazarus",
+   "title": "Cronos: The New Dawn - Lazarus",
+   "date": "2026-12-03",
+   "url": "https://www.metacritic.com/game/cronos-the-new-dawn-lazarus/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796373821.jpg",
+   "plats": [
+    {
+     "n": "NS2",
+     "s": null,
+     "c": 0,
+     "d": "2026-12-03"
+    },
+    {
+     "n": "PS5",
+     "s": 78,
+     "c": 8,
+     "d": "2026-12-03"
+    },
+    {
+     "n": "XSX",
+     "s": null,
+     "c": 0,
+     "d": "2026-12-03"
+    },
+    {
+     "n": "PC",
+     "s": 77,
+     "c": 8,
+     "d": "2026-12-03"
+    }
+   ],
+   "dev": "Bloober Team",
+   "pub": "Bloober Team",
+   "meta": 77,
+   "meta_count": 8,
+   "user": 8,
+   "user_count": 5,
    "scores": {}
   },
   {
@@ -515,53 +555,7 @@
    "meta": 78,
    "meta_count": 11,
    "user": 7.6,
-   "user_count": 10,
-   "scores": {}
-  },
-  {
-   "slug": "shrek-2-remastered",
-   "title": "Shrek 2 Remastered",
-   "date": "2026-11-10",
-   "url": "https://www.metacritic.com/game/shrek-2-remastered/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/6/12/6-1-1301283-52.jpg",
-   "plats": [
-    {
-     "n": "XSX",
-     "s": null,
-     "c": 2,
-     "d": "2026-11-10"
-    },
-    {
-     "n": "PC",
-     "s": 44,
-     "c": 4,
-     "d": "2026-11-10"
-    },
-    {
-     "n": "NS",
-     "s": null,
-     "c": 1,
-     "d": "2026-11-10"
-    },
-    {
-     "n": "NS2",
-     "s": 48,
-     "c": 4,
-     "d": "2026-11-10"
-    },
-    {
-     "n": "PS5",
-     "s": 53,
-     "c": 10,
-     "d": "2026-11-10"
-    }
-   ],
-   "dev": "Aspyr",
-   "pub": "Aspyr",
-   "meta": 53,
-   "meta_count": 10,
-   "user": 7,
-   "user_count": 4,
+   "user_count": 11,
    "scores": {}
   },
   {
@@ -608,6 +602,52 @@
    "meta_count": 19,
    "user": 6.9,
    "user_count": 7,
+   "scores": {}
+  },
+  {
+   "slug": "shrek-2-remastered",
+   "title": "Shrek 2 Remastered",
+   "date": "2026-11-10",
+   "url": "https://www.metacritic.com/game/shrek-2-remastered/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/6/12/6-1-1301283-52.jpg",
+   "plats": [
+    {
+     "n": "XSX",
+     "s": null,
+     "c": 2,
+     "d": "2026-11-10"
+    },
+    {
+     "n": "PC",
+     "s": 44,
+     "c": 4,
+     "d": "2026-11-10"
+    },
+    {
+     "n": "NS",
+     "s": null,
+     "c": 1,
+     "d": "2026-11-10"
+    },
+    {
+     "n": "NS2",
+     "s": 48,
+     "c": 4,
+     "d": "2026-11-10"
+    },
+    {
+     "n": "PS5",
+     "s": 53,
+     "c": 10,
+     "d": "2026-11-10"
+    }
+   ],
+   "dev": "Aspyr",
+   "pub": "Aspyr",
+   "meta": 55,
+   "meta_count": 11,
+   "user": 6.8,
+   "user_count": 4,
    "scores": {}
   },
   {
@@ -739,19 +779,17 @@
    "dev": "Eschatology Entertainment",
    "pub": "4Divinity",
    "meta": 76,
-   "meta_count": 15,
+   "meta_count": 16,
    "user": null,
    "user_count": 0,
    "scores": {}
-  }
- ],
- "upcoming": [
+  },
   {
    "slug": "attack-on-titan-3",
    "title": "Attack on Titan 3",
    "date": "2026-12-10",
    "url": "https://www.metacritic.com/game/attack-on-titan-3/",
-   "meta": 73,
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1791008275.jpg",
    "plats": [
     {
      "n": "PC",
@@ -780,9 +818,14 @@
    ],
    "dev": "Omega Force",
    "pub": "Koei Tecmo Games",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1791008275.jpg"
+   "meta": 72,
+   "meta_count": 20,
+   "user": null,
+   "user_count": 0,
+   "scores": {}
   }
  ],
+ "upcoming": [],
  "annual": [
   {
    "year": 2026,
@@ -810,7 +853,7 @@
      "dev": "Rockstar Games",
      "pub": "Rockstar Games",
      "meta": 99,
-     "meta_count": 164,
+     "meta_count": 165,
      "user": 6.2,
      "user_count": 10000,
      "scores": {}
@@ -1026,7 +1069,7 @@
      "meta": 89,
      "meta_count": 116,
      "user": 8.5,
-     "user_count": 418,
+     "user_count": 427,
      "scores": {}
     },
     {
@@ -1092,9 +1135,9 @@
      "dev": "S-Game",
      "pub": "S-Game",
      "meta": 88,
-     "meta_count": 60,
+     "meta_count": 61,
      "user": 8.7,
-     "user_count": 669,
+     "user_count": 701,
      "scores": {}
     },
     {
@@ -1248,7 +1291,7 @@
      "meta": 85,
      "meta_count": 65,
      "user": 8.8,
-     "user_count": 123,
+     "user_count": 126,
      "scores": {}
     },
     {
@@ -1326,6 +1369,46 @@
      "scores": {}
     },
     {
+     "slug": "rayman-legends-retold",
+     "title": "Rayman Legends Retold",
+     "date": "2026-12-03",
+     "url": "https://www.metacritic.com/game/rayman-legends-retold/",
+     "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796188829.jpg",
+     "plats": [
+      {
+       "n": "PS5",
+       "s": 83,
+       "c": 54,
+       "d": "2026-12-03"
+      },
+      {
+       "n": "NS2",
+       "s": 84,
+       "c": 25,
+       "d": "2026-12-03"
+      },
+      {
+       "n": "PC",
+       "s": 84,
+       "c": 10,
+       "d": "2026-12-03"
+      },
+      {
+       "n": "XSX",
+       "s": 86,
+       "c": 13,
+       "d": "2026-12-03"
+      }
+     ],
+     "dev": "Ubisoft Montpellier",
+     "pub": "Ubisoft",
+     "meta": 83,
+     "meta_count": 61,
+     "user": 8.6,
+     "user_count": 62,
+     "scores": {}
+    },
+    {
      "slug": "splatoon-raiders",
      "title": "Splatoon Raiders",
      "date": "2026-07-23",
@@ -1353,7 +1436,7 @@
  "sig": {
   "grand-theft-auto-vi": [
    99,
-   164,
+   165,
    6.2
   ],
   "the-binding-of-isaac-repentance-plus-online": [
@@ -1373,12 +1456,12 @@
   ],
   "warhammer-40000-dawn-of-war-iv": [
    84,
-   52,
-   7.9
+   53,
+   7.7
   ],
   "rayman-legends-retold": [
    83,
-   60,
+   61,
    8.6
   ],
   "pikmin-4-nintendo-switch-2-edition-plus-dandori": [
@@ -1446,15 +1529,15 @@
    8,
    7.8
   ],
-  "guns-of-eschaton": [
-   76,
-   15,
-   null
-  ],
   "annihilated": [
    76,
    10,
    8.1
+  ],
+  "guns-of-eschaton": [
+   76,
+   16,
+   null
   ],
   "dragon-quest-monsters-the-withered-world": [
    76,
@@ -1463,8 +1546,8 @@
   ],
   "hela-of-mice-and-magic": [
    75,
-   15,
-   8.8
+   16,
+   8.4
   ],
   "springs-eternal": [
    75,
@@ -1474,6 +1557,11 @@
   "hillthorn": [
    74,
    8,
+   null
+  ],
+  "attack-on-titan-3": [
+   72,
+   20,
    null
   ],
   "australia-did-it-end-of-the-world-railway-defense": [
@@ -1497,9 +1585,9 @@
    5
   ],
   "shrek-2-remastered": [
-   53,
-   10,
-   7
+   55,
+   11,
+   6.8
   ],
   "edge-of-memories": [
    45,
