@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-10 16:51",
+ "updated": "2026-12-11 18:10",
  "window": [
-  "2026-11-10",
-  "2026-12-10"
+  "2026-11-11",
+  "2026-12-11"
  ],
- "total": 32,
+ "total": 24,
  "released": [
   {
    "slug": "rayman-legends-retold",
@@ -41,7 +41,7 @@
    "dev": "Ubisoft Montpellier",
    "pub": "Ubisoft",
    "meta": 83,
-   "meta_count": 61,
+   "meta_count": 62,
    "user": 8.6,
    "user_count": 62,
    "scores": {
@@ -85,7 +85,7 @@
    "dev": "Windup Games",
    "pub": "Knights Peak",
    "meta": 75,
-   "meta_count": 16,
+   "meta_count": 17,
    "user": 8.4,
    "user_count": 12,
    "scores": {}
@@ -186,9 +186,9 @@
    ],
    "dev": "TOSE",
    "pub": "Square Enix",
-   "meta": 76,
-   "meta_count": 36,
-   "user": 7,
+   "meta": 75,
+   "meta_count": 37,
+   "user": 6.9,
    "user_count": 15,
    "scores": {
     "Nintendo Life": 70,
@@ -241,8 +241,8 @@
    ],
    "dev": "Rockstar Games",
    "pub": "Rockstar Games",
-   "meta": 99,
-   "meta_count": 165,
+   "meta": 98,
+   "meta_count": 166,
    "user": 6.2,
    "user_count": 10000,
    "scores": {
@@ -251,53 +251,9 @@
     "IGN": 100,
     "Eurogamer": 100
    }
-  },
-  {
-   "slug": "football-manager-27",
-   "title": "Football Manager 27",
-   "date": "2026-11-10",
-   "url": "https://www.metacritic.com/game/football-manager-27/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1793819120.jpg",
-   "plats": [
-    {
-     "n": "PC",
-     "s": 81,
-     "c": 13,
-     "d": "2026-11-10"
-    }
-   ],
-   "dev": "Sports Interactive",
-   "pub": "Sega",
-   "meta": 80,
-   "meta_count": 34,
-   "user": 5.7,
-   "user_count": 17,
-   "scores": {}
   }
  ],
  "watch": [
-  {
-   "slug": "annihilated",
-   "title": "Annihilated",
-   "date": "2026-11-10",
-   "url": "https://www.metacritic.com/game/annihilated/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1794340417.jpg",
-   "plats": [
-    {
-     "n": "PC",
-     "s": 76,
-     "c": 10,
-     "d": "2026-11-10"
-    }
-   ],
-   "dev": "Death Union",
-   "pub": "Death Union",
-   "meta": 76,
-   "meta_count": 10,
-   "user": 8.1,
-   "user_count": 0,
-   "scores": {}
-  },
   {
    "slug": "thief-the-dark-project-remastered",
    "title": "Thief: The Dark Project Remastered",
@@ -559,95 +515,25 @@
    "scores": {}
   },
   {
-   "slug": "warhammer-survivors",
-   "title": "Warhammer Survivors",
-   "date": "2026-11-10",
-   "url": "https://www.metacritic.com/game/warhammer-survivors/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/6/12/6-1-1177155-52.jpg",
+   "slug": "appulse",
+   "title": "Appulse",
+   "date": "2026-11-26",
+   "url": "https://www.metacritic.com/game/appulse/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796190600.jpg",
    "plats": [
     {
      "n": "PC",
-     "s": 79,
-     "c": 12,
-     "d": "2026-11-10"
-    },
-    {
-     "n": "NS2",
-     "s": null,
-     "c": 1,
-     "d": "2026-11-10"
-    },
-    {
-     "n": "NS",
-     "s": null,
-     "c": 1,
-     "d": "2026-11-10"
-    },
-    {
-     "n": "XSX",
-     "s": null,
-     "c": 3,
-     "d": "2026-11-10"
-    },
-    {
-     "n": "PS5",
-     "s": 76,
-     "c": 8,
-     "d": "2026-11-10"
-    }
-   ],
-   "dev": "Auroch Digital",
-   "pub": "Auroch Digital",
-   "meta": 79,
-   "meta_count": 19,
-   "user": 6.9,
-   "user_count": 7,
-   "scores": {}
-  },
-  {
-   "slug": "shrek-2-remastered",
-   "title": "Shrek 2 Remastered",
-   "date": "2026-11-10",
-   "url": "https://www.metacritic.com/game/shrek-2-remastered/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/6/12/6-1-1301283-52.jpg",
-   "plats": [
-    {
-     "n": "XSX",
-     "s": null,
-     "c": 2,
-     "d": "2026-11-10"
-    },
-    {
-     "n": "PC",
-     "s": 44,
-     "c": 4,
-     "d": "2026-11-10"
-    },
-    {
-     "n": "NS",
-     "s": null,
-     "c": 1,
-     "d": "2026-11-10"
-    },
-    {
-     "n": "NS2",
-     "s": 48,
-     "c": 4,
-     "d": "2026-11-10"
-    },
-    {
-     "n": "PS5",
-     "s": 53,
+     "s": 80,
      "c": 10,
-     "d": "2026-11-10"
+     "d": "2026-11-26"
     }
    ],
-   "dev": "Aspyr",
-   "pub": "Aspyr",
-   "meta": 55,
-   "meta_count": 11,
-   "user": 6.8,
-   "user_count": 4,
+   "dev": "Le Rado",
+   "pub": "Raw Fury",
+   "meta": 80,
+   "meta_count": 10,
+   "user": 6.3,
+   "user_count": 2,
    "scores": {}
   },
   {
@@ -670,28 +556,6 @@
    "meta_count": 10,
    "user": 6.3,
    "user_count": 3,
-   "scores": {}
-  },
-  {
-   "slug": "australia-did-it-end-of-the-world-railway-defense",
-   "title": "Australia Did It: End-of-the-World Railway Defense Business",
-   "date": "2026-11-17",
-   "url": "https://www.metacritic.com/game/australia-did-it-end-of-the-world-railway-defense/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1794339442.jpg",
-   "plats": [
-    {
-     "n": "PC",
-     "s": 75,
-     "c": 10,
-     "d": "2026-11-17"
-    }
-   ],
-   "dev": "Rami Ismail",
-   "pub": "Mystic Forge",
-   "meta": 71,
-   "meta_count": 13,
-   "user": 5.7,
-   "user_count": 0,
    "scores": {}
   },
   {
@@ -722,32 +586,32 @@
    ],
    "dev": "miHoYo",
    "pub": "miHoYo",
-   "meta": 80,
-   "meta_count": 15,
-   "user": 5.3,
+   "meta": 79,
+   "meta_count": 17,
+   "user": 6.2,
    "user_count": 0,
    "scores": {}
   },
   {
-   "slug": "ashes-of-the-singularity-ii",
-   "title": "Ashes of the Singularity II",
-   "date": "2026-11-10",
-   "url": "https://www.metacritic.com/game/ashes-of-the-singularity-ii/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1794648944.jpg",
+   "slug": "australia-did-it-end-of-the-world-railway-defense",
+   "title": "Australia Did It: End-of-the-World Railway Defense Business",
+   "date": "2026-11-17",
+   "url": "https://www.metacritic.com/game/australia-did-it-end-of-the-world-railway-defense/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1794339442.jpg",
    "plats": [
     {
      "n": "PC",
-     "s": 65,
+     "s": 75,
      "c": 10,
-     "d": "2026-11-10"
+     "d": "2026-11-17"
     }
    ],
-   "dev": "Oxide Games",
-   "pub": "Stardock",
-   "meta": 65,
-   "meta_count": 14,
-   "user": 5,
-   "user_count": 3,
+   "dev": "Rami Ismail",
+   "pub": "Mystic Forge",
+   "meta": 71,
+   "meta_count": 13,
+   "user": 5.7,
+   "user_count": 0,
    "scores": {}
   },
   {
@@ -818,8 +682,8 @@
    ],
    "dev": "Omega Force",
    "pub": "Koei Tecmo Games",
-   "meta": 72,
-   "meta_count": 20,
+   "meta": 73,
+   "meta_count": 22,
    "user": null,
    "user_count": 0,
    "scores": {}
@@ -852,8 +716,8 @@
      ],
      "dev": "Rockstar Games",
      "pub": "Rockstar Games",
-     "meta": 99,
-     "meta_count": 165,
+     "meta": 98,
+     "meta_count": 166,
      "user": 6.2,
      "user_count": 10000,
      "scores": {}
@@ -1403,7 +1267,7 @@
      "dev": "Ubisoft Montpellier",
      "pub": "Ubisoft",
      "meta": 83,
-     "meta_count": 61,
+     "meta_count": 62,
      "user": 8.6,
      "user_count": 62,
      "scores": {}
@@ -1435,8 +1299,8 @@
  ],
  "sig": {
   "grand-theft-auto-vi": [
-   99,
-   165,
+   98,
+   166,
    6.2
   ],
   "the-binding-of-isaac-repentance-plus-online": [
@@ -1461,7 +1325,7 @@
   ],
   "rayman-legends-retold": [
    83,
-   61,
+   62,
    8.6
   ],
   "pikmin-4-nintendo-switch-2-edition-plus-dandori": [
@@ -1469,15 +1333,10 @@
    41,
    6.6
   ],
-  "marvel-cosmic-invasion-the-siege-of-castle-doom": [
-   81,
-   7,
-   7
-  ],
-  "football-manager-27": [
+  "appulse": [
    80,
-   34,
-   5.7
+   10,
+   6.3
   ],
   "milki-delivery": [
    80,
@@ -1489,20 +1348,10 @@
    12,
    7.8
   ],
-  "appulse": [
-   80,
-   9,
-   6.3
-  ],
   "petit-planet": [
-   80,
-   15,
-   5.3
-  ],
-  "warhammer-survivors": [
    79,
-   19,
-   6.9
+   17,
+   6.2
   ],
   "9-kings": [
    78,
@@ -1514,11 +1363,6 @@
    11,
    7.6
   ],
-  "tanuki-pons-summer": [
-   77,
-   7,
-   7
-  ],
   "cronos-the-new-dawn-lazarus": [
    77,
    8,
@@ -1529,39 +1373,29 @@
    8,
    7.8
   ],
-  "annihilated": [
-   76,
-   10,
-   8.1
-  ],
   "guns-of-eschaton": [
    76,
    16,
    null
   ],
-  "dragon-quest-monsters-the-withered-world": [
-   76,
-   36,
-   7
-  ],
   "hela-of-mice-and-magic": [
    75,
-   16,
+   17,
    8.4
+  ],
+  "dragon-quest-monsters-the-withered-world": [
+   75,
+   37,
+   6.9
   ],
   "springs-eternal": [
    75,
    8,
    null
   ],
-  "hillthorn": [
-   74,
-   8,
-   null
-  ],
   "attack-on-titan-3": [
-   72,
-   20,
+   73,
+   22,
    null
   ],
   "australia-did-it-end-of-the-world-railway-defense": [
@@ -1578,16 +1412,6 @@
    69,
    7,
    7.9
-  ],
-  "ashes-of-the-singularity-ii": [
-   65,
-   14,
-   5
-  ],
-  "shrek-2-remastered": [
-   55,
-   11,
-   6.8
   ],
   "edge-of-memories": [
    45,
