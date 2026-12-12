@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-11 18:10",
+ "updated": "2026-12-12 16:54",
  "window": [
-  "2026-11-11",
-  "2026-12-11"
+  "2026-11-12",
+  "2026-12-12"
  ],
- "total": 24,
+ "total": 23,
  "released": [
   {
    "slug": "rayman-legends-retold",
@@ -301,8 +301,8 @@
    "dev": "Nightdive Studios",
    "pub": "Atari",
    "meta": 85,
-   "meta_count": 17,
-   "user": 8,
+   "meta_count": 18,
+   "user": 8.2,
    "user_count": 5,
    "scores": {}
   },
@@ -459,7 +459,7 @@
    "meta": 80,
    "meta_count": 12,
    "user": 7.8,
-   "user_count": 0,
+   "user_count": 3,
    "scores": {}
   },
   {
@@ -589,7 +589,7 @@
    "meta": 79,
    "meta_count": 17,
    "user": 6.2,
-   "user_count": 0,
+   "user_count": 16,
    "scores": {}
   },
   {
@@ -767,6 +767,46 @@
      "scores": {}
     },
     {
+     "slug": "final-fantasy-vii-remake-intergrade",
+     "title": "Final Fantasy VII Remake Intergrade",
+     "date": "2026-01-22",
+     "url": "https://www.metacritic.com/game/final-fantasy-vii-remake-intergrade/",
+     "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1769969065.jpg",
+     "plats": [
+      {
+       "n": "PS5",
+       "s": 89,
+       "c": 56,
+       "d": "2021-06-10"
+      },
+      {
+       "n": "PC",
+       "s": 86,
+       "c": 26,
+       "d": "2021-12-16"
+      },
+      {
+       "n": "NS2",
+       "s": 89,
+       "c": 58,
+       "d": "2026-01-22"
+      },
+      {
+       "n": "XSX",
+       "s": 88,
+       "c": 7,
+       "d": "2026-01-22"
+      }
+     ],
+     "dev": "Square Enix",
+     "pub": "Square Enix",
+     "meta": 90,
+     "meta_count": 59,
+     "user": 8.3,
+     "user_count": 88,
+     "scores": {}
+    },
+    {
      "slug": "forza-horizon-6",
      "title": "Forza Horizon 6",
      "date": "2026-05-19",
@@ -937,46 +977,6 @@
      "scores": {}
     },
     {
-     "slug": "final-fantasy-vii-remake-intergrade",
-     "title": "Final Fantasy VII Remake Intergrade",
-     "date": "2026-01-22",
-     "url": "https://www.metacritic.com/game/final-fantasy-vii-remake-intergrade/",
-     "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1769969065.jpg",
-     "plats": [
-      {
-       "n": "PS5",
-       "s": 89,
-       "c": 56,
-       "d": "2021-06-10"
-      },
-      {
-       "n": "PC",
-       "s": 86,
-       "c": 26,
-       "d": "2021-12-16"
-      },
-      {
-       "n": "NS2",
-       "s": 89,
-       "c": 58,
-       "d": "2026-01-22"
-      },
-      {
-       "n": "XSX",
-       "s": 88,
-       "c": 7,
-       "d": "2026-01-22"
-      }
-     ],
-     "dev": "Square Enix",
-     "pub": "Square Enix",
-     "meta": 89,
-     "meta_count": 58,
-     "user": 8.3,
-     "user_count": 88,
-     "scores": {}
-    },
-    {
      "slug": "phantom-blade-zero",
      "title": "Phantom Blade Zero",
      "date": "2026-10-29",
@@ -1075,7 +1075,7 @@
      "meta": 88,
      "meta_count": 83,
      "user": 8.2,
-     "user_count": 63,
+     "user_count": 65,
      "scores": {}
     },
     {
@@ -1109,7 +1109,7 @@
      "meta": 87,
      "meta_count": 76,
      "user": 8.9,
-     "user_count": 87,
+     "user_count": 89,
      "scores": {}
     },
     {
@@ -1229,7 +1229,7 @@
      "meta": 83,
      "meta_count": 91,
      "user": 8.6,
-     "user_count": 304,
+     "user_count": 314,
      "scores": {}
     },
     {
@@ -1310,8 +1310,8 @@
   ],
   "thief-the-dark-project-remastered": [
    85,
-   17,
-   8
+   18,
+   8.2
   ],
   "waltz-and-jam": [
    85,
@@ -1387,11 +1387,6 @@
    75,
    37,
    6.9
-  ],
-  "springs-eternal": [
-   75,
-   8,
-   null
   ],
   "attack-on-titan-3": [
    73,
