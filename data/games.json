@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-12 16:54",
+ "updated": "2026-12-13 15:58",
  "window": [
-  "2026-11-12",
-  "2026-12-12"
+  "2026-11-13",
+  "2026-12-13"
  ],
- "total": 23,
+ "total": 20,
  "released": [
   {
    "slug": "rayman-legends-retold",
@@ -51,6 +51,40 @@
    }
   },
   {
+   "slug": "the-binding-of-isaac-repentance-plus-online",
+   "title": "The Binding of Isaac: Repentance + Online",
+   "date": "2026-11-19",
+   "url": "https://www.metacritic.com/game/the-binding-of-isaac-repentance-plus-online/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/6/12/6-1-1174557-17.jpg",
+   "plats": [
+    {
+     "n": "PS5",
+     "s": 88,
+     "c": 4,
+     "d": "2026-11-19"
+    },
+    {
+     "n": "XSX",
+     "s": null,
+     "c": 0,
+     "d": "2026-11-19"
+    },
+    {
+     "n": "NS2",
+     "s": 89,
+     "c": 9,
+     "d": "2026-11-19"
+    }
+   ],
+   "dev": "Nicalis",
+   "pub": "Nicalis",
+   "meta": 90,
+   "meta_count": 11,
+   "user": 8.4,
+   "user_count": 16,
+   "scores": {}
+  },
+  {
    "slug": "hela-of-mice-and-magic",
    "title": "Hela: of Mice & Magic",
    "date": "2026-12-01",
@@ -91,37 +125,37 @@
    "scores": {}
   },
   {
-   "slug": "the-binding-of-isaac-repentance-plus-online",
-   "title": "The Binding of Isaac: Repentance + Online",
-   "date": "2026-11-19",
-   "url": "https://www.metacritic.com/game/the-binding-of-isaac-repentance-plus-online/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/6/12/6-1-1174557-17.jpg",
+   "slug": "path-of-exile-2",
+   "title": "Path of Exile 2",
+   "date": "2026-12-11",
+   "url": "https://www.metacritic.com/game/path-of-exile-2/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1792139365.jpg",
    "plats": [
     {
+     "n": "PC",
+     "s": null,
+     "c": 14,
+     "d": "2026-12-11"
+    },
+    {
      "n": "PS5",
-     "s": 88,
-     "c": 4,
-     "d": "2026-11-19"
+     "s": null,
+     "c": 0,
+     "d": null
     },
     {
      "n": "XSX",
      "s": null,
      "c": 0,
-     "d": "2026-11-19"
-    },
-    {
-     "n": "NS2",
-     "s": 89,
-     "c": 9,
-     "d": "2026-11-19"
+     "d": null
     }
    ],
-   "dev": "Nicalis",
-   "pub": "Nicalis",
-   "meta": 90,
-   "meta_count": 11,
-   "user": 8.3,
-   "user_count": 16,
+   "dev": "Grinding Gear Games",
+   "pub": "Grinding Gear Games",
+   "meta": null,
+   "meta_count": 14,
+   "user": 8.2,
+   "user_count": 14,
    "scores": {}
   },
   {
@@ -142,7 +176,7 @@
    "pub": "Deep Silver",
    "meta": 84,
    "meta_count": 53,
-   "user": 7.7,
+   "user": 7.8,
    "user_count": 29,
    "scores": {}
   },
@@ -196,30 +230,6 @@
    }
   },
   {
-   "slug": "pikmin-4-nintendo-switch-2-edition-plus-dandori",
-   "title": "Pikmin 4: Nintendo Switch 2 Edition + Dandori Academy",
-   "date": "2026-11-12",
-   "url": "https://www.metacritic.com/game/pikmin-4-nintendo-switch-2-edition-plus-dandori/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/6/12/6-1-1282297-52.jpg",
-   "plats": [
-    {
-     "n": "NS2",
-     "s": 84,
-     "c": 22,
-     "d": "2026-11-12"
-    }
-   ],
-   "dev": "Nintendo",
-   "pub": "Nintendo",
-   "meta": 83,
-   "meta_count": 41,
-   "user": 6.6,
-   "user_count": 49,
-   "scores": {
-    "Nintendo Life": 70
-   }
-  },
-  {
    "slug": "grand-theft-auto-vi",
    "title": "Grand Theft Auto VI",
    "date": "2026-11-19",
@@ -254,6 +264,98 @@
   }
  ],
  "watch": [
+  {
+   "slug": "hollow-knight-silksong-sea-of-sorrow",
+   "title": "Hollow Knight: Silksong - Sea of Sorrow",
+   "date": "2026-12-11",
+   "url": "https://www.metacritic.com/game/hollow-knight-silksong-sea-of-sorrow/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/6/12/6-1-1189871-59.jpg",
+   "plats": [
+    {
+     "n": "PS5",
+     "s": null,
+     "c": 0,
+     "d": "2026-12-11"
+    },
+    {
+     "n": "XSX",
+     "s": null,
+     "c": 0,
+     "d": "2026-12-11"
+    },
+    {
+     "n": "PS4",
+     "s": null,
+     "c": 0,
+     "d": "2026-12-11"
+    },
+    {
+     "n": "PC",
+     "s": null,
+     "c": 0,
+     "d": "2026-12-11"
+    },
+    {
+     "n": "XB1",
+     "s": null,
+     "c": 0,
+     "d": "2026-12-11"
+    },
+    {
+     "n": "NS",
+     "s": null,
+     "c": 0,
+     "d": "2026-12-11"
+    },
+    {
+     "n": "NS2",
+     "s": null,
+     "c": 0,
+     "d": "2026-12-11"
+    }
+   ],
+   "dev": "Team Cherry",
+   "pub": "Team Cherry",
+   "meta": null,
+   "meta_count": 0,
+   "user": 8.4,
+   "user_count": 8,
+   "scores": {}
+  },
+  {
+   "slug": "guns-of-eschaton",
+   "title": "Guns of Eschaton",
+   "date": "2026-12-08",
+   "url": "https://www.metacritic.com/game/guns-of-eschaton/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796403488.jpg",
+   "plats": [
+    {
+     "n": "XSX",
+     "s": null,
+     "c": 3,
+     "d": "2026-12-08"
+    },
+    {
+     "n": "PS5",
+     "s": null,
+     "c": 1,
+     "d": "2026-12-08"
+    },
+    {
+     "n": "PC",
+     "s": 76,
+     "c": 9,
+     "d": "2026-12-08"
+    }
+   ],
+   "dev": "Eschatology Entertainment",
+   "pub": "4Divinity",
+   "meta": 76,
+   "meta_count": 16,
+   "user": 8.3,
+   "user_count": 0,
+   "scores": {}
+  },
   {
    "slug": "thief-the-dark-project-remastered",
    "title": "Thief: The Dark Project Remastered",
@@ -304,104 +406,6 @@
    "meta_count": 18,
    "user": 8.2,
    "user_count": 5,
-   "scores": {}
-  },
-  {
-   "slug": "cronos-the-new-dawn-lazarus",
-   "title": "Cronos: The New Dawn - Lazarus",
-   "date": "2026-12-03",
-   "url": "https://www.metacritic.com/game/cronos-the-new-dawn-lazarus/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796373821.jpg",
-   "plats": [
-    {
-     "n": "NS2",
-     "s": null,
-     "c": 0,
-     "d": "2026-12-03"
-    },
-    {
-     "n": "PS5",
-     "s": 78,
-     "c": 8,
-     "d": "2026-12-03"
-    },
-    {
-     "n": "XSX",
-     "s": null,
-     "c": 0,
-     "d": "2026-12-03"
-    },
-    {
-     "n": "PC",
-     "s": 77,
-     "c": 8,
-     "d": "2026-12-03"
-    }
-   ],
-   "dev": "Bloober Team",
-   "pub": "Bloober Team",
-   "meta": 77,
-   "meta_count": 8,
-   "user": 8,
-   "user_count": 5,
-   "scores": {}
-  },
-  {
-   "slug": "barbie-rewind",
-   "title": "Barbie Rewind",
-   "date": "2026-11-12",
-   "url": "https://www.metacritic.com/game/barbie-rewind/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796190896.jpg",
-   "plats": [
-    {
-     "n": "PC",
-     "s": null,
-     "c": 2,
-     "d": "2026-11-12"
-    },
-    {
-     "n": "PS5",
-     "s": 69,
-     "c": 7,
-     "d": "2026-11-12"
-    },
-    {
-     "n": "PS4",
-     "s": null,
-     "c": 1,
-     "d": "2026-11-12"
-    },
-    {
-     "n": "XSX",
-     "s": null,
-     "c": 2,
-     "d": "2026-11-12"
-    },
-    {
-     "n": "XB1",
-     "s": null,
-     "c": 0,
-     "d": "2026-11-12"
-    },
-    {
-     "n": "NS",
-     "s": null,
-     "c": 0,
-     "d": "2026-11-12"
-    },
-    {
-     "n": "NS2",
-     "s": null,
-     "c": 0,
-     "d": "2026-11-12"
-    }
-   ],
-   "dev": "Digital Eclipse",
-   "pub": "Atari",
-   "meta": 69,
-   "meta_count": 7,
-   "user": 7.9,
-   "user_count": 29,
    "scores": {}
   },
   {
@@ -463,77 +467,43 @@
    "scores": {}
   },
   {
-   "slug": "sonic-pico-park",
-   "title": "Sonic Pico Park",
-   "date": "2026-11-12",
-   "url": "https://www.metacritic.com/game/sonic-pico-park/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1793899365.jpg",
+   "slug": "cronos-the-new-dawn-lazarus",
+   "title": "Cronos: The New Dawn - Lazarus",
+   "date": "2026-12-03",
+   "url": "https://www.metacritic.com/game/cronos-the-new-dawn-lazarus/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796373821.jpg",
    "plats": [
     {
-     "n": "PC",
-     "s": 83,
-     "c": 5,
-     "d": "2026-11-12"
-    },
-    {
-     "n": "NS",
-     "s": null,
-     "c": 1,
-     "d": "2026-11-12"
-    },
-    {
-     "n": "XB1",
+     "n": "NS2",
      "s": null,
      "c": 0,
-     "d": "2026-11-12"
+     "d": "2026-12-03"
+    },
+    {
+     "n": "PS5",
+     "s": 78,
+     "c": 8,
+     "d": "2026-12-03"
     },
     {
      "n": "XSX",
      "s": null,
      "c": 0,
-     "d": "2026-11-12"
+     "d": "2026-12-03"
     },
-    {
-     "n": "NS2",
-     "s": null,
-     "c": 0,
-     "d": "2026-11-12"
-    },
-    {
-     "n": "PS5",
-     "s": 78,
-     "c": 10,
-     "d": "2026-11-12"
-    }
-   ],
-   "dev": "TECOPARK",
-   "pub": "PICO PARK Inc.",
-   "meta": 78,
-   "meta_count": 11,
-   "user": 7.6,
-   "user_count": 11,
-   "scores": {}
-  },
-  {
-   "slug": "appulse",
-   "title": "Appulse",
-   "date": "2026-11-26",
-   "url": "https://www.metacritic.com/game/appulse/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796190600.jpg",
-   "plats": [
     {
      "n": "PC",
-     "s": 80,
-     "c": 10,
-     "d": "2026-11-26"
+     "s": 77,
+     "c": 8,
+     "d": "2026-12-03"
     }
    ],
-   "dev": "Le Rado",
-   "pub": "Raw Fury",
-   "meta": 80,
-   "meta_count": 10,
-   "user": 6.3,
-   "user_count": 2,
+   "dev": "Bloober Team",
+   "pub": "Bloober Team",
+   "meta": 77,
+   "meta_count": 8,
+   "user": 7.7,
+   "user_count": 5,
    "scores": {}
   },
   {
@@ -588,64 +558,8 @@
    "pub": "miHoYo",
    "meta": 79,
    "meta_count": 17,
-   "user": 6.2,
+   "user": 6.3,
    "user_count": 16,
-   "scores": {}
-  },
-  {
-   "slug": "australia-did-it-end-of-the-world-railway-defense",
-   "title": "Australia Did It: End-of-the-World Railway Defense Business",
-   "date": "2026-11-17",
-   "url": "https://www.metacritic.com/game/australia-did-it-end-of-the-world-railway-defense/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1794339442.jpg",
-   "plats": [
-    {
-     "n": "PC",
-     "s": 75,
-     "c": 10,
-     "d": "2026-11-17"
-    }
-   ],
-   "dev": "Rami Ismail",
-   "pub": "Mystic Forge",
-   "meta": 71,
-   "meta_count": 13,
-   "user": 5.7,
-   "user_count": 0,
-   "scores": {}
-  },
-  {
-   "slug": "guns-of-eschaton",
-   "title": "Guns of Eschaton",
-   "date": "2026-12-08",
-   "url": "https://www.metacritic.com/game/guns-of-eschaton/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796403488.jpg",
-   "plats": [
-    {
-     "n": "XSX",
-     "s": null,
-     "c": 3,
-     "d": "2026-12-08"
-    },
-    {
-     "n": "PS5",
-     "s": null,
-     "c": 1,
-     "d": "2026-12-08"
-    },
-    {
-     "n": "PC",
-     "s": 76,
-     "c": 9,
-     "d": "2026-12-08"
-    }
-   ],
-   "dev": "Eschatology Entertainment",
-   "pub": "4Divinity",
-   "meta": 76,
-   "meta_count": 16,
-   "user": null,
-   "user_count": 0,
    "scores": {}
   },
   {
@@ -684,8 +598,52 @@
    "pub": "Koei Tecmo Games",
    "meta": 73,
    "meta_count": 22,
-   "user": null,
+   "user": 6.2,
    "user_count": 0,
+   "scores": {}
+  },
+  {
+   "slug": "australia-did-it-end-of-the-world-railway-defense",
+   "title": "Australia Did It: End-of-the-World Railway Defense Business",
+   "date": "2026-11-17",
+   "url": "https://www.metacritic.com/game/australia-did-it-end-of-the-world-railway-defense/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1794339442.jpg",
+   "plats": [
+    {
+     "n": "PC",
+     "s": 75,
+     "c": 10,
+     "d": "2026-11-17"
+    }
+   ],
+   "dev": "Rami Ismail",
+   "pub": "Mystic Forge",
+   "meta": 71,
+   "meta_count": 13,
+   "user": 5.7,
+   "user_count": 0,
+   "scores": {}
+  },
+  {
+   "slug": "appulse",
+   "title": "Appulse",
+   "date": "2026-11-26",
+   "url": "https://www.metacritic.com/game/appulse/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796190600.jpg",
+   "plats": [
+    {
+     "n": "PC",
+     "s": 80,
+     "c": 10,
+     "d": "2026-11-26"
+    }
+   ],
+   "dev": "Le Rado",
+   "pub": "Raw Fury",
+   "meta": 80,
+   "meta_count": 10,
+   "user": null,
+   "user_count": 2,
    "scores": {}
   }
  ],
@@ -740,7 +698,7 @@
      "pub": "Nintendo",
      "meta": 95,
      "meta_count": 149,
-     "user": 9.1,
+     "user": 9,
      "user_count": 10000,
      "scores": {}
     },
@@ -888,7 +846,7 @@
      "pub": "Yacht Club Games",
      "meta": 90,
      "meta_count": 74,
-     "user": 8.1,
+     "user": 7.8,
      "user_count": 103,
      "scores": {}
     },
@@ -1293,6 +1251,28 @@
      "user": 9.2,
      "user_count": 834,
      "scores": {}
+    },
+    {
+     "slug": "rhythm-heaven-groove",
+     "title": "Rhythm Heaven Groove",
+     "date": "2026-07-02",
+     "url": "https://www.metacritic.com/game/rhythm-heaven-groove/",
+     "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1781234203.jpg",
+     "plats": [
+      {
+       "n": "NS",
+       "s": 82,
+       "c": 104,
+       "d": "2026-07-02"
+      }
+     ],
+     "dev": "TNX",
+     "pub": "Nintendo",
+     "meta": 82,
+     "meta_count": 104,
+     "user": 8.5,
+     "user_count": 61,
+     "scores": {}
     }
    ]
   }
@@ -1306,7 +1286,7 @@
   "the-binding-of-isaac-repentance-plus-online": [
    90,
    11,
-   8.3
+   8.4
   ],
   "thief-the-dark-project-remastered": [
    85,
@@ -1316,27 +1296,22 @@
   "waltz-and-jam": [
    85,
    9,
-   9
+   9.1
   ],
   "warhammer-40000-dawn-of-war-iv": [
    84,
    53,
-   7.7
+   7.8
   ],
   "rayman-legends-retold": [
    83,
    62,
    8.6
   ],
-  "pikmin-4-nintendo-switch-2-edition-plus-dandori": [
-   83,
-   41,
-   6.6
-  ],
   "appulse": [
    80,
    10,
-   6.3
+   null
   ],
   "milki-delivery": [
    80,
@@ -1351,22 +1326,12 @@
   "petit-planet": [
    79,
    17,
-   6.2
-  ],
-  "9-kings": [
-   78,
-   8,
-   8.2
-  ],
-  "sonic-pico-park": [
-   78,
-   11,
-   7.6
+   6.3
   ],
   "cronos-the-new-dawn-lazarus": [
    77,
    8,
-   8
+   7.7
   ],
   "derelikt": [
    77,
@@ -1376,7 +1341,7 @@
   "guns-of-eschaton": [
    76,
    16,
-   null
+   8.3
   ],
   "hela-of-mice-and-magic": [
    75,
@@ -1391,27 +1356,27 @@
   "attack-on-titan-3": [
    73,
    22,
-   null
+   6.2
   ],
   "australia-did-it-end-of-the-world-railway-defense": [
    71,
    13,
    5.7
   ],
-  "moomin-midsummer-madness": [
-   69,
-   9,
-   7.8
-  ],
-  "barbie-rewind": [
-   69,
-   7,
-   7.9
-  ],
   "edge-of-memories": [
    45,
    7,
-   4.1
+   4.5
+  ],
+  "path-of-exile-2": [
+   null,
+   14,
+   8.2
+  ],
+  "hollow-knight-silksong-sea-of-sorrow": [
+   null,
+   0,
+   8.4
   ]
  }
 }
