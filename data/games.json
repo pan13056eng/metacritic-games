@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-13 15:58",
+ "updated": "2026-12-14 17:25",
  "window": [
-  "2026-11-13",
-  "2026-12-13"
+  "2026-11-14",
+  "2026-12-14"
  ],
- "total": 20,
+ "total": 18,
  "released": [
   {
    "slug": "rayman-legends-retold",
@@ -154,7 +154,7 @@
    "pub": "Grinding Gear Games",
    "meta": null,
    "meta_count": 14,
-   "user": 8.2,
+   "user": 8.1,
    "user_count": 14,
    "scores": {}
   },
@@ -264,64 +264,6 @@
   }
  ],
  "watch": [
-  {
-   "slug": "hollow-knight-silksong-sea-of-sorrow",
-   "title": "Hollow Knight: Silksong - Sea of Sorrow",
-   "date": "2026-12-11",
-   "url": "https://www.metacritic.com/game/hollow-knight-silksong-sea-of-sorrow/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/6/12/6-1-1189871-59.jpg",
-   "plats": [
-    {
-     "n": "PS5",
-     "s": null,
-     "c": 0,
-     "d": "2026-12-11"
-    },
-    {
-     "n": "XSX",
-     "s": null,
-     "c": 0,
-     "d": "2026-12-11"
-    },
-    {
-     "n": "PS4",
-     "s": null,
-     "c": 0,
-     "d": "2026-12-11"
-    },
-    {
-     "n": "PC",
-     "s": null,
-     "c": 0,
-     "d": "2026-12-11"
-    },
-    {
-     "n": "XB1",
-     "s": null,
-     "c": 0,
-     "d": "2026-12-11"
-    },
-    {
-     "n": "NS",
-     "s": null,
-     "c": 0,
-     "d": "2026-12-11"
-    },
-    {
-     "n": "NS2",
-     "s": null,
-     "c": 0,
-     "d": "2026-12-11"
-    }
-   ],
-   "dev": "Team Cherry",
-   "pub": "Team Cherry",
-   "meta": null,
-   "meta_count": 0,
-   "user": 8.4,
-   "user_count": 8,
-   "scores": {}
-  },
   {
    "slug": "guns-of-eschaton",
    "title": "Guns of Eschaton",
@@ -1333,11 +1275,6 @@
    8,
    7.7
   ],
-  "derelikt": [
-   77,
-   8,
-   7.8
-  ],
   "guns-of-eschaton": [
    76,
    16,
@@ -1371,12 +1308,7 @@
   "path-of-exile-2": [
    null,
    14,
-   8.2
-  ],
-  "hollow-knight-silksong-sea-of-sorrow": [
-   null,
-   0,
-   8.4
+   8.1
   ]
  }
 }
