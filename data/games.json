@@ -1,11 +1,33 @@
 {
- "updated": "2026-12-14 17:25",
+ "updated": "2026-12-15 21:41",
  "window": [
-  "2026-11-14",
-  "2026-12-14"
+  "2026-11-15",
+  "2026-12-15"
  ],
- "total": 18,
+ "total": 21,
  "released": [
+  {
+   "slug": "drunken-goddess-reflux",
+   "title": "Drunken Goddess Reflux",
+   "date": "2026-12-08",
+   "url": "https://www.metacritic.com/game/drunken-goddess-reflux/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1797320553.jpg",
+   "plats": [
+    {
+     "n": "PC",
+     "s": 82,
+     "c": 7,
+     "d": "2026-12-08"
+    }
+   ],
+   "dev": "Alliance Arts",
+   "pub": "Alliance Arts",
+   "meta": 82,
+   "meta_count": 7,
+   "user": 9.1,
+   "user_count": 17,
+   "scores": {}
+  },
   {
    "slug": "rayman-legends-retold",
    "title": "Rayman Legends Retold",
@@ -41,7 +63,7 @@
    "dev": "Ubisoft Montpellier",
    "pub": "Ubisoft",
    "meta": 83,
-   "meta_count": 62,
+   "meta_count": 64,
    "user": 8.6,
    "user_count": 62,
    "scores": {
@@ -119,9 +141,9 @@
    "dev": "Windup Games",
    "pub": "Knights Peak",
    "meta": 75,
-   "meta_count": 17,
-   "user": 8.4,
-   "user_count": 12,
+   "meta_count": 18,
+   "user": 8.3,
+   "user_count": 13,
    "scores": {}
   },
   {
@@ -153,8 +175,8 @@
    "dev": "Grinding Gear Games",
    "pub": "Grinding Gear Games",
    "meta": null,
-   "meta_count": 14,
-   "user": 8.1,
+   "meta_count": 15,
+   "user": 8.2,
    "user_count": 14,
    "scores": {}
   },
@@ -175,8 +197,8 @@
    "dev": "KING Art",
    "pub": "Deep Silver",
    "meta": 84,
-   "meta_count": 53,
-   "user": 7.8,
+   "meta_count": 55,
+   "user": 7.7,
    "user_count": 29,
    "scores": {}
   },
@@ -265,37 +287,37 @@
  ],
  "watch": [
   {
-   "slug": "guns-of-eschaton",
-   "title": "Guns of Eschaton",
-   "date": "2026-12-08",
-   "url": "https://www.metacritic.com/game/guns-of-eschaton/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796403488.jpg",
+   "slug": "waltz-and-jam",
+   "title": "Waltz and Jam",
+   "date": "2026-12-03",
+   "url": "https://www.metacritic.com/game/waltz-and-jam/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796243210.jpg",
    "plats": [
     {
-     "n": "XSX",
-     "s": null,
-     "c": 3,
-     "d": "2026-12-08"
+     "n": "PC",
+     "s": 85,
+     "c": 10,
+     "d": "2026-12-03"
+    },
+    {
+     "n": "NS2",
+     "s": 81,
+     "c": 4,
+     "d": "2026-12-03"
     },
     {
      "n": "PS5",
-     "s": null,
-     "c": 1,
-     "d": "2026-12-08"
-    },
-    {
-     "n": "PC",
-     "s": 76,
-     "c": 9,
-     "d": "2026-12-08"
+     "s": 78,
+     "c": 4,
+     "d": "2026-12-03"
     }
    ],
-   "dev": "Eschatology Entertainment",
-   "pub": "4Divinity",
-   "meta": 76,
-   "meta_count": 16,
-   "user": 8.3,
-   "user_count": 0,
+   "dev": "Flyway Games, Inc.",
+   "pub": "Flyway Games, Inc.",
+   "meta": 85,
+   "meta_count": 10,
+   "user": 9.1,
+   "user_count": 3,
    "scores": {}
   },
   {
@@ -347,6 +369,62 @@
    "meta": 85,
    "meta_count": 18,
    "user": 8.2,
+   "user_count": 5,
+   "scores": {}
+  },
+  {
+   "slug": "volvys-adventure-reslimed",
+   "title": "Volvy's Adventure: Reslimed",
+   "date": "2026-11-19",
+   "url": "https://www.metacritic.com/game/volvys-adventure-reslimed/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1795640321.jpg",
+   "plats": [
+    {
+     "n": "PC",
+     "s": 84,
+     "c": 7,
+     "d": "2026-11-19"
+    }
+   ],
+   "dev": "Doinksoft",
+   "pub": "Devolver Digital",
+   "meta": 84,
+   "meta_count": 7,
+   "user": 8.2,
+   "user_count": 5,
+   "scores": {}
+  },
+  {
+   "slug": "guns-of-eschaton",
+   "title": "Guns of Eschaton",
+   "date": "2026-12-08",
+   "url": "https://www.metacritic.com/game/guns-of-eschaton/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796403488.jpg",
+   "plats": [
+    {
+     "n": "XSX",
+     "s": null,
+     "c": 3,
+     "d": "2026-12-08"
+    },
+    {
+     "n": "PS5",
+     "s": null,
+     "c": 1,
+     "d": "2026-12-08"
+    },
+    {
+     "n": "PC",
+     "s": 76,
+     "c": 9,
+     "d": "2026-12-08"
+    }
+   ],
+   "dev": "Eschatology Entertainment",
+   "pub": "4Divinity",
+   "meta": 76,
+   "meta_count": 17,
+   "user": 8.1,
    "user_count": 5,
    "scores": {}
   },
@@ -449,28 +527,6 @@
    "scores": {}
   },
   {
-   "slug": "milki-delivery",
-   "title": "Milki Delivery",
-   "date": "2026-11-17",
-   "url": "https://www.metacritic.com/game/milki-delivery/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1794901919.jpg",
-   "plats": [
-    {
-     "n": "PC",
-     "s": 80,
-     "c": 10,
-     "d": "2026-11-17"
-    }
-   ],
-   "dev": "Doot",
-   "pub": "Doot Tiny Games",
-   "meta": 80,
-   "meta_count": 10,
-   "user": 6.3,
-   "user_count": 3,
-   "scores": {}
-  },
-  {
    "slug": "petit-planet",
    "title": "Petit Planet",
    "date": "2026-12-04",
@@ -498,10 +554,32 @@
    ],
    "dev": "miHoYo",
    "pub": "miHoYo",
-   "meta": 79,
-   "meta_count": 17,
-   "user": 6.3,
+   "meta": 80,
+   "meta_count": 19,
+   "user": 6.5,
    "user_count": 16,
+   "scores": {}
+  },
+  {
+   "slug": "milki-delivery",
+   "title": "Milki Delivery",
+   "date": "2026-11-17",
+   "url": "https://www.metacritic.com/game/milki-delivery/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1794901919.jpg",
+   "plats": [
+    {
+     "n": "PC",
+     "s": 80,
+     "c": 10,
+     "d": "2026-11-17"
+    }
+   ],
+   "dev": "Doot",
+   "pub": "Doot Tiny Games",
+   "meta": 80,
+   "meta_count": 10,
+   "user": 6.3,
+   "user_count": 3,
    "scores": {}
   },
   {
@@ -539,8 +617,8 @@
    "dev": "Omega Force",
    "pub": "Koei Tecmo Games",
    "meta": 73,
-   "meta_count": 22,
-   "user": 6.2,
+   "meta_count": 29,
+   "user": 6.3,
    "user_count": 0,
    "scores": {}
   },
@@ -564,6 +642,46 @@
    "meta_count": 13,
    "user": 5.7,
    "user_count": 0,
+   "scores": {}
+  },
+  {
+   "slug": "stage-tour",
+   "title": "Stage Tour",
+   "date": "2026-12-10",
+   "url": "https://www.metacritic.com/game/stage-tour/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1791008644.jpg",
+   "plats": [
+    {
+     "n": "XSX",
+     "s": 76,
+     "c": 6,
+     "d": "2026-12-10"
+    },
+    {
+     "n": "PS5",
+     "s": 79,
+     "c": 8,
+     "d": "2026-12-10"
+    },
+    {
+     "n": "PC",
+     "s": null,
+     "c": 2,
+     "d": "2026-12-10"
+    },
+    {
+     "n": "NS2",
+     "s": null,
+     "c": 1,
+     "d": "2026-12-10"
+    }
+   ],
+   "dev": "RedOctane",
+   "pub": "RedOctane",
+   "meta": 79,
+   "meta_count": 8,
+   "user": 4.8,
+   "user_count": 22,
    "scores": {}
   },
   {
@@ -663,7 +781,7 @@
      "meta": 90,
      "meta_count": 57,
      "user": 8.6,
-     "user_count": 52,
+     "user_count": 54,
      "scores": {}
     },
     {
@@ -703,7 +821,7 @@
      "meta": 90,
      "meta_count": 59,
      "user": 8.3,
-     "user_count": 88,
+     "user_count": 89,
      "scores": {}
     },
     {
@@ -737,7 +855,7 @@
      "meta": 90,
      "meta_count": 83,
      "user": 8.2,
-     "user_count": 275,
+     "user_count": 281,
      "scores": {}
     },
     {
@@ -789,7 +907,7 @@
      "meta": 90,
      "meta_count": 74,
      "user": 7.8,
-     "user_count": 103,
+     "user_count": 149,
      "scores": {}
     },
     {
@@ -829,7 +947,7 @@
      "meta": 89,
      "meta_count": 141,
      "user": 9.3,
-     "user_count": 4692,
+     "user_count": 4730,
      "scores": {}
     },
     {
@@ -849,9 +967,9 @@
      "dev": "Omega Force",
      "pub": "Nintendo",
      "meta": 89,
-     "meta_count": 121,
+     "meta_count": 122,
      "user": 8.6,
-     "user_count": 657,
+     "user_count": 662,
      "scores": {}
     },
     {
@@ -871,7 +989,7 @@
      "dev": "Nintendo",
      "pub": "Nintendo",
      "meta": 89,
-     "meta_count": 116,
+     "meta_count": 117,
      "user": 8.5,
      "user_count": 427,
      "scores": {}
@@ -941,7 +1059,7 @@
      "meta": 88,
      "meta_count": 58,
      "user": 8.3,
-     "user_count": 98,
+     "user_count": 103,
      "scores": {}
     },
     {
@@ -1095,7 +1213,7 @@
      "meta": 85,
      "meta_count": 110,
      "user": 8.7,
-     "user_count": 561,
+     "user_count": 569,
      "scores": {}
     },
     {
@@ -1167,7 +1285,7 @@
      "dev": "Ubisoft Montpellier",
      "pub": "Ubisoft",
      "meta": 83,
-     "meta_count": 62,
+     "meta_count": 64,
      "user": 8.6,
      "user_count": 62,
      "scores": {}
@@ -1191,7 +1309,7 @@
      "meta": 82,
      "meta_count": 124,
      "user": 9.2,
-     "user_count": 834,
+     "user_count": 838,
      "scores": {}
     },
     {
@@ -1237,18 +1355,28 @@
   ],
   "waltz-and-jam": [
    85,
-   9,
+   10,
    9.1
   ],
   "warhammer-40000-dawn-of-war-iv": [
    84,
-   53,
-   7.8
+   55,
+   7.7
+  ],
+  "volvys-adventure-reslimed": [
+   84,
+   7,
+   8.2
   ],
   "rayman-legends-retold": [
    83,
-   62,
+   64,
    8.6
+  ],
+  "drunken-goddess-reflux": [
+   82,
+   7,
+   9.1
   ],
   "appulse": [
    80,
@@ -1266,9 +1394,14 @@
    7.8
   ],
   "petit-planet": [
+   80,
+   19,
+   6.5
+  ],
+  "stage-tour": [
    79,
-   17,
-   6.3
+   8,
+   4.8
   ],
   "cronos-the-new-dawn-lazarus": [
    77,
@@ -1277,13 +1410,13 @@
   ],
   "guns-of-eschaton": [
    76,
-   16,
-   8.3
+   17,
+   8.1
   ],
   "hela-of-mice-and-magic": [
    75,
-   17,
-   8.4
+   18,
+   8.3
   ],
   "dragon-quest-monsters-the-withered-world": [
    75,
@@ -1292,8 +1425,8 @@
   ],
   "attack-on-titan-3": [
    73,
-   22,
-   6.2
+   29,
+   6.3
   ],
   "australia-did-it-end-of-the-world-railway-defense": [
    71,
@@ -1307,8 +1440,8 @@
   ],
   "path-of-exile-2": [
    null,
-   14,
-   8.1
+   15,
+   8.2
   ]
  }
 }
