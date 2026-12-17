@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-16 13:28",
+ "updated": "2026-12-17 08:27",
  "window": [
-  "2026-11-16",
-  "2026-12-16"
+  "2026-11-17",
+  "2026-12-17"
  ],
- "total": 21,
+ "total": 22,
  "released": [
   {
    "slug": "drunken-goddess-reflux",
@@ -63,9 +63,9 @@
    "dev": "Ubisoft Montpellier",
    "pub": "Ubisoft",
    "meta": 83,
-   "meta_count": 64,
+   "meta_count": 66,
    "user": 8.6,
-   "user_count": 62,
+   "user_count": 73,
    "scores": {
     "IGN": 90,
     "Push Square": 80,
@@ -197,9 +197,9 @@
    "dev": "KING Art",
    "pub": "Deep Silver",
    "meta": 84,
-   "meta_count": 56,
+   "meta_count": 57,
    "user": 7.8,
-   "user_count": 29,
+   "user_count": 34,
    "scores": {}
   },
   {
@@ -243,11 +243,53 @@
    "dev": "TOSE",
    "pub": "Square Enix",
    "meta": 75,
-   "meta_count": 37,
-   "user": 6.9,
-   "user_count": 15,
+   "meta_count": 38,
+   "user": 7,
+   "user_count": 18,
    "scores": {
     "Nintendo Life": 70,
+    "IGN": 70
+   }
+  },
+  {
+   "slug": "attack-on-titan-3",
+   "title": "Attack on Titan 3",
+   "date": "2026-12-10",
+   "url": "https://www.metacritic.com/game/attack-on-titan-3/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1791008275.jpg",
+   "plats": [
+    {
+     "n": "PC",
+     "s": 80,
+     "c": 9,
+     "d": "2026-12-10"
+    },
+    {
+     "n": "PS5",
+     "s": 73,
+     "c": 14,
+     "d": "2026-12-10"
+    },
+    {
+     "n": "XSX",
+     "s": null,
+     "c": 2,
+     "d": "2026-12-10"
+    },
+    {
+     "n": "NS2",
+     "s": null,
+     "c": 0,
+     "d": "2026-12-10"
+    }
+   ],
+   "dev": "Omega Force",
+   "pub": "Koei Tecmo Games",
+   "meta": 73,
+   "meta_count": 30,
+   "user": 6.3,
+   "user_count": 8,
+   "scores": {
     "IGN": 70
    }
   },
@@ -274,7 +316,7 @@
    "dev": "Rockstar Games",
    "pub": "Rockstar Games",
    "meta": 98,
-   "meta_count": 166,
+   "meta_count": 167,
    "user": 6.2,
    "user_count": 10000,
    "scores": {
@@ -423,7 +465,7 @@
    "dev": "Eschatology Entertainment",
    "pub": "4Divinity",
    "meta": 76,
-   "meta_count": 17,
+   "meta_count": 18,
    "user": 8.1,
    "user_count": 5,
    "scores": {}
@@ -583,46 +625,6 @@
    "scores": {}
   },
   {
-   "slug": "attack-on-titan-3",
-   "title": "Attack on Titan 3",
-   "date": "2026-12-10",
-   "url": "https://www.metacritic.com/game/attack-on-titan-3/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1791008275.jpg",
-   "plats": [
-    {
-     "n": "PC",
-     "s": 80,
-     "c": 9,
-     "d": "2026-12-10"
-    },
-    {
-     "n": "PS5",
-     "s": 73,
-     "c": 14,
-     "d": "2026-12-10"
-    },
-    {
-     "n": "XSX",
-     "s": null,
-     "c": 2,
-     "d": "2026-12-10"
-    },
-    {
-     "n": "NS2",
-     "s": null,
-     "c": 0,
-     "d": "2026-12-10"
-    }
-   ],
-   "dev": "Omega Force",
-   "pub": "Koei Tecmo Games",
-   "meta": 73,
-   "meta_count": 29,
-   "user": 6.3,
-   "user_count": 0,
-   "scores": {}
-  },
-  {
    "slug": "australia-did-it-end-of-the-world-railway-defense",
    "title": "Australia Did It: End-of-the-World Railway Defense Business",
    "date": "2026-11-17",
@@ -678,9 +680,9 @@
    ],
    "dev": "RedOctane",
    "pub": "RedOctane",
-   "meta": 79,
-   "meta_count": 8,
-   "user": 4.8,
+   "meta": 74,
+   "meta_count": 10,
+   "user": 4.9,
    "user_count": 22,
    "scores": {}
   },
@@ -735,7 +737,7 @@
      "dev": "Rockstar Games",
      "pub": "Rockstar Games",
      "meta": 98,
-     "meta_count": 166,
+     "meta_count": 167,
      "user": 6.2,
      "user_count": 10000,
      "scores": {}
@@ -991,7 +993,7 @@
      "meta": 89,
      "meta_count": 117,
      "user": 8.5,
-     "user_count": 427,
+     "user_count": 433,
      "scores": {}
     },
     {
@@ -1019,7 +1021,7 @@
      "meta": 88,
      "meta_count": 61,
      "user": 8.7,
-     "user_count": 701,
+     "user_count": 706,
      "scores": {}
     },
     {
@@ -1173,7 +1175,7 @@
      "meta": 85,
      "meta_count": 65,
      "user": 8.8,
-     "user_count": 126,
+     "user_count": 128,
      "scores": {}
     },
     {
@@ -1285,9 +1287,9 @@
      "dev": "Ubisoft Montpellier",
      "pub": "Ubisoft",
      "meta": 83,
-     "meta_count": 64,
+     "meta_count": 66,
      "user": 8.6,
-     "user_count": 62,
+     "user_count": 73,
      "scores": {}
     },
     {
@@ -1340,7 +1342,7 @@
  "sig": {
   "grand-theft-auto-vi": [
    98,
-   166,
+   167,
    6.2
   ],
   "the-binding-of-isaac-repentance-plus-online": [
@@ -1360,7 +1362,7 @@
   ],
   "warhammer-40000-dawn-of-war-iv": [
    84,
-   56,
+   57,
    7.8
   ],
   "volvys-adventure-reslimed": [
@@ -1370,7 +1372,7 @@
   ],
   "rayman-legends-retold": [
    83,
-   64,
+   66,
    8.6
   ],
   "drunken-goddess-reflux": [
@@ -1398,10 +1400,10 @@
    19,
    6.5
   ],
-  "stage-tour": [
+  "professor-layton-and-the-new-world-of-steam": [
    79,
-   8,
-   4.8
+   7,
+   8.1
   ],
   "cronos-the-new-dawn-lazarus": [
    77,
@@ -1410,7 +1412,7 @@
   ],
   "guns-of-eschaton": [
    76,
-   17,
+   18,
    8.1
   ],
   "hela-of-mice-and-magic": [
@@ -1420,12 +1422,17 @@
   ],
   "dragon-quest-monsters-the-withered-world": [
    75,
-   37,
-   6.9
+   38,
+   7
+  ],
+  "stage-tour": [
+   74,
+   10,
+   4.9
   ],
   "attack-on-titan-3": [
    73,
-   29,
+   30,
    6.3
   ],
   "australia-did-it-end-of-the-world-railway-defense": [
