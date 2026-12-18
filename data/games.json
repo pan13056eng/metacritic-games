@@ -1,33 +1,11 @@
 {
- "updated": "2026-12-17 08:27",
+ "updated": "2026-12-18 08:15",
  "window": [
-  "2026-11-17",
-  "2026-12-17"
+  "2026-11-18",
+  "2026-12-18"
  ],
- "total": 22,
+ "total": 20,
  "released": [
-  {
-   "slug": "drunken-goddess-reflux",
-   "title": "Drunken Goddess Reflux",
-   "date": "2026-12-08",
-   "url": "https://www.metacritic.com/game/drunken-goddess-reflux/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1797320553.jpg",
-   "plats": [
-    {
-     "n": "PC",
-     "s": 82,
-     "c": 7,
-     "d": "2026-12-08"
-    }
-   ],
-   "dev": "Alliance Arts",
-   "pub": "Alliance Arts",
-   "meta": 82,
-   "meta_count": 7,
-   "user": 9.1,
-   "user_count": 17,
-   "scores": {}
-  },
   {
    "slug": "rayman-legends-retold",
    "title": "Rayman Legends Retold",
@@ -71,6 +49,28 @@
     "Push Square": 80,
     "Eurogamer": 60
    }
+  },
+  {
+   "slug": "drunken-goddess-reflux",
+   "title": "Drunken Goddess Reflux",
+   "date": "2026-12-08",
+   "url": "https://www.metacritic.com/game/drunken-goddess-reflux/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1797320553.jpg",
+   "plats": [
+    {
+     "n": "PC",
+     "s": 82,
+     "c": 7,
+     "d": "2026-12-08"
+    }
+   ],
+   "dev": "Alliance Arts",
+   "pub": "Alliance Arts",
+   "meta": 81,
+   "meta_count": 8,
+   "user": 8.6,
+   "user_count": 17,
+   "scores": {}
   },
   {
    "slug": "the-binding-of-isaac-repentance-plus-online",
@@ -197,8 +197,8 @@
    "dev": "KING Art",
    "pub": "Deep Silver",
    "meta": 84,
-   "meta_count": 57,
-   "user": 7.8,
+   "meta_count": 60,
+   "user": 7.7,
    "user_count": 34,
    "scores": {}
   },
@@ -252,6 +252,39 @@
    }
   },
   {
+   "slug": "grand-theft-auto-vi",
+   "title": "Grand Theft Auto VI",
+   "date": "2026-11-19",
+   "url": "https://www.metacritic.com/game/grand-theft-auto-vi/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1781823122.jpg",
+   "plats": [
+    {
+     "n": "PS5",
+     "s": 99,
+     "c": 156,
+     "d": "2026-11-19"
+    },
+    {
+     "n": "XSX",
+     "s": 99,
+     "c": 14,
+     "d": "2026-11-19"
+    }
+   ],
+   "dev": "Rockstar Games",
+   "pub": "Rockstar Games",
+   "meta": 98,
+   "meta_count": 167,
+   "user": 6.2,
+   "user_count": 10000,
+   "scores": {
+    "GameSpot": 100,
+    "Push Square": 100,
+    "IGN": 100,
+    "Eurogamer": 100
+   }
+  },
+  {
    "slug": "attack-on-titan-3",
    "title": "Attack on Titan 3",
    "date": "2026-12-10",
@@ -285,45 +318,12 @@
    ],
    "dev": "Omega Force",
    "pub": "Koei Tecmo Games",
-   "meta": 73,
-   "meta_count": 30,
-   "user": 6.3,
+   "meta": 69,
+   "meta_count": 32,
+   "user": 6.2,
    "user_count": 8,
    "scores": {
     "IGN": 70
-   }
-  },
-  {
-   "slug": "grand-theft-auto-vi",
-   "title": "Grand Theft Auto VI",
-   "date": "2026-11-19",
-   "url": "https://www.metacritic.com/game/grand-theft-auto-vi/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1781823122.jpg",
-   "plats": [
-    {
-     "n": "PS5",
-     "s": 99,
-     "c": 156,
-     "d": "2026-11-19"
-    },
-    {
-     "n": "XSX",
-     "s": 99,
-     "c": 14,
-     "d": "2026-11-19"
-    }
-   ],
-   "dev": "Rockstar Games",
-   "pub": "Rockstar Games",
-   "meta": 98,
-   "meta_count": 167,
-   "user": 6.2,
-   "user_count": 10000,
-   "scores": {
-    "GameSpot": 100,
-    "Push Square": 100,
-    "IGN": 100,
-    "Eurogamer": 100
    }
   }
  ],
@@ -431,8 +431,8 @@
    "dev": "Nightdive Studios",
    "pub": "Atari",
    "meta": 85,
-   "meta_count": 19,
-   "user": 8.1,
+   "meta_count": 20,
+   "user": 8,
    "user_count": 5,
    "scores": {}
   },
@@ -465,8 +465,88 @@
    "dev": "Eschatology Entertainment",
    "pub": "4Divinity",
    "meta": 76,
-   "meta_count": 18,
-   "user": 8.1,
+   "meta_count": 19,
+   "user": 7.9,
+   "user_count": 5,
+   "scores": {}
+  },
+  {
+   "slug": "professor-layton-and-the-new-world-of-steam",
+   "title": "Professor Layton and the New World of Steam",
+   "date": "2026-12-10",
+   "url": "https://www.metacritic.com/game/professor-layton-and-the-new-world-of-steam/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796192000.jpg",
+   "plats": [
+    {
+     "n": "NS",
+     "s": null,
+     "c": 0,
+     "d": "2026-12-10"
+    },
+    {
+     "n": "NS2",
+     "s": 79,
+     "c": 7,
+     "d": "2026-12-10"
+    },
+    {
+     "n": "PS5",
+     "s": null,
+     "c": 3,
+     "d": "2026-12-10"
+    },
+    {
+     "n": "PC",
+     "s": 77,
+     "c": 4,
+     "d": "2026-12-10"
+    }
+   ],
+   "dev": "Level 5",
+   "pub": "Level 5",
+   "meta": 79,
+   "meta_count": 7,
+   "user": 7.5,
+   "user_count": 5,
+   "scores": {}
+  },
+  {
+   "slug": "cronos-the-new-dawn-lazarus",
+   "title": "Cronos: The New Dawn - Lazarus",
+   "date": "2026-12-03",
+   "url": "https://www.metacritic.com/game/cronos-the-new-dawn-lazarus/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796373810.jpg",
+   "plats": [
+    {
+     "n": "NS2",
+     "s": null,
+     "c": 0,
+     "d": "2026-12-03"
+    },
+    {
+     "n": "PS5",
+     "s": 78,
+     "c": 8,
+     "d": "2026-12-03"
+    },
+    {
+     "n": "XSX",
+     "s": null,
+     "c": 0,
+     "d": "2026-12-03"
+    },
+    {
+     "n": "PC",
+     "s": 77,
+     "c": 8,
+     "d": "2026-12-03"
+    }
+   ],
+   "dev": "Bloober Team",
+   "pub": "Bloober Team",
+   "meta": 79,
+   "meta_count": 9,
+   "user": 7.5,
    "user_count": 5,
    "scores": {}
   },
@@ -524,48 +604,8 @@
    "pub": "Aeternum Game Studios",
    "meta": 80,
    "meta_count": 12,
-   "user": 7.8,
+   "user": 7.2,
    "user_count": 3,
-   "scores": {}
-  },
-  {
-   "slug": "cronos-the-new-dawn-lazarus",
-   "title": "Cronos: The New Dawn - Lazarus",
-   "date": "2026-12-03",
-   "url": "https://www.metacritic.com/game/cronos-the-new-dawn-lazarus/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796373821.jpg",
-   "plats": [
-    {
-     "n": "NS2",
-     "s": null,
-     "c": 0,
-     "d": "2026-12-03"
-    },
-    {
-     "n": "PS5",
-     "s": 78,
-     "c": 8,
-     "d": "2026-12-03"
-    },
-    {
-     "n": "XSX",
-     "s": null,
-     "c": 0,
-     "d": "2026-12-03"
-    },
-    {
-     "n": "PC",
-     "s": 77,
-     "c": 8,
-     "d": "2026-12-03"
-    }
-   ],
-   "dev": "Bloober Team",
-   "pub": "Bloober Team",
-   "meta": 77,
-   "meta_count": 8,
-   "user": 7.7,
-   "user_count": 5,
    "scores": {}
   },
   {
@@ -603,50 +643,6 @@
    "scores": {}
   },
   {
-   "slug": "milki-delivery",
-   "title": "Milki Delivery",
-   "date": "2026-11-17",
-   "url": "https://www.metacritic.com/game/milki-delivery/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1794901919.jpg",
-   "plats": [
-    {
-     "n": "PC",
-     "s": 80,
-     "c": 10,
-     "d": "2026-11-17"
-    }
-   ],
-   "dev": "Doot",
-   "pub": "Doot Tiny Games",
-   "meta": 80,
-   "meta_count": 10,
-   "user": 6.3,
-   "user_count": 3,
-   "scores": {}
-  },
-  {
-   "slug": "australia-did-it-end-of-the-world-railway-defense",
-   "title": "Australia Did It: End-of-the-World Railway Defense Business",
-   "date": "2026-11-17",
-   "url": "https://www.metacritic.com/game/australia-did-it-end-of-the-world-railway-defense/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1794339442.jpg",
-   "plats": [
-    {
-     "n": "PC",
-     "s": 75,
-     "c": 10,
-     "d": "2026-11-17"
-    }
-   ],
-   "dev": "Rami Ismail",
-   "pub": "Mystic Forge",
-   "meta": 71,
-   "meta_count": 13,
-   "user": 5.7,
-   "user_count": 0,
-   "scores": {}
-  },
-  {
    "slug": "stage-tour",
    "title": "Stage Tour",
    "date": "2026-12-10",
@@ -681,8 +677,8 @@
    "dev": "RedOctane",
    "pub": "RedOctane",
    "meta": 74,
-   "meta_count": 10,
-   "user": 4.9,
+   "meta_count": 11,
+   "user": 5,
    "user_count": 22,
    "scores": {}
   },
@@ -1352,8 +1348,8 @@
   ],
   "thief-the-dark-project-remastered": [
    85,
-   19,
-   8.1
+   20,
+   8
   ],
   "waltz-and-jam": [
    85,
@@ -1362,8 +1358,8 @@
   ],
   "warhammer-40000-dawn-of-war-iv": [
    84,
-   57,
-   7.8
+   60,
+   7.7
   ],
   "volvys-adventure-reslimed": [
    84,
@@ -1376,24 +1372,19 @@
    8.6
   ],
   "drunken-goddess-reflux": [
-   82,
-   7,
-   9.1
+   81,
+   8,
+   8.6
   ],
   "appulse": [
    80,
    10,
    null
   ],
-  "milki-delivery": [
-   80,
-   10,
-   6.3
-  ],
   "aeterna-lucis": [
    80,
    12,
-   7.8
+   7.2
   ],
   "petit-planet": [
    80,
@@ -1403,17 +1394,17 @@
   "professor-layton-and-the-new-world-of-steam": [
    79,
    7,
-   8.1
+   7.5
   ],
   "cronos-the-new-dawn-lazarus": [
-   77,
-   8,
-   7.7
+   79,
+   9,
+   7.5
   ],
   "guns-of-eschaton": [
    76,
-   18,
-   8.1
+   19,
+   7.9
   ],
   "hela-of-mice-and-magic": [
    75,
@@ -1427,18 +1418,13 @@
   ],
   "stage-tour": [
    74,
-   10,
-   4.9
+   11,
+   5
   ],
   "attack-on-titan-3": [
-   73,
-   30,
-   6.3
-  ],
-  "australia-did-it-end-of-the-world-railway-defense": [
-   71,
-   13,
-   5.7
+   69,
+   32,
+   6.2
   ],
   "edge-of-memories": [
    45,
