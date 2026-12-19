@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-18 08:15",
+ "updated": "2026-12-19 07:54",
  "window": [
-  "2026-11-18",
-  "2026-12-18"
+  "2026-11-19",
+  "2026-12-19"
  ],
  "total": 20,
  "released": [
@@ -66,8 +66,8 @@
    ],
    "dev": "Alliance Arts",
    "pub": "Alliance Arts",
-   "meta": 81,
-   "meta_count": 8,
+   "meta": 80,
+   "meta_count": 9,
    "user": 8.6,
    "user_count": 17,
    "scores": {}
@@ -144,40 +144,6 @@
    "meta_count": 18,
    "user": 8.3,
    "user_count": 13,
-   "scores": {}
-  },
-  {
-   "slug": "path-of-exile-2",
-   "title": "Path of Exile 2",
-   "date": "2026-12-11",
-   "url": "https://www.metacritic.com/game/path-of-exile-2/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1792139365.jpg",
-   "plats": [
-    {
-     "n": "PC",
-     "s": null,
-     "c": 14,
-     "d": "2026-12-11"
-    },
-    {
-     "n": "PS5",
-     "s": null,
-     "c": 0,
-     "d": null
-    },
-    {
-     "n": "XSX",
-     "s": null,
-     "c": 0,
-     "d": null
-    }
-   ],
-   "dev": "Grinding Gear Games",
-   "pub": "Grinding Gear Games",
-   "meta": null,
-   "meta_count": 15,
-   "user": 8.2,
-   "user_count": 14,
    "scores": {}
   },
   {
@@ -430,10 +396,44 @@
    ],
    "dev": "Nightdive Studios",
    "pub": "Atari",
-   "meta": 85,
-   "meta_count": 20,
+   "meta": 84,
+   "meta_count": 22,
    "user": 8,
    "user_count": 5,
+   "scores": {}
+  },
+  {
+   "slug": "path-of-exile-2",
+   "title": "Path of Exile 2",
+   "date": "2026-12-11",
+   "url": "https://www.metacritic.com/game/path-of-exile-2/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1792139365.jpg",
+   "plats": [
+    {
+     "n": "PC",
+     "s": null,
+     "c": 14,
+     "d": "2026-12-11"
+    },
+    {
+     "n": "PS5",
+     "s": null,
+     "c": 0,
+     "d": null
+    },
+    {
+     "n": "XSX",
+     "s": null,
+     "c": 0,
+     "d": null
+    }
+   ],
+   "dev": "Grinding Gear Games",
+   "pub": "Grinding Gear Games",
+   "meta": null,
+   "meta_count": 16,
+   "user": 7.8,
+   "user_count": 14,
    "scores": {}
   },
   {
@@ -464,9 +464,9 @@
    ],
    "dev": "Eschatology Entertainment",
    "pub": "4Divinity",
-   "meta": 76,
-   "meta_count": 19,
-   "user": 7.9,
+   "meta": 75,
+   "meta_count": 20,
+   "user": 7.7,
    "user_count": 5,
    "scores": {}
   },
@@ -545,7 +545,7 @@
    "dev": "Bloober Team",
    "pub": "Bloober Team",
    "meta": 79,
-   "meta_count": 9,
+   "meta_count": 10,
    "user": 7.5,
    "user_count": 5,
    "scores": {}
@@ -639,7 +639,7 @@
    "meta": 80,
    "meta_count": 19,
    "user": 6.5,
-   "user_count": 16,
+   "user_count": 21,
    "scores": {}
   },
   {
@@ -676,9 +676,9 @@
    ],
    "dev": "RedOctane",
    "pub": "RedOctane",
-   "meta": 74,
-   "meta_count": 11,
-   "user": 5,
+   "meta": 73,
+   "meta_count": 13,
+   "user": 4.9,
    "user_count": 22,
    "scores": {}
   },
@@ -1091,7 +1091,7 @@
      "meta": 88,
      "meta_count": 83,
      "user": 8.2,
-     "user_count": 65,
+     "user_count": 66,
      "scores": {}
     },
     {
@@ -1125,7 +1125,7 @@
      "meta": 87,
      "meta_count": 76,
      "user": 8.9,
-     "user_count": 89,
+     "user_count": 93,
      "scores": {}
     },
     {
@@ -1245,7 +1245,7 @@
      "meta": 83,
      "meta_count": 91,
      "user": 8.6,
-     "user_count": 314,
+     "user_count": 319,
      "scores": {}
     },
     {
@@ -1305,7 +1305,7 @@
      "dev": "Nintendo",
      "pub": "Nintendo",
      "meta": 82,
-     "meta_count": 124,
+     "meta_count": 125,
      "user": 9.2,
      "user_count": 838,
      "scores": {}
@@ -1327,7 +1327,7 @@
      "dev": "TNX",
      "pub": "Nintendo",
      "meta": 82,
-     "meta_count": 104,
+     "meta_count": 105,
      "user": 8.5,
      "user_count": 61,
      "scores": {}
@@ -1346,11 +1346,6 @@
    11,
    8.4
   ],
-  "thief-the-dark-project-remastered": [
-   85,
-   20,
-   8
-  ],
   "waltz-and-jam": [
    85,
    10,
@@ -1360,6 +1355,11 @@
    84,
    60,
    7.7
+  ],
+  "thief-the-dark-project-remastered": [
+   84,
+   22,
+   8
   ],
   "volvys-adventure-reslimed": [
    84,
@@ -1371,15 +1371,15 @@
    66,
    8.6
   ],
-  "drunken-goddess-reflux": [
-   81,
-   8,
-   8.6
-  ],
   "appulse": [
    80,
    10,
    null
+  ],
+  "drunken-goddess-reflux": [
+   80,
+   9,
+   8.6
   ],
   "aeterna-lucis": [
    80,
@@ -1398,13 +1398,13 @@
   ],
   "cronos-the-new-dawn-lazarus": [
    79,
-   9,
+   10,
    7.5
   ],
   "guns-of-eschaton": [
-   76,
-   19,
-   7.9
+   75,
+   20,
+   7.7
   ],
   "hela-of-mice-and-magic": [
    75,
@@ -1417,9 +1417,9 @@
    7
   ],
   "stage-tour": [
-   74,
-   11,
-   5
+   73,
+   13,
+   4.9
   ],
   "attack-on-titan-3": [
    69,
@@ -1433,8 +1433,8 @@
   ],
   "path-of-exile-2": [
    null,
-   15,
-   8.2
+   16,
+   7.8
   ]
  }
 }
