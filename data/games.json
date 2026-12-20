@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19 07:54",
+ "updated": "2026-12-20 08:10",
  "window": [
-  "2026-11-19",
-  "2026-12-19"
+  "2026-11-20",
+  "2026-12-20"
  ],
- "total": 20,
+ "total": 17,
  "released": [
   {
    "slug": "rayman-legends-retold",
@@ -73,40 +73,6 @@
    "scores": {}
   },
   {
-   "slug": "the-binding-of-isaac-repentance-plus-online",
-   "title": "The Binding of Isaac: Repentance + Online",
-   "date": "2026-11-19",
-   "url": "https://www.metacritic.com/game/the-binding-of-isaac-repentance-plus-online/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/6/12/6-1-1174557-17.jpg",
-   "plats": [
-    {
-     "n": "PS5",
-     "s": 88,
-     "c": 4,
-     "d": "2026-11-19"
-    },
-    {
-     "n": "XSX",
-     "s": null,
-     "c": 0,
-     "d": "2026-11-19"
-    },
-    {
-     "n": "NS2",
-     "s": 89,
-     "c": 9,
-     "d": "2026-11-19"
-    }
-   ],
-   "dev": "Nicalis",
-   "pub": "Nicalis",
-   "meta": 90,
-   "meta_count": 11,
-   "user": 8.4,
-   "user_count": 16,
-   "scores": {}
-  },
-  {
    "slug": "hela-of-mice-and-magic",
    "title": "Hela: of Mice & Magic",
    "date": "2026-12-01",
@@ -142,7 +108,7 @@
    "pub": "Knights Peak",
    "meta": 75,
    "meta_count": 18,
-   "user": 8.3,
+   "user": 8,
    "user_count": 13,
    "scores": {}
   },
@@ -164,7 +130,7 @@
    "pub": "Deep Silver",
    "meta": 84,
    "meta_count": 60,
-   "user": 7.7,
+   "user": 7.6,
    "user_count": 34,
    "scores": {}
   },
@@ -210,44 +176,11 @@
    "pub": "Square Enix",
    "meta": 75,
    "meta_count": 38,
-   "user": 7,
+   "user": 7.3,
    "user_count": 18,
    "scores": {
     "Nintendo Life": 70,
     "IGN": 70
-   }
-  },
-  {
-   "slug": "grand-theft-auto-vi",
-   "title": "Grand Theft Auto VI",
-   "date": "2026-11-19",
-   "url": "https://www.metacritic.com/game/grand-theft-auto-vi/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1781823122.jpg",
-   "plats": [
-    {
-     "n": "PS5",
-     "s": 99,
-     "c": 156,
-     "d": "2026-11-19"
-    },
-    {
-     "n": "XSX",
-     "s": 99,
-     "c": 14,
-     "d": "2026-11-19"
-    }
-   ],
-   "dev": "Rockstar Games",
-   "pub": "Rockstar Games",
-   "meta": 98,
-   "meta_count": 167,
-   "user": 6.2,
-   "user_count": 10000,
-   "scores": {
-    "GameSpot": 100,
-    "Push Square": 100,
-    "IGN": 100,
-    "Eurogamer": 100
    }
   },
   {
@@ -286,7 +219,7 @@
    "pub": "Koei Tecmo Games",
    "meta": 69,
    "meta_count": 32,
-   "user": 6.2,
+   "user": 6.1,
    "user_count": 8,
    "scores": {
     "IGN": 70
@@ -324,30 +257,8 @@
    "pub": "Flyway Games, Inc.",
    "meta": 85,
    "meta_count": 10,
-   "user": 9.1,
+   "user": 9.2,
    "user_count": 3,
-   "scores": {}
-  },
-  {
-   "slug": "volvys-adventure-reslimed",
-   "title": "Volvy's Adventure: Reslimed",
-   "date": "2026-11-19",
-   "url": "https://www.metacritic.com/game/volvys-adventure-reslimed/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1795640321.jpg",
-   "plats": [
-    {
-     "n": "PC",
-     "s": 84,
-     "c": 7,
-     "d": "2026-11-19"
-    }
-   ],
-   "dev": "Doinksoft",
-   "pub": "Devolver Digital",
-   "meta": 84,
-   "meta_count": 7,
-   "user": 8.2,
-   "user_count": 5,
    "scores": {}
   },
   {
@@ -432,8 +343,8 @@
    "pub": "Grinding Gear Games",
    "meta": null,
    "meta_count": 16,
-   "user": 7.8,
-   "user_count": 14,
+   "user": 7.9,
+   "user_count": 39,
    "scores": {}
   },
   {
@@ -466,47 +377,7 @@
    "pub": "4Divinity",
    "meta": 75,
    "meta_count": 20,
-   "user": 7.7,
-   "user_count": 5,
-   "scores": {}
-  },
-  {
-   "slug": "professor-layton-and-the-new-world-of-steam",
-   "title": "Professor Layton and the New World of Steam",
-   "date": "2026-12-10",
-   "url": "https://www.metacritic.com/game/professor-layton-and-the-new-world-of-steam/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796192000.jpg",
-   "plats": [
-    {
-     "n": "NS",
-     "s": null,
-     "c": 0,
-     "d": "2026-12-10"
-    },
-    {
-     "n": "NS2",
-     "s": 79,
-     "c": 7,
-     "d": "2026-12-10"
-    },
-    {
-     "n": "PS5",
-     "s": null,
-     "c": 3,
-     "d": "2026-12-10"
-    },
-    {
-     "n": "PC",
-     "s": 77,
-     "c": 4,
-     "d": "2026-12-10"
-    }
-   ],
-   "dev": "Level 5",
-   "pub": "Level 5",
-   "meta": 79,
-   "meta_count": 7,
-   "user": 7.5,
+   "user": 7.8,
    "user_count": 5,
    "scores": {}
   },
@@ -547,6 +418,46 @@
    "meta": 79,
    "meta_count": 10,
    "user": 7.5,
+   "user_count": 5,
+   "scores": {}
+  },
+  {
+   "slug": "professor-layton-and-the-new-world-of-steam",
+   "title": "Professor Layton and the New World of Steam",
+   "date": "2026-12-10",
+   "url": "https://www.metacritic.com/game/professor-layton-and-the-new-world-of-steam/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796192000.jpg",
+   "plats": [
+    {
+     "n": "NS",
+     "s": null,
+     "c": 0,
+     "d": "2026-12-10"
+    },
+    {
+     "n": "NS2",
+     "s": 79,
+     "c": 7,
+     "d": "2026-12-10"
+    },
+    {
+     "n": "PS5",
+     "s": null,
+     "c": 3,
+     "d": "2026-12-10"
+    },
+    {
+     "n": "PC",
+     "s": 77,
+     "c": 4,
+     "d": "2026-12-10"
+    }
+   ],
+   "dev": "Level 5",
+   "pub": "Level 5",
+   "meta": 79,
+   "meta_count": 7,
+   "user": 7.3,
    "user_count": 5,
    "scores": {}
   },
@@ -638,7 +549,7 @@
    "pub": "miHoYo",
    "meta": 80,
    "meta_count": 19,
-   "user": 6.5,
+   "user": 6,
    "user_count": 21,
    "scores": {}
   },
@@ -678,7 +589,7 @@
    "pub": "RedOctane",
    "meta": 73,
    "meta_count": 13,
-   "user": 4.9,
+   "user": 5,
    "user_count": 22,
    "scores": {}
   },
@@ -734,7 +645,7 @@
      "pub": "Rockstar Games",
      "meta": 98,
      "meta_count": 167,
-     "user": 6.2,
+     "user": 6.3,
      "user_count": 10000,
      "scores": {}
     },
@@ -904,7 +815,7 @@
      "pub": "Yacht Club Games",
      "meta": 90,
      "meta_count": 74,
-     "user": 7.8,
+     "user": 7.6,
      "user_count": 149,
      "scores": {}
     },
@@ -1056,7 +967,7 @@
      "pub": "Edmund McMillen",
      "meta": 88,
      "meta_count": 58,
-     "user": 8.3,
+     "user": 8.2,
      "user_count": 103,
      "scores": {}
     },
@@ -1336,35 +1247,20 @@
   }
  ],
  "sig": {
-  "grand-theft-auto-vi": [
-   98,
-   167,
-   6.2
-  ],
-  "the-binding-of-isaac-repentance-plus-online": [
-   90,
-   11,
-   8.4
-  ],
   "waltz-and-jam": [
    85,
    10,
-   9.1
+   9.2
   ],
   "warhammer-40000-dawn-of-war-iv": [
    84,
    60,
-   7.7
+   7.6
   ],
   "thief-the-dark-project-remastered": [
    84,
    22,
    8
-  ],
-  "volvys-adventure-reslimed": [
-   84,
-   7,
-   8.2
   ],
   "rayman-legends-retold": [
    83,
@@ -1389,12 +1285,12 @@
   "petit-planet": [
    80,
    19,
-   6.5
+   6
   ],
   "professor-layton-and-the-new-world-of-steam": [
    79,
    7,
-   7.5
+   7.3
   ],
   "cronos-the-new-dawn-lazarus": [
    79,
@@ -1404,37 +1300,37 @@
   "guns-of-eschaton": [
    75,
    20,
-   7.7
+   7.8
   ],
   "hela-of-mice-and-magic": [
    75,
    18,
-   8.3
+   8
   ],
   "dragon-quest-monsters-the-withered-world": [
    75,
    38,
-   7
+   7.3
   ],
   "stage-tour": [
    73,
    13,
-   4.9
+   5
   ],
   "attack-on-titan-3": [
    69,
    32,
-   6.2
+   6.1
   ],
   "edge-of-memories": [
    45,
    7,
-   4.5
+   4.9
   ],
   "path-of-exile-2": [
    null,
    16,
-   7.8
+   7.9
   ]
  }
 }
