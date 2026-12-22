@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-20 08:10",
+ "updated": "2026-12-22 08:53",
  "window": [
-  "2026-11-20",
-  "2026-12-20"
+  "2026-11-22",
+  "2026-12-22"
  ],
  "total": 17,
  "released": [
@@ -69,7 +69,7 @@
    "meta": 80,
    "meta_count": 9,
    "user": 8.6,
-   "user_count": 17,
+   "user_count": 24,
    "scores": {}
   },
   {
@@ -219,7 +219,7 @@
    "pub": "Koei Tecmo Games",
    "meta": 69,
    "meta_count": 32,
-   "user": 6.1,
+   "user": 6.2,
    "user_count": 8,
    "scores": {
     "IGN": 70
@@ -258,7 +258,41 @@
    "meta": 85,
    "meta_count": 10,
    "user": 9.2,
-   "user_count": 3,
+   "user_count": 5,
+   "scores": {}
+  },
+  {
+   "slug": "path-of-exile-2",
+   "title": "Path of Exile 2",
+   "date": "2026-12-11",
+   "url": "https://www.metacritic.com/game/path-of-exile-2/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1792139365.jpg",
+   "plats": [
+    {
+     "n": "PC",
+     "s": null,
+     "c": 14,
+     "d": "2026-12-11"
+    },
+    {
+     "n": "PS5",
+     "s": null,
+     "c": 0,
+     "d": null
+    },
+    {
+     "n": "XSX",
+     "s": null,
+     "c": 0,
+     "d": null
+    }
+   ],
+   "dev": "Grinding Gear Games",
+   "pub": "Grinding Gear Games",
+   "meta": null,
+   "meta_count": 16,
+   "user": 7.9,
+   "user_count": 39,
    "scores": {}
   },
   {
@@ -309,42 +343,8 @@
    "pub": "Atari",
    "meta": 84,
    "meta_count": 22,
-   "user": 8,
+   "user": 7.8,
    "user_count": 5,
-   "scores": {}
-  },
-  {
-   "slug": "path-of-exile-2",
-   "title": "Path of Exile 2",
-   "date": "2026-12-11",
-   "url": "https://www.metacritic.com/game/path-of-exile-2/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1792139365.jpg",
-   "plats": [
-    {
-     "n": "PC",
-     "s": null,
-     "c": 14,
-     "d": "2026-12-11"
-    },
-    {
-     "n": "PS5",
-     "s": null,
-     "c": 0,
-     "d": null
-    },
-    {
-     "n": "XSX",
-     "s": null,
-     "c": 0,
-     "d": null
-    }
-   ],
-   "dev": "Grinding Gear Games",
-   "pub": "Grinding Gear Games",
-   "meta": null,
-   "meta_count": 16,
-   "user": 7.9,
-   "user_count": 39,
    "scores": {}
   },
   {
@@ -376,7 +376,7 @@
    "dev": "Eschatology Entertainment",
    "pub": "4Divinity",
    "meta": 75,
-   "meta_count": 20,
+   "meta_count": 21,
    "user": 7.8,
    "user_count": 5,
    "scores": {}
@@ -417,46 +417,6 @@
    "pub": "Bloober Team",
    "meta": 79,
    "meta_count": 10,
-   "user": 7.5,
-   "user_count": 5,
-   "scores": {}
-  },
-  {
-   "slug": "professor-layton-and-the-new-world-of-steam",
-   "title": "Professor Layton and the New World of Steam",
-   "date": "2026-12-10",
-   "url": "https://www.metacritic.com/game/professor-layton-and-the-new-world-of-steam/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796192000.jpg",
-   "plats": [
-    {
-     "n": "NS",
-     "s": null,
-     "c": 0,
-     "d": "2026-12-10"
-    },
-    {
-     "n": "NS2",
-     "s": 79,
-     "c": 7,
-     "d": "2026-12-10"
-    },
-    {
-     "n": "PS5",
-     "s": null,
-     "c": 3,
-     "d": "2026-12-10"
-    },
-    {
-     "n": "PC",
-     "s": 77,
-     "c": 4,
-     "d": "2026-12-10"
-    }
-   ],
-   "dev": "Level 5",
-   "pub": "Level 5",
-   "meta": 79,
-   "meta_count": 7,
    "user": 7.3,
    "user_count": 5,
    "scores": {}
@@ -520,6 +480,46 @@
    "scores": {}
   },
   {
+   "slug": "professor-layton-and-the-new-world-of-steam",
+   "title": "Professor Layton and the New World of Steam",
+   "date": "2026-12-10",
+   "url": "https://www.metacritic.com/game/professor-layton-and-the-new-world-of-steam/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796192000.jpg",
+   "plats": [
+    {
+     "n": "NS",
+     "s": null,
+     "c": 0,
+     "d": "2026-12-10"
+    },
+    {
+     "n": "NS2",
+     "s": 79,
+     "c": 7,
+     "d": "2026-12-10"
+    },
+    {
+     "n": "PS5",
+     "s": null,
+     "c": 3,
+     "d": "2026-12-10"
+    },
+    {
+     "n": "PC",
+     "s": 77,
+     "c": 4,
+     "d": "2026-12-10"
+    }
+   ],
+   "dev": "Level 5",
+   "pub": "Level 5",
+   "meta": 78,
+   "meta_count": 8,
+   "user": 7.1,
+   "user_count": 5,
+   "scores": {}
+  },
+  {
    "slug": "petit-planet",
    "title": "Petit Planet",
    "date": "2026-12-04",
@@ -548,8 +548,8 @@
    "dev": "miHoYo",
    "pub": "miHoYo",
    "meta": 80,
-   "meta_count": 19,
-   "user": 6,
+   "meta_count": 20,
+   "user": 6.1,
    "user_count": 21,
    "scores": {}
   },
@@ -589,8 +589,8 @@
    "pub": "RedOctane",
    "meta": 73,
    "meta_count": 13,
-   "user": 5,
-   "user_count": 22,
+   "user": 4.9,
+   "user_count": 30,
    "scores": {}
   },
   {
@@ -666,7 +666,7 @@
      "dev": "Nintendo",
      "pub": "Nintendo",
      "meta": 95,
-     "meta_count": 149,
+     "meta_count": 150,
      "user": 9,
      "user_count": 10000,
      "scores": {}
@@ -690,7 +690,7 @@
      "meta": 90,
      "meta_count": 57,
      "user": 8.6,
-     "user_count": 54,
+     "user_count": 57,
      "scores": {}
     },
     {
@@ -730,7 +730,7 @@
      "meta": 90,
      "meta_count": 59,
      "user": 8.3,
-     "user_count": 89,
+     "user_count": 92,
      "scores": {}
     },
     {
@@ -816,7 +816,7 @@
      "meta": 90,
      "meta_count": 74,
      "user": 7.6,
-     "user_count": 149,
+     "user_count": 151,
      "scores": {}
     },
     {
@@ -856,7 +856,7 @@
      "meta": 89,
      "meta_count": 141,
      "user": 9.3,
-     "user_count": 4730,
+     "user_count": 4749,
      "scores": {}
     },
     {
@@ -878,7 +878,7 @@
      "meta": 89,
      "meta_count": 122,
      "user": 8.6,
-     "user_count": 662,
+     "user_count": 665,
      "scores": {}
     },
     {
@@ -898,7 +898,7 @@
      "dev": "Nintendo",
      "pub": "Nintendo",
      "meta": 89,
-     "meta_count": 117,
+     "meta_count": 118,
      "user": 8.5,
      "user_count": 433,
      "scores": {}
@@ -1122,7 +1122,7 @@
      "meta": 85,
      "meta_count": 110,
      "user": 8.7,
-     "user_count": 569,
+     "user_count": 573,
      "scores": {}
     },
     {
@@ -1218,7 +1218,7 @@
      "meta": 82,
      "meta_count": 125,
      "user": 9.2,
-     "user_count": 838,
+     "user_count": 841,
      "scores": {}
     },
     {
@@ -1260,7 +1260,7 @@
   "thief-the-dark-project-remastered": [
    84,
    22,
-   8
+   7.8
   ],
   "rayman-legends-retold": [
    83,
@@ -1284,28 +1284,28 @@
   ],
   "petit-planet": [
    80,
-   19,
-   6
-  ],
-  "professor-layton-and-the-new-world-of-steam": [
-   79,
-   7,
-   7.3
+   20,
+   6.1
   ],
   "cronos-the-new-dawn-lazarus": [
    79,
    10,
-   7.5
+   7.3
   ],
-  "guns-of-eschaton": [
-   75,
-   20,
-   7.8
+  "professor-layton-and-the-new-world-of-steam": [
+   78,
+   8,
+   7.1
   ],
   "hela-of-mice-and-magic": [
    75,
    18,
    8
+  ],
+  "guns-of-eschaton": [
+   75,
+   21,
+   7.8
   ],
   "dragon-quest-monsters-the-withered-world": [
    75,
@@ -1315,12 +1315,12 @@
   "stage-tour": [
    73,
    13,
-   5
+   4.9
   ],
   "attack-on-titan-3": [
    69,
    32,
-   6.1
+   6.2
   ],
   "edge-of-memories": [
    45,
