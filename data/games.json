@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22 08:53",
+ "updated": "2026-12-23 08:47",
  "window": [
-  "2026-11-22",
-  "2026-12-22"
+  "2026-11-23",
+  "2026-12-23"
  ],
  "total": 17,
  "released": [
@@ -218,8 +218,8 @@
    "dev": "Omega Force",
    "pub": "Koei Tecmo Games",
    "meta": 69,
-   "meta_count": 32,
-   "user": 6.2,
+   "meta_count": 33,
+   "user": 6.1,
    "user_count": 8,
    "scores": {
     "IGN": 70
@@ -259,40 +259,6 @@
    "meta_count": 10,
    "user": 9.2,
    "user_count": 5,
-   "scores": {}
-  },
-  {
-   "slug": "path-of-exile-2",
-   "title": "Path of Exile 2",
-   "date": "2026-12-11",
-   "url": "https://www.metacritic.com/game/path-of-exile-2/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1792139365.jpg",
-   "plats": [
-    {
-     "n": "PC",
-     "s": null,
-     "c": 14,
-     "d": "2026-12-11"
-    },
-    {
-     "n": "PS5",
-     "s": null,
-     "c": 0,
-     "d": null
-    },
-    {
-     "n": "XSX",
-     "s": null,
-     "c": 0,
-     "d": null
-    }
-   ],
-   "dev": "Grinding Gear Games",
-   "pub": "Grinding Gear Games",
-   "meta": null,
-   "meta_count": 16,
-   "user": 7.9,
-   "user_count": 39,
    "scores": {}
   },
   {
@@ -379,6 +345,40 @@
    "meta_count": 21,
    "user": 7.8,
    "user_count": 5,
+   "scores": {}
+  },
+  {
+   "slug": "path-of-exile-2",
+   "title": "Path of Exile 2",
+   "date": "2026-12-11",
+   "url": "https://www.metacritic.com/game/path-of-exile-2/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1792139365.jpg",
+   "plats": [
+    {
+     "n": "PC",
+     "s": null,
+     "c": 14,
+     "d": "2026-12-11"
+    },
+    {
+     "n": "PS5",
+     "s": null,
+     "c": 0,
+     "d": null
+    },
+    {
+     "n": "XSX",
+     "s": null,
+     "c": 0,
+     "d": null
+    }
+   ],
+   "dev": "Grinding Gear Games",
+   "pub": "Grinding Gear Games",
+   "meta": null,
+   "meta_count": 16,
+   "user": 7.8,
+   "user_count": 39,
    "scores": {}
   },
   {
@@ -513,9 +513,9 @@
    ],
    "dev": "Level 5",
    "pub": "Level 5",
-   "meta": 78,
-   "meta_count": 8,
-   "user": 7.1,
+   "meta": 73,
+   "meta_count": 9,
+   "user": 7,
    "user_count": 5,
    "scores": {}
   },
@@ -1292,11 +1292,6 @@
    10,
    7.3
   ],
-  "professor-layton-and-the-new-world-of-steam": [
-   78,
-   8,
-   7.1
-  ],
   "hela-of-mice-and-magic": [
    75,
    18,
@@ -1312,6 +1307,11 @@
    38,
    7.3
   ],
+  "professor-layton-and-the-new-world-of-steam": [
+   73,
+   9,
+   7
+  ],
   "stage-tour": [
    73,
    13,
@@ -1319,18 +1319,18 @@
   ],
   "attack-on-titan-3": [
    69,
-   32,
-   6.2
+   33,
+   6.1
   ],
   "edge-of-memories": [
-   45,
+   53,
    7,
-   4.9
+   null
   ],
   "path-of-exile-2": [
    null,
    16,
-   7.9
+   7.8
   ]
  }
 }
