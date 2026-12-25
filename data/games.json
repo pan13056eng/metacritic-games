@@ -1,11 +1,33 @@
 {
- "updated": "2026-12-23 08:47",
+ "updated": "2026-12-25 09:00",
  "window": [
-  "2026-11-23",
-  "2026-12-23"
+  "2026-11-25",
+  "2026-12-25"
  ],
  "total": 17,
  "released": [
+  {
+   "slug": "drunken-goddess-reflux",
+   "title": "Drunken Goddess Reflux",
+   "date": "2026-12-08",
+   "url": "https://www.metacritic.com/game/drunken-goddess-reflux/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1797320553.jpg",
+   "plats": [
+    {
+     "n": "PC",
+     "s": 82,
+     "c": 7,
+     "d": "2026-12-08"
+    }
+   ],
+   "dev": "Alliance Arts",
+   "pub": "Alliance Arts",
+   "meta": 80,
+   "meta_count": 9,
+   "user": 8.6,
+   "user_count": 24,
+   "scores": {}
+  },
   {
    "slug": "rayman-legends-retold",
    "title": "Rayman Legends Retold",
@@ -40,37 +62,15 @@
    ],
    "dev": "Ubisoft Montpellier",
    "pub": "Ubisoft",
-   "meta": 83,
-   "meta_count": 66,
-   "user": 8.6,
-   "user_count": 73,
+   "meta": 82,
+   "meta_count": 67,
+   "user": 8.5,
+   "user_count": 76,
    "scores": {
     "IGN": 90,
     "Push Square": 80,
     "Eurogamer": 60
    }
-  },
-  {
-   "slug": "drunken-goddess-reflux",
-   "title": "Drunken Goddess Reflux",
-   "date": "2026-12-08",
-   "url": "https://www.metacritic.com/game/drunken-goddess-reflux/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1797320553.jpg",
-   "plats": [
-    {
-     "n": "PC",
-     "s": 82,
-     "c": 7,
-     "d": "2026-12-08"
-    }
-   ],
-   "dev": "Alliance Arts",
-   "pub": "Alliance Arts",
-   "meta": 80,
-   "meta_count": 9,
-   "user": 8.6,
-   "user_count": 24,
-   "scores": {}
   },
   {
    "slug": "hela-of-mice-and-magic",
@@ -129,8 +129,8 @@
    "dev": "KING Art",
    "pub": "Deep Silver",
    "meta": 84,
-   "meta_count": 60,
-   "user": 7.6,
+   "meta_count": 61,
+   "user": 7.5,
    "user_count": 34,
    "scores": {}
   },
@@ -177,7 +177,7 @@
    "meta": 75,
    "meta_count": 38,
    "user": 7.3,
-   "user_count": 18,
+   "user_count": 17,
    "scores": {
     "Nintendo Life": 70,
     "IGN": 70
@@ -220,7 +220,7 @@
    "meta": 69,
    "meta_count": 33,
    "user": 6.1,
-   "user_count": 8,
+   "user_count": 16,
    "scores": {
     "IGN": 70
    }
@@ -314,40 +314,6 @@
    "scores": {}
   },
   {
-   "slug": "guns-of-eschaton",
-   "title": "Guns of Eschaton",
-   "date": "2026-12-08",
-   "url": "https://www.metacritic.com/game/guns-of-eschaton/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796403488.jpg",
-   "plats": [
-    {
-     "n": "XSX",
-     "s": null,
-     "c": 3,
-     "d": "2026-12-08"
-    },
-    {
-     "n": "PS5",
-     "s": null,
-     "c": 1,
-     "d": "2026-12-08"
-    },
-    {
-     "n": "PC",
-     "s": 76,
-     "c": 9,
-     "d": "2026-12-08"
-    }
-   ],
-   "dev": "Eschatology Entertainment",
-   "pub": "4Divinity",
-   "meta": 75,
-   "meta_count": 21,
-   "user": 7.8,
-   "user_count": 5,
-   "scores": {}
-  },
-  {
    "slug": "path-of-exile-2",
    "title": "Path of Exile 2",
    "date": "2026-12-11",
@@ -379,6 +345,40 @@
    "meta_count": 16,
    "user": 7.8,
    "user_count": 39,
+   "scores": {}
+  },
+  {
+   "slug": "guns-of-eschaton",
+   "title": "Guns of Eschaton",
+   "date": "2026-12-08",
+   "url": "https://www.metacritic.com/game/guns-of-eschaton/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796403488.jpg",
+   "plats": [
+    {
+     "n": "XSX",
+     "s": null,
+     "c": 3,
+     "d": "2026-12-08"
+    },
+    {
+     "n": "PS5",
+     "s": null,
+     "c": 1,
+     "d": "2026-12-08"
+    },
+    {
+     "n": "PC",
+     "s": 76,
+     "c": 9,
+     "d": "2026-12-08"
+    }
+   ],
+   "dev": "Eschatology Entertainment",
+   "pub": "4Divinity",
+   "meta": 73,
+   "meta_count": 22,
+   "user": 7.6,
+   "user_count": 5,
    "scores": {}
   },
   {
@@ -418,7 +418,7 @@
    "meta": 79,
    "meta_count": 10,
    "user": 7.3,
-   "user_count": 5,
+   "user_count": 2,
    "scores": {}
   },
   {
@@ -516,7 +516,7 @@
    "meta": 73,
    "meta_count": 9,
    "user": 7,
-   "user_count": 5,
+   "user_count": 14,
    "scores": {}
   },
   {
@@ -610,7 +610,7 @@
    "dev": "Le Rado",
    "pub": "Raw Fury",
    "meta": 80,
-   "meta_count": 10,
+   "meta_count": 11,
    "user": null,
    "user_count": 2,
    "scores": {}
@@ -900,7 +900,7 @@
      "meta": 89,
      "meta_count": 118,
      "user": 8.5,
-     "user_count": 433,
+     "user_count": 438,
      "scores": {}
     },
     {
@@ -928,7 +928,7 @@
      "meta": 88,
      "meta_count": 61,
      "user": 8.7,
-     "user_count": 706,
+     "user_count": 718,
      "scores": {}
     },
     {
@@ -1082,7 +1082,7 @@
      "meta": 85,
      "meta_count": 65,
      "user": 8.8,
-     "user_count": 128,
+     "user_count": 132,
      "scores": {}
     },
     {
@@ -1160,46 +1160,6 @@
      "scores": {}
     },
     {
-     "slug": "rayman-legends-retold",
-     "title": "Rayman Legends Retold",
-     "date": "2026-12-03",
-     "url": "https://www.metacritic.com/game/rayman-legends-retold/",
-     "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796188829.jpg",
-     "plats": [
-      {
-       "n": "PS5",
-       "s": 83,
-       "c": 54,
-       "d": "2026-12-03"
-      },
-      {
-       "n": "NS2",
-       "s": 84,
-       "c": 25,
-       "d": "2026-12-03"
-      },
-      {
-       "n": "PC",
-       "s": 84,
-       "c": 10,
-       "d": "2026-12-03"
-      },
-      {
-       "n": "XSX",
-       "s": 86,
-       "c": 13,
-       "d": "2026-12-03"
-      }
-     ],
-     "dev": "Ubisoft Montpellier",
-     "pub": "Ubisoft",
-     "meta": 83,
-     "meta_count": 66,
-     "user": 8.6,
-     "user_count": 73,
-     "scores": {}
-    },
-    {
      "slug": "splatoon-raiders",
      "title": "Splatoon Raiders",
      "date": "2026-07-23",
@@ -1242,6 +1202,46 @@
      "user": 8.5,
      "user_count": 61,
      "scores": {}
+    },
+    {
+     "slug": "rayman-legends-retold",
+     "title": "Rayman Legends Retold",
+     "date": "2026-12-03",
+     "url": "https://www.metacritic.com/game/rayman-legends-retold/",
+     "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796188829.jpg",
+     "plats": [
+      {
+       "n": "PS5",
+       "s": 83,
+       "c": 54,
+       "d": "2026-12-03"
+      },
+      {
+       "n": "NS2",
+       "s": 84,
+       "c": 25,
+       "d": "2026-12-03"
+      },
+      {
+       "n": "PC",
+       "s": 84,
+       "c": 10,
+       "d": "2026-12-03"
+      },
+      {
+       "n": "XSX",
+       "s": 86,
+       "c": 13,
+       "d": "2026-12-03"
+      }
+     ],
+     "dev": "Ubisoft Montpellier",
+     "pub": "Ubisoft",
+     "meta": 82,
+     "meta_count": 67,
+     "user": 8.5,
+     "user_count": 76,
+     "scores": {}
     }
    ]
   }
@@ -1254,8 +1254,8 @@
   ],
   "warhammer-40000-dawn-of-war-iv": [
    84,
-   60,
-   7.6
+   61,
+   7.5
   ],
   "thief-the-dark-project-remastered": [
    84,
@@ -1263,13 +1263,13 @@
    7.8
   ],
   "rayman-legends-retold": [
-   83,
-   66,
-   8.6
+   82,
+   67,
+   8.5
   ],
   "appulse": [
    80,
-   10,
+   11,
    null
   ],
   "drunken-goddess-reflux": [
@@ -1297,15 +1297,15 @@
    18,
    8
   ],
-  "guns-of-eschaton": [
-   75,
-   21,
-   7.8
-  ],
   "dragon-quest-monsters-the-withered-world": [
    75,
    38,
    7.3
+  ],
+  "guns-of-eschaton": [
+   73,
+   22,
+   7.6
   ],
   "professor-layton-and-the-new-world-of-steam": [
    73,
