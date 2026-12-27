@@ -1,33 +1,11 @@
 {
- "updated": "2026-12-25 09:00",
+ "updated": "2026-12-27 08:49",
  "window": [
-  "2026-11-25",
-  "2026-12-25"
+  "2026-11-27",
+  "2026-12-27"
  ],
- "total": 17,
+ "total": 16,
  "released": [
-  {
-   "slug": "drunken-goddess-reflux",
-   "title": "Drunken Goddess Reflux",
-   "date": "2026-12-08",
-   "url": "https://www.metacritic.com/game/drunken-goddess-reflux/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1797320553.jpg",
-   "plats": [
-    {
-     "n": "PC",
-     "s": 82,
-     "c": 7,
-     "d": "2026-12-08"
-    }
-   ],
-   "dev": "Alliance Arts",
-   "pub": "Alliance Arts",
-   "meta": 80,
-   "meta_count": 9,
-   "user": 8.6,
-   "user_count": 24,
-   "scores": {}
-  },
   {
    "slug": "rayman-legends-retold",
    "title": "Rayman Legends Retold",
@@ -73,6 +51,28 @@
    }
   },
   {
+   "slug": "drunken-goddess-reflux",
+   "title": "Drunken Goddess Reflux",
+   "date": "2026-12-08",
+   "url": "https://www.metacritic.com/game/drunken-goddess-reflux/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1797320553.jpg",
+   "plats": [
+    {
+     "n": "PC",
+     "s": 82,
+     "c": 7,
+     "d": "2026-12-08"
+    }
+   ],
+   "dev": "Alliance Arts",
+   "pub": "Alliance Arts",
+   "meta": 80,
+   "meta_count": 9,
+   "user": 8.5,
+   "user_count": 24,
+   "scores": {}
+  },
+  {
    "slug": "hela-of-mice-and-magic",
    "title": "Hela: of Mice & Magic",
    "date": "2026-12-01",
@@ -108,7 +108,7 @@
    "pub": "Knights Peak",
    "meta": 75,
    "meta_count": 18,
-   "user": 8,
+   "user": 8.1,
    "user_count": 13,
    "scores": {}
   },
@@ -219,7 +219,7 @@
    "pub": "Koei Tecmo Games",
    "meta": 69,
    "meta_count": 33,
-   "user": 6.1,
+   "user": 6.2,
    "user_count": 16,
    "scores": {
     "IGN": 70
@@ -259,6 +259,46 @@
    "meta_count": 10,
    "user": 9.2,
    "user_count": 5,
+   "scores": {}
+  },
+  {
+   "slug": "cronos-the-new-dawn-lazarus",
+   "title": "Cronos: The New Dawn - Lazarus",
+   "date": "2026-12-03",
+   "url": "https://www.metacritic.com/game/cronos-the-new-dawn-lazarus/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796373810.jpg",
+   "plats": [
+    {
+     "n": "NS2",
+     "s": null,
+     "c": 0,
+     "d": "2026-12-03"
+    },
+    {
+     "n": "PS5",
+     "s": 78,
+     "c": 8,
+     "d": "2026-12-03"
+    },
+    {
+     "n": "XSX",
+     "s": null,
+     "c": 0,
+     "d": "2026-12-03"
+    },
+    {
+     "n": "PC",
+     "s": 77,
+     "c": 8,
+     "d": "2026-12-03"
+    }
+   ],
+   "dev": "Bloober Team",
+   "pub": "Bloober Team",
+   "meta": 79,
+   "meta_count": 10,
+   "user": 7.8,
+   "user_count": 2,
    "scores": {}
   },
   {
@@ -309,42 +349,8 @@
    "pub": "Atari",
    "meta": 84,
    "meta_count": 22,
-   "user": 7.8,
+   "user": 7.7,
    "user_count": 5,
-   "scores": {}
-  },
-  {
-   "slug": "path-of-exile-2",
-   "title": "Path of Exile 2",
-   "date": "2026-12-11",
-   "url": "https://www.metacritic.com/game/path-of-exile-2/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1792139365.jpg",
-   "plats": [
-    {
-     "n": "PC",
-     "s": null,
-     "c": 14,
-     "d": "2026-12-11"
-    },
-    {
-     "n": "PS5",
-     "s": null,
-     "c": 0,
-     "d": null
-    },
-    {
-     "n": "XSX",
-     "s": null,
-     "c": 0,
-     "d": null
-    }
-   ],
-   "dev": "Grinding Gear Games",
-   "pub": "Grinding Gear Games",
-   "meta": null,
-   "meta_count": 16,
-   "user": 7.8,
-   "user_count": 39,
    "scores": {}
   },
   {
@@ -382,43 +388,37 @@
    "scores": {}
   },
   {
-   "slug": "cronos-the-new-dawn-lazarus",
-   "title": "Cronos: The New Dawn - Lazarus",
-   "date": "2026-12-03",
-   "url": "https://www.metacritic.com/game/cronos-the-new-dawn-lazarus/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796373810.jpg",
+   "slug": "path-of-exile-2",
+   "title": "Path of Exile 2",
+   "date": "2026-12-11",
+   "url": "https://www.metacritic.com/game/path-of-exile-2/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1792139365.jpg",
    "plats": [
     {
-     "n": "NS2",
+     "n": "PC",
      "s": null,
-     "c": 0,
-     "d": "2026-12-03"
+     "c": 14,
+     "d": "2026-12-11"
     },
     {
      "n": "PS5",
-     "s": 78,
-     "c": 8,
-     "d": "2026-12-03"
+     "s": null,
+     "c": 0,
+     "d": null
     },
     {
      "n": "XSX",
      "s": null,
      "c": 0,
-     "d": "2026-12-03"
-    },
-    {
-     "n": "PC",
-     "s": 77,
-     "c": 8,
-     "d": "2026-12-03"
+     "d": null
     }
    ],
-   "dev": "Bloober Team",
-   "pub": "Bloober Team",
-   "meta": 79,
-   "meta_count": 10,
-   "user": 7.3,
-   "user_count": 2,
+   "dev": "Grinding Gear Games",
+   "pub": "Grinding Gear Games",
+   "meta": null,
+   "meta_count": 16,
+   "user": 7.6,
+   "user_count": 59,
    "scores": {}
   },
   {
@@ -474,8 +474,8 @@
    "dev": "Aeternum Game Studios",
    "pub": "Aeternum Game Studios",
    "meta": 80,
-   "meta_count": 12,
-   "user": 7.2,
+   "meta_count": 13,
+   "user": 7.4,
    "user_count": 3,
    "scores": {}
   },
@@ -515,7 +515,7 @@
    "pub": "Level 5",
    "meta": 73,
    "meta_count": 9,
-   "user": 7,
+   "user": 6.9,
    "user_count": 14,
    "scores": {}
   },
@@ -589,30 +589,8 @@
    "pub": "RedOctane",
    "meta": 73,
    "meta_count": 13,
-   "user": 4.9,
+   "user": 5,
    "user_count": 30,
-   "scores": {}
-  },
-  {
-   "slug": "appulse",
-   "title": "Appulse",
-   "date": "2026-11-26",
-   "url": "https://www.metacritic.com/game/appulse/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796190600.jpg",
-   "plats": [
-    {
-     "n": "PC",
-     "s": 80,
-     "c": 10,
-     "d": "2026-11-26"
-    }
-   ],
-   "dev": "Le Rado",
-   "pub": "Raw Fury",
-   "meta": 80,
-   "meta_count": 11,
-   "user": null,
-   "user_count": 2,
    "scores": {}
   }
  ],
@@ -855,7 +833,7 @@
      "pub": "Capcom",
      "meta": 89,
      "meta_count": 141,
-     "user": 9.3,
+     "user": 9.2,
      "user_count": 4749,
      "scores": {}
     },
@@ -1002,7 +980,7 @@
      "meta": 88,
      "meta_count": 83,
      "user": 8.2,
-     "user_count": 66,
+     "user_count": 68,
      "scores": {}
     },
     {
@@ -1036,7 +1014,7 @@
      "meta": 87,
      "meta_count": 76,
      "user": 8.9,
-     "user_count": 93,
+     "user_count": 96,
      "scores": {}
     },
     {
@@ -1081,7 +1059,7 @@
      "pub": "Square Enix",
      "meta": 85,
      "meta_count": 65,
-     "user": 8.8,
+     "user": 8.9,
      "user_count": 132,
      "scores": {}
     },
@@ -1156,7 +1134,7 @@
      "meta": 83,
      "meta_count": 91,
      "user": 8.6,
-     "user_count": 319,
+     "user_count": 321,
      "scores": {}
     },
     {
@@ -1177,7 +1155,7 @@
      "pub": "Nintendo",
      "meta": 82,
      "meta_count": 125,
-     "user": 9.2,
+     "user": 9.1,
      "user_count": 841,
      "scores": {}
     },
@@ -1260,27 +1238,22 @@
   "thief-the-dark-project-remastered": [
    84,
    22,
-   7.8
+   7.7
   ],
   "rayman-legends-retold": [
    82,
    67,
    8.5
   ],
-  "appulse": [
-   80,
-   11,
-   null
-  ],
   "drunken-goddess-reflux": [
    80,
    9,
-   8.6
+   8.5
   ],
   "aeterna-lucis": [
    80,
-   12,
-   7.2
+   13,
+   7.4
   ],
   "petit-planet": [
    80,
@@ -1290,12 +1263,12 @@
   "cronos-the-new-dawn-lazarus": [
    79,
    10,
-   7.3
+   7.8
   ],
   "hela-of-mice-and-magic": [
    75,
    18,
-   8
+   8.1
   ],
   "dragon-quest-monsters-the-withered-world": [
    75,
@@ -1310,17 +1283,17 @@
   "professor-layton-and-the-new-world-of-steam": [
    73,
    9,
-   7
+   6.9
   ],
   "stage-tour": [
    73,
    13,
-   4.9
+   5
   ],
   "attack-on-titan-3": [
    69,
    33,
-   6.1
+   6.2
   ],
   "edge-of-memories": [
    53,
@@ -1330,7 +1303,7 @@
   "path-of-exile-2": [
    null,
    16,
-   7.8
+   7.6
   ]
  }
 }
