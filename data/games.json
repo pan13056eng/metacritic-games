@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-27 08:49",
+ "updated": "2026-12-29 09:36",
  "window": [
-  "2026-11-27",
-  "2026-12-27"
+  "2026-11-29",
+  "2026-12-29"
  ],
- "total": 16,
+ "total": 17,
  "released": [
   {
    "slug": "rayman-legends-retold",
@@ -41,7 +41,7 @@
    "dev": "Ubisoft Montpellier",
    "pub": "Ubisoft",
    "meta": 82,
-   "meta_count": 67,
+   "meta_count": 68,
    "user": 8.5,
    "user_count": 76,
    "scores": {
@@ -69,7 +69,7 @@
    "meta": 80,
    "meta_count": 9,
    "user": 8.5,
-   "user_count": 24,
+   "user_count": 28,
    "scores": {}
   },
   {
@@ -107,9 +107,9 @@
    "dev": "Windup Games",
    "pub": "Knights Peak",
    "meta": 75,
-   "meta_count": 18,
-   "user": 8.1,
-   "user_count": 13,
+   "meta_count": 20,
+   "user": 8,
+   "user_count": 15,
    "scores": {}
   },
   {
@@ -129,7 +129,7 @@
    "dev": "KING Art",
    "pub": "Deep Silver",
    "meta": 84,
-   "meta_count": 61,
+   "meta_count": 63,
    "user": 7.5,
    "user_count": 34,
    "scores": {}
@@ -218,8 +218,8 @@
    "dev": "Omega Force",
    "pub": "Koei Tecmo Games",
    "meta": 69,
-   "meta_count": 33,
-   "user": 6.2,
+   "meta_count": 34,
+   "user": 6.3,
    "user_count": 16,
    "scores": {
     "IGN": 70
@@ -382,9 +382,9 @@
    "dev": "Eschatology Entertainment",
    "pub": "4Divinity",
    "meta": 73,
-   "meta_count": 22,
+   "meta_count": 24,
    "user": 7.6,
-   "user_count": 5,
+   "user_count": 6,
    "scores": {}
   },
   {
@@ -415,9 +415,9 @@
    ],
    "dev": "Grinding Gear Games",
    "pub": "Grinding Gear Games",
-   "meta": null,
-   "meta_count": 16,
-   "user": 7.6,
+   "meta": 89,
+   "meta_count": 20,
+   "user": 7.5,
    "user_count": 59,
    "scores": {}
   },
@@ -513,9 +513,9 @@
    ],
    "dev": "Level 5",
    "pub": "Level 5",
-   "meta": 73,
-   "meta_count": 9,
-   "user": 6.9,
+   "meta": 74,
+   "meta_count": 10,
+   "user": 6.8,
    "user_count": 14,
    "scores": {}
   },
@@ -587,10 +587,10 @@
    ],
    "dev": "RedOctane",
    "pub": "RedOctane",
-   "meta": 73,
-   "meta_count": 13,
+   "meta": 70,
+   "meta_count": 17,
    "user": 5,
-   "user_count": 30,
+   "user_count": 41,
    "scores": {}
   }
  ],
@@ -668,7 +668,7 @@
      "meta": 90,
      "meta_count": 57,
      "user": 8.6,
-     "user_count": 57,
+     "user_count": 58,
      "scores": {}
     },
     {
@@ -708,7 +708,7 @@
      "meta": 90,
      "meta_count": 59,
      "user": 8.3,
-     "user_count": 92,
+     "user_count": 95,
      "scores": {}
     },
     {
@@ -742,7 +742,7 @@
      "meta": 90,
      "meta_count": 83,
      "user": 8.2,
-     "user_count": 281,
+     "user_count": 283,
      "scores": {}
     },
     {
@@ -794,7 +794,7 @@
      "meta": 90,
      "meta_count": 74,
      "user": 7.6,
-     "user_count": 151,
+     "user_count": 150,
      "scores": {}
     },
     {
@@ -834,7 +834,7 @@
      "meta": 89,
      "meta_count": 141,
      "user": 9.2,
-     "user_count": 4749,
+     "user_count": 4757,
      "scores": {}
     },
     {
@@ -856,7 +856,7 @@
      "meta": 89,
      "meta_count": 122,
      "user": 8.6,
-     "user_count": 665,
+     "user_count": 670,
      "scores": {}
     },
     {
@@ -876,7 +876,7 @@
      "dev": "Nintendo",
      "pub": "Nintendo",
      "meta": 89,
-     "meta_count": 118,
+     "meta_count": 119,
      "user": 8.5,
      "user_count": 438,
      "scores": {}
@@ -946,7 +946,7 @@
      "meta": 88,
      "meta_count": 58,
      "user": 8.2,
-     "user_count": 103,
+     "user_count": 106,
      "scores": {}
     },
     {
@@ -1100,7 +1100,7 @@
      "meta": 85,
      "meta_count": 110,
      "user": 8.7,
-     "user_count": 573,
+     "user_count": 574,
      "scores": {}
     },
     {
@@ -1156,7 +1156,7 @@
      "meta": 82,
      "meta_count": 125,
      "user": 9.1,
-     "user_count": 841,
+     "user_count": 846,
      "scores": {}
     },
     {
@@ -1216,7 +1216,7 @@
      "dev": "Ubisoft Montpellier",
      "pub": "Ubisoft",
      "meta": 82,
-     "meta_count": 67,
+     "meta_count": 68,
      "user": 8.5,
      "user_count": 76,
      "scores": {}
@@ -1225,6 +1225,11 @@
   }
  ],
  "sig": {
+  "path-of-exile-2": [
+   89,
+   20,
+   7.5
+  ],
   "waltz-and-jam": [
    85,
    10,
@@ -1232,7 +1237,7 @@
   ],
   "warhammer-40000-dawn-of-war-iv": [
    84,
-   61,
+   63,
    7.5
   ],
   "thief-the-dark-project-remastered": [
@@ -1242,8 +1247,13 @@
   ],
   "rayman-legends-retold": [
    82,
-   67,
+   68,
    8.5
+  ],
+  "mouse-work": [
+   81,
+   8,
+   8
   ],
   "drunken-goddess-reflux": [
    80,
@@ -1267,43 +1277,38 @@
   ],
   "hela-of-mice-and-magic": [
    75,
-   18,
-   8.1
+   20,
+   8
   ],
   "dragon-quest-monsters-the-withered-world": [
    75,
    38,
    7.3
   ],
+  "professor-layton-and-the-new-world-of-steam": [
+   74,
+   10,
+   6.8
+  ],
   "guns-of-eschaton": [
    73,
-   22,
+   24,
    7.6
   ],
-  "professor-layton-and-the-new-world-of-steam": [
-   73,
-   9,
-   6.9
-  ],
   "stage-tour": [
-   73,
-   13,
+   70,
+   17,
    5
   ],
   "attack-on-titan-3": [
    69,
-   33,
-   6.2
+   34,
+   6.3
   ],
   "edge-of-memories": [
-   53,
+   45,
    7,
-   null
-  ],
-  "path-of-exile-2": [
-   null,
-   16,
-   7.6
+   4.9
   ]
  }
 }
