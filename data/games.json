@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30 09:20",
+ "updated": "2027-01-01 09:46",
  "window": [
-  "2026-11-30",
-  "2026-12-30"
+  "2026-12-02",
+  "2027-01-01"
  ],
- "total": 17,
+ "total": 16,
  "released": [
   {
    "slug": "rayman-legends-retold",
@@ -43,7 +43,7 @@
    "meta": 82,
    "meta_count": 68,
    "user": 8.5,
-   "user_count": 76,
+   "user_count": 79,
    "scores": {
     "IGN": 90,
     "Push Square": 80,
@@ -73,46 +73,6 @@
    "scores": {}
   },
   {
-   "slug": "hela-of-mice-and-magic",
-   "title": "Hela: of Mice & Magic",
-   "date": "2026-12-01",
-   "url": "https://www.metacritic.com/game/hela-of-mice-and-magic/",
-   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796067775.jpg",
-   "plats": [
-    {
-     "n": "PS5",
-     "s": 75,
-     "c": 12,
-     "d": "2026-12-01"
-    },
-    {
-     "n": "XSX",
-     "s": null,
-     "c": 1,
-     "d": "2026-12-01"
-    },
-    {
-     "n": "PC",
-     "s": 83,
-     "c": 8,
-     "d": "2026-12-01"
-    },
-    {
-     "n": "NS2",
-     "s": null,
-     "c": 2,
-     "d": "2026-12-01"
-    }
-   ],
-   "dev": "Windup Games",
-   "pub": "Knights Peak",
-   "meta": 75,
-   "meta_count": 20,
-   "user": 8,
-   "user_count": 15,
-   "scores": {}
-  },
-  {
    "slug": "warhammer-40000-dawn-of-war-iv",
    "title": "Warhammer 40,000: Dawn of War IV",
    "date": "2026-12-03",
@@ -131,7 +91,7 @@
    "meta": 84,
    "meta_count": 63,
    "user": 7.5,
-   "user_count": 34,
+   "user_count": 37,
    "scores": {}
   },
   {
@@ -177,7 +137,7 @@
    "meta": 75,
    "meta_count": 38,
    "user": 7.3,
-   "user_count": 17,
+   "user_count": 18,
    "scores": {
     "Nintendo Life": 70,
     "IGN": 70
@@ -220,7 +180,7 @@
    "meta": 69,
    "meta_count": 34,
    "user": 6.2,
-   "user_count": 16,
+   "user_count": 19,
    "scores": {
     "IGN": 70
    }
@@ -259,6 +219,28 @@
    "meta_count": 10,
    "user": 9.2,
    "user_count": 5,
+   "scores": {}
+  },
+  {
+   "slug": "mouse-work",
+   "title": "Mouse Work",
+   "date": "2026-12-07",
+   "url": "https://www.metacritic.com/game/mouse-work/",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1796885330.jpg",
+   "plats": [
+    {
+     "n": "NS2",
+     "s": 81,
+     "c": 8,
+     "d": "2026-12-07"
+    }
+   ],
+   "dev": "Nitrome",
+   "pub": "PM Studios Inc.",
+   "meta": 81,
+   "meta_count": 8,
+   "user": 8,
+   "user_count": 6,
    "scores": {}
   },
   {
@@ -516,7 +498,7 @@
    "meta": 74,
    "meta_count": 10,
    "user": 6.8,
-   "user_count": 14,
+   "user_count": 10,
    "scores": {}
   },
   {
@@ -594,7 +576,26 @@
    "scores": {}
   }
  ],
- "upcoming": [],
+ "upcoming": [
+  {
+   "slug": "the-duskbloods",
+   "title": "The Duskbloods",
+   "date": "2027-03-18",
+   "url": "https://www.metacritic.com/game/the-duskbloods/",
+   "meta": null,
+   "plats": [
+    {
+     "n": "NS2",
+     "s": null,
+     "c": 7,
+     "d": "2027-03-18"
+    }
+   ],
+   "dev": "From Software",
+   "pub": "Nintendo",
+   "img": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1787246452.jpg"
+  }
+ ],
  "annual": [
   {
    "year": 2026,
@@ -1274,11 +1275,6 @@
    79,
    10,
    7.8
-  ],
-  "hela-of-mice-and-magic": [
-   75,
-   20,
-   8
   ],
   "dragon-quest-monsters-the-withered-world": [
    75,
